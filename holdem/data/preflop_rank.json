@@ -1,0 +1,1016 @@
+[
+{
+"code": "AA",
+"equity": 0.8527,
+"combos": 6,
+"pct_start": 0.0
+},
+{
+"code": "KK",
+"equity": 0.824,
+"combos": 6,
+"pct_start": 0.00452
+},
+{
+"code": "QQ",
+"equity": 0.8027,
+"combos": 6,
+"pct_start": 0.00905
+},
+{
+"code": "JJ",
+"equity": 0.7746,
+"combos": 6,
+"pct_start": 0.01357
+},
+{
+"code": "TT",
+"equity": 0.7495,
+"combos": 6,
+"pct_start": 0.0181
+},
+{
+"code": "99",
+"equity": 0.7212,
+"combos": 6,
+"pct_start": 0.02262
+},
+{
+"code": "88",
+"equity": 0.6905,
+"combos": 6,
+"pct_start": 0.02715
+},
+{
+"code": "AKs",
+"equity": 0.6711,
+"combos": 4,
+"pct_start": 0.03167
+},
+{
+"code": "AQs",
+"equity": 0.6681,
+"combos": 4,
+"pct_start": 0.03469
+},
+{
+"code": "77",
+"equity": 0.6566,
+"combos": 6,
+"pct_start": 0.03771
+},
+{
+"code": "AJs",
+"equity": 0.6542,
+"combos": 4,
+"pct_start": 0.04223
+},
+{
+"code": "AKo",
+"equity": 0.6529,
+"combos": 12,
+"pct_start": 0.04525
+},
+{
+"code": "ATs",
+"equity": 0.6434,
+"combos": 4,
+"pct_start": 0.0543
+},
+{
+"code": "AQo",
+"equity": 0.6413,
+"combos": 12,
+"pct_start": 0.05732
+},
+{
+"code": "KQs",
+"equity": 0.6389,
+"combos": 4,
+"pct_start": 0.06637
+},
+{
+"code": "66",
+"equity": 0.6379,
+"combos": 6,
+"pct_start": 0.06938
+},
+{
+"code": "AJo",
+"equity": 0.6359,
+"combos": 12,
+"pct_start": 0.07391
+},
+{
+"code": "KJs",
+"equity": 0.6286,
+"combos": 4,
+"pct_start": 0.08296
+},
+{
+"code": "ATo",
+"equity": 0.6264,
+"combos": 12,
+"pct_start": 0.08597
+},
+{
+"code": "A9s",
+"equity": 0.6251,
+"combos": 4,
+"pct_start": 0.09502
+},
+{
+"code": "A8s",
+"equity": 0.618,
+"combos": 4,
+"pct_start": 0.09804
+},
+{
+"code": "KTs",
+"equity": 0.6159,
+"combos": 4,
+"pct_start": 0.10106
+},
+{
+"code": "KQo",
+"equity": 0.6144,
+"combos": 12,
+"pct_start": 0.10407
+},
+{
+"code": "A9o",
+"equity": 0.6126,
+"combos": 12,
+"pct_start": 0.11312
+},
+{
+"code": "KJo",
+"equity": 0.6075,
+"combos": 12,
+"pct_start": 0.12217
+},
+{
+"code": "A7s",
+"equity": 0.6066,
+"combos": 4,
+"pct_start": 0.13122
+},
+{
+"code": "QJs",
+"equity": 0.602,
+"combos": 4,
+"pct_start": 0.13424
+},
+{
+"code": "K9s",
+"equity": 0.6011,
+"combos": 4,
+"pct_start": 0.13725
+},
+{
+"code": "A6s",
+"equity": 0.6008,
+"combos": 4,
+"pct_start": 0.14027
+},
+{
+"code": "55",
+"equity": 0.6005,
+"combos": 6,
+"pct_start": 0.14329
+},
+{
+"code": "A8o",
+"equity": 0.6002,
+"combos": 12,
+"pct_start": 0.14781
+},
+{
+"code": "KTo",
+"equity": 0.5978,
+"combos": 12,
+"pct_start": 0.15686
+},
+{
+"code": "A5s",
+"equity": 0.5938,
+"combos": 4,
+"pct_start": 0.16591
+},
+{
+"code": "K8s",
+"equity": 0.592,
+"combos": 4,
+"pct_start": 0.16893
+},
+{
+"code": "A4s",
+"equity": 0.5897,
+"combos": 4,
+"pct_start": 0.17195
+},
+{
+"code": "A7o",
+"equity": 0.5889,
+"combos": 12,
+"pct_start": 0.17496
+},
+{
+"code": "QTs",
+"equity": 0.5886,
+"combos": 4,
+"pct_start": 0.18401
+},
+{
+"code": "A3s",
+"equity": 0.5814,
+"combos": 4,
+"pct_start": 0.18703
+},
+{
+"code": "QJo",
+"equity": 0.5812,
+"combos": 12,
+"pct_start": 0.19005
+},
+{
+"code": "K9o",
+"equity": 0.5767,
+"combos": 12,
+"pct_start": 0.1991
+},
+{
+"code": "JTs",
+"equity": 0.5761,
+"combos": 4,
+"pct_start": 0.20814
+},
+{
+"code": "A5o",
+"equity": 0.5759,
+"combos": 12,
+"pct_start": 0.21116
+},
+{
+"code": "A6o",
+"equity": 0.5757,
+"combos": 12,
+"pct_start": 0.22021
+},
+{
+"code": "A2s",
+"equity": 0.5744,
+"combos": 4,
+"pct_start": 0.22926
+},
+{
+"code": "QTo",
+"equity": 0.5743,
+"combos": 12,
+"pct_start": 0.23228
+},
+{
+"code": "Q9s",
+"equity": 0.573,
+"combos": 4,
+"pct_start": 0.24133
+},
+{
+"code": "K7s",
+"equity": 0.5729,
+"combos": 4,
+"pct_start": 0.24434
+},
+{
+"code": "K6s",
+"equity": 0.5723,
+"combos": 4,
+"pct_start": 0.24736
+},
+{
+"code": "44",
+"equity": 0.5712,
+"combos": 6,
+"pct_start": 0.25038
+},
+{
+"code": "A4o",
+"equity": 0.5703,
+"combos": 12,
+"pct_start": 0.2549
+},
+{
+"code": "K8o",
+"equity": 0.5606,
+"combos": 12,
+"pct_start": 0.26395
+},
+{
+"code": "Q8s",
+"equity": 0.5605,
+"combos": 4,
+"pct_start": 0.273
+},
+{
+"code": "K5s",
+"equity": 0.5577,
+"combos": 4,
+"pct_start": 0.27602
+},
+{
+"code": "JTo",
+"equity": 0.5577,
+"combos": 12,
+"pct_start": 0.27903
+},
+{
+"code": "A3o",
+"equity": 0.5562,
+"combos": 12,
+"pct_start": 0.28808
+},
+{
+"code": "J9s",
+"equity": 0.5555,
+"combos": 4,
+"pct_start": 0.29713
+},
+{
+"code": "Q9o",
+"equity": 0.5514,
+"combos": 12,
+"pct_start": 0.30015
+},
+{
+"code": "A2o",
+"equity": 0.549,
+"combos": 12,
+"pct_start": 0.3092
+},
+{
+"code": "K4s",
+"equity": 0.547,
+"combos": 4,
+"pct_start": 0.31825
+},
+{
+"code": "Q7s",
+"equity": 0.5461,
+"combos": 4,
+"pct_start": 0.32127
+},
+{
+"code": "K7o",
+"equity": 0.5457,
+"combos": 12,
+"pct_start": 0.32428
+},
+{
+"code": "33",
+"equity": 0.5434,
+"combos": 6,
+"pct_start": 0.33333
+},
+{
+"code": "T9s",
+"equity": 0.5423,
+"combos": 4,
+"pct_start": 0.33786
+},
+{
+"code": "K3s",
+"equity": 0.5418,
+"combos": 4,
+"pct_start": 0.34087
+},
+{
+"code": "K6o",
+"equity": 0.5408,
+"combos": 12,
+"pct_start": 0.34389
+},
+{
+"code": "J8s",
+"equity": 0.5392,
+"combos": 4,
+"pct_start": 0.35294
+},
+{
+"code": "Q6s",
+"equity": 0.5377,
+"combos": 4,
+"pct_start": 0.35596
+},
+{
+"code": "K2s",
+"equity": 0.5346,
+"combos": 4,
+"pct_start": 0.35897
+},
+{
+"code": "J9o",
+"equity": 0.5326,
+"combos": 12,
+"pct_start": 0.36199
+},
+{
+"code": "K5o",
+"equity": 0.5316,
+"combos": 12,
+"pct_start": 0.37104
+},
+{
+"code": "Q8o",
+"equity": 0.5312,
+"combos": 12,
+"pct_start": 0.38009
+},
+{
+"code": "Q5s",
+"equity": 0.5298,
+"combos": 4,
+"pct_start": 0.38914
+},
+{
+"code": "K4o",
+"equity": 0.5239,
+"combos": 12,
+"pct_start": 0.39216
+},
+{
+"code": "T8s",
+"equity": 0.5231,
+"combos": 4,
+"pct_start": 0.40121
+},
+{
+"code": "J7s",
+"equity": 0.5191,
+"combos": 4,
+"pct_start": 0.40422
+},
+{
+"code": "Q4s",
+"equity": 0.5147,
+"combos": 4,
+"pct_start": 0.40724
+},
+{
+"code": "T9o",
+"equity": 0.5128,
+"combos": 12,
+"pct_start": 0.41026
+},
+{
+"code": "Q6o",
+"equity": 0.5114,
+"combos": 12,
+"pct_start": 0.41931
+},
+{
+"code": "Q7o",
+"equity": 0.5112,
+"combos": 12,
+"pct_start": 0.42836
+},
+{
+"code": "K3o",
+"equity": 0.511,
+"combos": 12,
+"pct_start": 0.43741
+},
+{
+"code": "J8o",
+"equity": 0.5095,
+"combos": 12,
+"pct_start": 0.44646
+},
+{
+"code": "Q3s",
+"equity": 0.5076,
+"combos": 4,
+"pct_start": 0.45551
+},
+{
+"code": "98s",
+"equity": 0.5076,
+"combos": 4,
+"pct_start": 0.45852
+},
+{
+"code": "Q2s",
+"equity": 0.5056,
+"combos": 4,
+"pct_start": 0.46154
+},
+{
+"code": "J6s",
+"equity": 0.5031,
+"combos": 4,
+"pct_start": 0.46456
+},
+{
+"code": "K2o",
+"equity": 0.5023,
+"combos": 12,
+"pct_start": 0.46757
+},
+{
+"code": "T7s",
+"equity": 0.5008,
+"combos": 4,
+"pct_start": 0.47662
+},
+{
+"code": "Q5o",
+"equity": 0.5,
+"combos": 12,
+"pct_start": 0.47964
+},
+{
+"code": "22",
+"equity": 0.4988,
+"combos": 6,
+"pct_start": 0.48869
+},
+{
+"code": "T8o",
+"equity": 0.4955,
+"combos": 12,
+"pct_start": 0.49321
+},
+{
+"code": "J5s",
+"equity": 0.495,
+"combos": 4,
+"pct_start": 0.50226
+},
+{
+"code": "J7o",
+"equity": 0.4927,
+"combos": 12,
+"pct_start": 0.50528
+},
+{
+"code": "J4s",
+"equity": 0.4919,
+"combos": 4,
+"pct_start": 0.51433
+},
+{
+"code": "T6s",
+"equity": 0.4919,
+"combos": 4,
+"pct_start": 0.51735
+},
+{
+"code": "97s",
+"equity": 0.4909,
+"combos": 4,
+"pct_start": 0.52036
+},
+{
+"code": "Q3o",
+"equity": 0.4888,
+"combos": 12,
+"pct_start": 0.52338
+},
+{
+"code": "Q4o",
+"equity": 0.4845,
+"combos": 12,
+"pct_start": 0.53243
+},
+{
+"code": "98o",
+"equity": 0.4831,
+"combos": 12,
+"pct_start": 0.54148
+},
+{
+"code": "J6o",
+"equity": 0.4813,
+"combos": 12,
+"pct_start": 0.55053
+},
+{
+"code": "T7o",
+"equity": 0.4808,
+"combos": 12,
+"pct_start": 0.55958
+},
+{
+"code": "87s",
+"equity": 0.4804,
+"combos": 4,
+"pct_start": 0.56863
+},
+{
+"code": "J3s",
+"equity": 0.4769,
+"combos": 4,
+"pct_start": 0.57164
+},
+{
+"code": "96s",
+"equity": 0.4757,
+"combos": 4,
+"pct_start": 0.57466
+},
+{
+"code": "Q2o",
+"equity": 0.4756,
+"combos": 12,
+"pct_start": 0.57768
+},
+{
+"code": "J2s",
+"equity": 0.4745,
+"combos": 4,
+"pct_start": 0.58673
+},
+{
+"code": "J5o",
+"equity": 0.474,
+"combos": 12,
+"pct_start": 0.58974
+},
+{
+"code": "T5s",
+"equity": 0.4728,
+"combos": 4,
+"pct_start": 0.59879
+},
+{
+"code": "T4s",
+"equity": 0.4679,
+"combos": 4,
+"pct_start": 0.60181
+},
+{
+"code": "J4o",
+"equity": 0.4654,
+"combos": 12,
+"pct_start": 0.60483
+},
+{
+"code": "97o",
+"equity": 0.465,
+"combos": 12,
+"pct_start": 0.61388
+},
+{
+"code": "86s",
+"equity": 0.4648,
+"combos": 4,
+"pct_start": 0.62293
+},
+{
+"code": "T3s",
+"equity": 0.4586,
+"combos": 4,
+"pct_start": 0.62594
+},
+{
+"code": "T6o",
+"equity": 0.458,
+"combos": 12,
+"pct_start": 0.62896
+},
+{
+"code": "T2s",
+"equity": 0.4543,
+"combos": 4,
+"pct_start": 0.63801
+},
+{
+"code": "76s",
+"equity": 0.4532,
+"combos": 4,
+"pct_start": 0.64103
+},
+{
+"code": "95s",
+"equity": 0.4513,
+"combos": 4,
+"pct_start": 0.64404
+},
+{
+"code": "J2o",
+"equity": 0.4501,
+"combos": 12,
+"pct_start": 0.64706
+},
+{
+"code": "85s",
+"equity": 0.4498,
+"combos": 4,
+"pct_start": 0.65611
+},
+{
+"code": "87o",
+"equity": 0.4489,
+"combos": 12,
+"pct_start": 0.65913
+},
+{
+"code": "J3o",
+"equity": 0.4479,
+"combos": 12,
+"pct_start": 0.66817
+},
+{
+"code": "T5o",
+"equity": 0.4459,
+"combos": 12,
+"pct_start": 0.67722
+},
+{
+"code": "96o",
+"equity": 0.4428,
+"combos": 12,
+"pct_start": 0.68627
+},
+{
+"code": "T4o",
+"equity": 0.4416,
+"combos": 12,
+"pct_start": 0.69532
+},
+{
+"code": "75s",
+"equity": 0.438,
+"combos": 4,
+"pct_start": 0.70437
+},
+{
+"code": "94s",
+"equity": 0.4372,
+"combos": 4,
+"pct_start": 0.70739
+},
+{
+"code": "86o",
+"equity": 0.4361,
+"combos": 12,
+"pct_start": 0.71041
+},
+{
+"code": "93s",
+"equity": 0.4353,
+"combos": 4,
+"pct_start": 0.71946
+},
+{
+"code": "65s",
+"equity": 0.4352,
+"combos": 4,
+"pct_start": 0.72247
+},
+{
+"code": "84s",
+"equity": 0.4316,
+"combos": 4,
+"pct_start": 0.72549
+},
+{
+"code": "95o",
+"equity": 0.4296,
+"combos": 12,
+"pct_start": 0.72851
+},
+{
+"code": "76o",
+"equity": 0.4253,
+"combos": 12,
+"pct_start": 0.73756
+},
+{
+"code": "T3o",
+"equity": 0.4241,
+"combos": 12,
+"pct_start": 0.74661
+},
+{
+"code": "92s",
+"equity": 0.4205,
+"combos": 4,
+"pct_start": 0.75566
+},
+{
+"code": "74s",
+"equity": 0.4165,
+"combos": 4,
+"pct_start": 0.75867
+},
+{
+"code": "T2o",
+"equity": 0.4154,
+"combos": 12,
+"pct_start": 0.76169
+},
+{
+"code": "54s",
+"equity": 0.4154,
+"combos": 4,
+"pct_start": 0.77074
+},
+{
+"code": "85o",
+"equity": 0.4115,
+"combos": 12,
+"pct_start": 0.77376
+},
+{
+"code": "64s",
+"equity": 0.4098,
+"combos": 4,
+"pct_start": 0.78281
+},
+{
+"code": "94o",
+"equity": 0.4082,
+"combos": 12,
+"pct_start": 0.78582
+},
+{
+"code": "75o",
+"equity": 0.4082,
+"combos": 12,
+"pct_start": 0.79487
+},
+{
+"code": "83s",
+"equity": 0.4077,
+"combos": 4,
+"pct_start": 0.80392
+},
+{
+"code": "82s",
+"equity": 0.4004,
+"combos": 4,
+"pct_start": 0.80694
+},
+{
+"code": "73s",
+"equity": 0.4,
+"combos": 4,
+"pct_start": 0.80995
+},
+{
+"code": "93o",
+"equity": 0.3996,
+"combos": 12,
+"pct_start": 0.81297
+},
+{
+"code": "84o",
+"equity": 0.3972,
+"combos": 12,
+"pct_start": 0.82202
+},
+{
+"code": "65o",
+"equity": 0.3957,
+"combos": 12,
+"pct_start": 0.83107
+},
+{
+"code": "74o",
+"equity": 0.3921,
+"combos": 12,
+"pct_start": 0.84012
+},
+{
+"code": "63s",
+"equity": 0.39,
+"combos": 4,
+"pct_start": 0.84917
+},
+{
+"code": "53s",
+"equity": 0.3891,
+"combos": 4,
+"pct_start": 0.85219
+},
+{
+"code": "92o",
+"equity": 0.3875,
+"combos": 12,
+"pct_start": 0.8552
+},
+{
+"code": "43s",
+"equity": 0.3866,
+"combos": 4,
+"pct_start": 0.86425
+},
+{
+"code": "54o",
+"equity": 0.3826,
+"combos": 12,
+"pct_start": 0.86727
+},
+{
+"code": "72s",
+"equity": 0.3803,
+"combos": 4,
+"pct_start": 0.87632
+},
+{
+"code": "62s",
+"equity": 0.3795,
+"combos": 4,
+"pct_start": 0.87934
+},
+{
+"code": "83o",
+"equity": 0.3772,
+"combos": 12,
+"pct_start": 0.88235
+},
+{
+"code": "52s",
+"equity": 0.3772,
+"combos": 4,
+"pct_start": 0.8914
+},
+{
+"code": "64o",
+"equity": 0.3766,
+"combos": 12,
+"pct_start": 0.89442
+},
+{
+"code": "42s",
+"equity": 0.3741,
+"combos": 4,
+"pct_start": 0.90347
+},
+{
+"code": "73o",
+"equity": 0.3679,
+"combos": 12,
+"pct_start": 0.90649
+},
+{
+"code": "82o",
+"equity": 0.3668,
+"combos": 12,
+"pct_start": 0.91554
+},
+{
+"code": "53o",
+"equity": 0.3665,
+"combos": 12,
+"pct_start": 0.92459
+},
+{
+"code": "32s",
+"equity": 0.36,
+"combos": 4,
+"pct_start": 0.93363
+},
+{
+"code": "63o",
+"equity": 0.3595,
+"combos": 12,
+"pct_start": 0.93665
+},
+{
+"code": "43o",
+"equity": 0.3483,
+"combos": 12,
+"pct_start": 0.9457
+},
+{
+"code": "52o",
+"equity": 0.3435,
+"combos": 12,
+"pct_start": 0.95475
+},
+{
+"code": "72o",
+"equity": 0.3428,
+"combos": 12,
+"pct_start": 0.9638
+},
+{
+"code": "62o",
+"equity": 0.3361,
+"combos": 12,
+"pct_start": 0.97285
+},
+{
+"code": "42o",
+"equity": 0.3359,
+"combos": 12,
+"pct_start": 0.9819
+},
+{
+"code": "32o",
+"equity": 0.3263,
+"combos": 12,
+"pct_start": 0.99095
+}
+]

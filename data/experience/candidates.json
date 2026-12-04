@@ -1,0 +1,16 @@
+[
+  {"name": "cr_strict", "from_lesson": "Rule 9, 5 of 6 session-3 players: check-raise only real draws and strong top pairs, heads-up",
+   "changes": {"checkraise_eq": 0.50, "checkraise_freq": 0.50}},
+  {"name": "respect_aggression", "from_lesson": "Rules 7/14 + new rules (A1, A3): big flop raises and three-street lines are value; fold one pair",
+   "changes": {"bet_discount": 0.28, "call_margin": 0.10}},
+  {"name": "river_selective", "from_lesson": "Rule 11, 3 players: don't stab rivers that complete draws or help the raiser",
+   "changes": {"river_stab": 0.25}},
+  {"name": "nuts_bigger", "from_lesson": "Rule 13 (B4): bet big with the nuts against callers",
+   "changes": {"size_value": 0.80, "size_river": 0.75}},
+  {"name": "set_mine", "from_lesson": "New rule (A5, B4): set-mine small pairs vs players who stack off with one pair",
+   "changes": {"call_open": 0.14, "call_3bet": 0.10}},
+  {"name": "tight_vs_sticky", "from_lesson": "New rule (B6, B4): tighten steals when the blinds are sticky",
+   "changes": {"open_BTN": 0.36, "open_CO": 0.25}},
+  {"name": "consensus", "from_lesson": "The three changes most players agreed on, combined",
+   "changes": {"checkraise_eq": 0.50, "checkraise_freq": 0.50, "bet_discount": 0.28, "call_margin": 0.10, "river_stab": 0.25}}
+]

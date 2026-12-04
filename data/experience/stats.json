@@ -1,0 +1,154 @@
+{
+ "stats": {
+  "bot": {
+   "cbet": {
+    "rate": 0.75,
+    "n": 20
+   },
+   "cold_call": {
+    "rate": 0.109,
+    "n": 101
+   },
+   "defend_bb": {
+    "rate": 0.361,
+    "n": 36
+   },
+   "fold_to_3bet": {
+    "rate": 0.773,
+    "n": 22
+   },
+   "fold_to_bet": {
+    "rate": 0.459,
+    "n": 37
+   },
+   "fourbet": {
+    "rate": 0.0,
+    "n": 22
+   },
+   "open_BTN": {
+    "rate": 0.462,
+    "n": 13
+   },
+   "open_CO": {
+    "rate": 0.208,
+    "n": 24
+   },
+   "open_HJ": {
+    "rate": 0.25,
+    "n": 36
+   },
+   "open_SB": {
+    "rate": 0.571,
+    "n": 7
+   },
+   "open_UTG": {
+    "rate": 0.191,
+    "n": 47
+   },
+   "postflop_aggr": {
+    "rate": 0.27,
+    "n": 111
+   },
+   "raise_vs_bet": {
+    "rate": 0.054,
+    "n": 37
+   },
+   "threebet": {
+    "rate": 0.015,
+    "n": 137
+   }
+  },
+  "claude": {
+   "cbet": {
+    "rate": 0.853,
+    "n": 68
+   },
+   "cold_call": {
+    "rate": 0.12,
+    "n": 192
+   },
+   "defend_bb": {
+    "rate": 0.722,
+    "n": 79
+   },
+   "fold_to_3bet": {
+    "rate": 0.638,
+    "n": 58
+   },
+   "fold_to_4bet": {
+    "rate": 0.545,
+    "n": 11
+   },
+   "fold_to_bet": {
+    "rate": 0.426,
+    "n": 122
+   },
+   "fourbet": {
+    "rate": 0.138,
+    "n": 58
+   },
+   "open_BTN": {
+    "rate": 0.72,
+    "n": 50
+   },
+   "open_CO": {
+    "rate": 0.302,
+    "n": 63
+   },
+   "open_HJ": {
+    "rate": 0.357,
+    "n": 56
+   },
+   "open_SB": {
+    "rate": 0.571,
+    "n": 14
+   },
+   "open_UTG": {
+    "rate": 0.243,
+    "n": 103
+   },
+   "postflop_aggr": {
+    "rate": 0.323,
+    "n": 390
+   },
+   "raise_vs_bet": {
+    "rate": 0.123,
+    "n": 122
+   },
+   "threebet": {
+    "rate": 0.125,
+    "n": 271
+   }
+  }
+ },
+ "claude_clone_genome": {
+  "open_UTG": 0.23953211009174313,
+  "open_HJ": 0.34374193548387094,
+  "open_CO": 0.30182608695652174,
+  "open_BTN": 0.6910714285714287,
+  "open_SB": 0.5137,
+  "defend_bb": 0.63252,
+  "call_open": 0.08,
+  "threebet_value": 0.06821389891696751,
+  "threebet_bluff": 0.2536880538234329,
+  "call_3bet": 0.0438675,
+  "fourbet_value": 0.027,
+  "light_4bet": 0.287625,
+  "open_size": 2.67,
+  "threebet_mult": 3.3,
+  "value_eq": 0.56,
+  "raise_eq": 0.72,
+  "checkraise_eq": 0.42,
+  "checkraise_freq": 0.6,
+  "cbet_eq": 0.33,
+  "cbet_air": 0.6119783783783784,
+  "bluff_freq": 0.09702272727272726,
+  "river_stab": 0.45,
+  "size_small": 0.33,
+  "size_value": 0.6,
+  "size_river": 0.5,
+  "call_margin": 0.038840625000000004,
+  "bet_discount": 0.18,
+  "commit_frac": 0.8
+ }
+}

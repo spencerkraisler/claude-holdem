@@ -35,5 +35,8 @@ Your browser opens to the table. Pick your opponents, stack size and blinds, and
 ```bash
 python -m holdem.selfplay --players claude,claude,claude,claude,claude --hands 30   # Claude vs Claude
 python -m holdem.stats sessions/<file>.json                                         # VPIP, PFR, aggression, bb/100
-pytest                                                                              # engine tests
+python -m holdem.learn all --gens 25                                                # learn from experience (docs/LEARNING.md)
+pytest                                                                              # tests
 ```
+
+Docs: [Poker basics](docs/POKER_BASICS.md) · [Strategy](docs/STRATEGY.md) · [How the strategy learns](docs/LEARNING.md)
