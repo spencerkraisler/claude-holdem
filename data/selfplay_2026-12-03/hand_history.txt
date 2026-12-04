@@ -1,0 +1,528 @@
+
+=== Hand 1/30 ===  Seat 1 BTN $300, Seat 2 SB $300, Seat 3 BB $300, Seat 4 UTG $300, Seat 5 CO $300
+[hole cards] Seat 1: 8♦ Q♠, Seat 2: 10♥ 2♦, Seat 3: 4♣ 5♣, Seat 4: J♦ 7♦, Seat 5: 2♠ 7♠
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 calls $5
+-- FLOP: 10♠ J♠ 8♠   (pot $17, 2 players)
+Seat 3 checks
+Seat 1 bets $7
+Seat 3 folds
+Seat 1 wins $24 uncontested
+Result: Seat 1 +$9, Seat 2 -$1, Seat 3 -$8
+
+=== Hand 2/30 ===  Seat 1 CO $309, Seat 2 BTN $299, Seat 3 SB $292, Seat 4 BB $300, Seat 5 UTG $300
+[hole cards] Seat 1: 6♣ 4♣, Seat 2: 7♠ 10♠, Seat 3: 9♣ K♣, Seat 4: 10♣ 7♣, Seat 5: 6♦ J♦
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 folds
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 raises to $28
+Seat 4 folds
+Seat 2 folds
+Seat 3 wins $39 uncontested
+Result: Seat 2 -$8, Seat 3 +$11, Seat 4 -$3
+
+=== Hand 3/30 ===  Seat 1 UTG $309, Seat 2 CO $291, Seat 3 BTN $303, Seat 4 SB $297, Seat 5 BB $300
+[hole cards] Seat 1: 8♣ 5♥, Seat 2: 6♠ 7♦, Seat 3: 9♥ Q♣, Seat 4: 5♠ Q♥, Seat 5: 5♦ 4♥
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 calls $5
+-- FLOP: K♣ 3♦ 8♠   (pot $17, 2 players)
+Seat 5 checks
+Seat 3 bets $6
+Seat 5 calls $6
+-- TURN: K♣ 3♦ 8♠ J♥   (pot $29, 2 players)
+Seat 5 checks
+Seat 3 bets $18
+Seat 5 folds
+Seat 3 wins $47 uncontested
+Result: Seat 3 +$15, Seat 4 -$1, Seat 5 -$14
+
+=== Hand 4/30 ===  Seat 1 BB $309, Seat 2 UTG $291, Seat 3 CO $318, Seat 4 BTN $296, Seat 5 SB $286
+[hole cards] Seat 1: 10♥ J♠, Seat 2: 9♠ 5♣, Seat 3: Q♥ 7♣, Seat 4: 10♦ Q♠, Seat 5: 4♦ 9♣
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 1 calls $5
+-- FLOP: K♠ K♦ K♥   (pot $17, 2 players)
+Seat 1 checks
+Seat 4 bets $5
+Seat 1 calls $5
+-- TURN: K♠ K♦ K♥ 8♥   (pot $27, 2 players)
+Seat 1 checks
+Seat 4 checks
+-- RIVER: K♠ K♦ K♥ 8♥ 3♦   (pot $27, 2 players)
+Seat 1 checks
+Seat 4 checks
+SHOWDOWN: Seat 1 10♥ J♠, Seat 4 10♦ Q♠
+  Seat 1: Three of a kind, Seat 4: Three of a kind
+  Main pot $27 -> Seat 4
+Result: Seat 1 -$13, Seat 4 +$14, Seat 5 -$1
+
+=== Hand 5/30 ===  Seat 1 SB $296, Seat 2 BB $291, Seat 3 UTG $318, Seat 4 CO $310, Seat 5 BTN $285
+[hole cards] Seat 1: 10♣ Q♥, Seat 2: 4♦ 8♣, Seat 3: K♦ K♥, Seat 4: 9♠ A♥, Seat 5: 5♥ 7♥
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 raises to $9
+Seat 4 folds
+Seat 5 calls $9
+Seat 1 folds
+Seat 2 folds
+-- FLOP: 7♣ 10♥ K♣   (pot $22, 2 players)
+Seat 3 bets $14
+Seat 5 calls $14
+-- TURN: 7♣ 10♥ K♣ 3♠   (pot $50, 2 players)
+Seat 3 bets $36
+Seat 5 folds
+Seat 3 wins $86 uncontested
+Result: Seat 1 -$1, Seat 2 -$3, Seat 3 +$27, Seat 5 -$23
+
+=== Hand 6/30 ===  Seat 1 BTN $295, Seat 2 SB $288, Seat 3 BB $345, Seat 4 UTG $310, Seat 5 CO $262
+[hole cards] Seat 1: 7♥ 5♠, Seat 2: 8♦ 4♥, Seat 3: K♦ 2♣, Seat 4: 2♠ J♣, Seat 5: Q♦ 4♠
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 wins $4 uncontested
+Result: Seat 2 -$1, Seat 3 +$1
+
+=== Hand 7/30 ===  Seat 1 CO $295, Seat 2 BTN $287, Seat 3 SB $346, Seat 4 BB $310, Seat 5 UTG $262
+[hole cards] Seat 1: 4♣ 8♣, Seat 2: 5♦ Q♥, Seat 3: 10♣ 2♠, Seat 4: A♠ 2♣, Seat 5: 2♦ A♣
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 folds
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 calls $5
+-- FLOP: 8♠ 4♠ 3♠   (pot $17, 2 players)
+Seat 4 checks
+Seat 2 bets $6
+Seat 4 raises to $22
+Seat 2 folds
+Seat 4 wins $45 uncontested
+Result: Seat 2 -$14, Seat 3 -$1, Seat 4 +$15
+
+=== Hand 8/30 ===  Seat 1 UTG $295, Seat 2 CO $273, Seat 3 BTN $345, Seat 4 SB $325, Seat 5 BB $262
+[hole cards] Seat 1: 6♠ A♦, Seat 2: 5♠ 8♦, Seat 3: 7♥ 7♦, Seat 4: 7♣ 9♣, Seat 5: J♦ 10♦
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 raises to $30
+Seat 5 folds
+Seat 3 calls $22
+-- FLOP: 10♠ 2♠ 4♠   (pot $63, 2 players)
+Seat 4 bets $18
+Seat 3 calls $18
+-- TURN: 10♠ 2♠ 4♠ J♠   (pot $99, 2 players)
+Seat 4 checks
+Seat 3 checks
+-- RIVER: 10♠ 2♠ 4♠ J♠ 5♥   (pot $99, 2 players)
+Seat 4 checks
+Seat 3 checks
+SHOWDOWN: Seat 3 7♥ 7♦, Seat 4 7♣ 9♣
+  Seat 3: Pair, Seat 4: High card
+  Main pot $99 -> Seat 3
+Result: Seat 3 +$51, Seat 4 -$48, Seat 5 -$3
+
+=== Hand 9/30 ===  Seat 1 BB $295, Seat 2 UTG $273, Seat 3 CO $396, Seat 4 BTN $277, Seat 5 SB $259
+[hole cards] Seat 1: J♥ 6♥, Seat 2: 8♥ A♥, Seat 3: 4♣ 5♦, Seat 4: 8♦ 8♠, Seat 5: J♣ Q♠
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 calls $8
+Seat 5 calls $7
+Seat 1 calls $5
+-- FLOP: 6♠ 2♥ 9♦   (pot $32, 4 players)
+Seat 5 checks
+Seat 1 checks
+Seat 2 checks
+Seat 4 bets $20
+Seat 5 folds
+Seat 1 calls $20
+Seat 2 folds
+-- TURN: 6♠ 2♥ 9♦ 7♠   (pot $72, 2 players)
+Seat 1 checks
+Seat 4 bets $45
+Seat 1 folds
+Seat 4 wins $117 uncontested
+Result: Seat 1 -$28, Seat 2 -$8, Seat 4 +$44, Seat 5 -$8
+
+=== Hand 10/30 ===  Seat 1 SB $267, Seat 2 BB $265, Seat 3 UTG $396, Seat 4 CO $321, Seat 5 BTN $251
+[hole cards] Seat 1: A♦ J♦, Seat 2: J♠ 5♣, Seat 3: 6♣ J♣, Seat 4: 8♣ 4♣, Seat 5: 7♦ 5♥
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $8
+Seat 1 raises to $30
+Seat 2 folds
+Seat 5 folds
+Seat 1 wins $41 uncontested
+Result: Seat 1 +$11, Seat 2 -$3, Seat 5 -$8
+
+=== Hand 11/30 ===  Seat 1 BTN $278, Seat 2 SB $262, Seat 3 BB $396, Seat 4 UTG $321, Seat 5 CO $243
+[hole cards] Seat 1: 9♥ 6♦, Seat 2: J♠ 6♠, Seat 3: 9♦ 8♥, Seat 4: Q♣ 2♥, Seat 5: K♣ K♠
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 raises to $9
+Seat 1 folds
+Seat 2 folds
+Seat 3 calls $6
+-- FLOP: 4♣ J♥ 3♥   (pot $19, 2 players)
+Seat 3 checks
+Seat 5 bets $13
+Seat 3 folds
+Seat 5 wins $32 uncontested
+Result: Seat 2 -$1, Seat 3 -$9, Seat 5 +$10
+
+=== Hand 12/30 ===  Seat 1 CO $278, Seat 2 BTN $261, Seat 3 SB $387, Seat 4 BB $321, Seat 5 UTG $253
+[hole cards] Seat 1: 8♦ 8♣, Seat 2: 2♦ J♣, Seat 3: 2♠ 7♥, Seat 4: J♠ 6♥, Seat 5: 3♦ 2♥
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 1 wins $12 uncontested
+Result: Seat 1 +$4, Seat 3 -$1, Seat 4 -$3
+
+=== Hand 13/30 ===  Seat 1 UTG $282, Seat 2 CO $261, Seat 3 BTN $386, Seat 4 SB $318, Seat 5 BB $253
+[hole cards] Seat 1: 6♠ 7♦, Seat 2: J♣ 4♣, Seat 3: 5♦ 9♦, Seat 4: 10♥ Q♠, Seat 5: 9♥ 4♦
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 raises to $30
+Seat 5 folds
+Seat 3 calls $22
+-- FLOP: Q♦ K♦ 9♠   (pot $63, 2 players)
+Seat 4 bets $25
+Seat 3 calls $25
+-- TURN: Q♦ K♦ 9♠ 4♥   (pot $113, 2 players)
+Seat 4 checks
+Seat 3 bets $55
+Seat 4 calls $55
+-- RIVER: Q♦ K♦ 9♠ 4♥ A♠   (pot $223, 2 players)
+Seat 4 checks
+Seat 3 checks
+SHOWDOWN: Seat 3 5♦ 9♦, Seat 4 10♥ Q♠
+  Seat 3: Pair, Seat 4: Pair
+  Main pot $223 -> Seat 4
+Result: Seat 3 -$110, Seat 4 +$113, Seat 5 -$3
+
+=== Hand 14/30 ===  Seat 1 BB $282, Seat 2 UTG $261, Seat 3 CO $276, Seat 4 BTN $431, Seat 5 SB $250
+[hole cards] Seat 1: K♣ A♠, Seat 2: 4♦ 5♣, Seat 3: 2♣ A♣, Seat 4: 4♥ 7♣, Seat 5: A♥ K♥
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 raises to $30
+Seat 1 raises to $78
+Seat 3 folds
+Seat 5 raises to $250 (all-in)
+Seat 1 calls $172
+All-in, no more betting. Shown: Seat 1 K♣ A♠, Seat 5 A♥ K♥
+-- FLOP: 5♠ J♣ 10♠   (pot $508, 2 players)
+-- TURN: 5♠ J♣ 10♠ 2♦   (pot $508, 2 players)
+-- RIVER: 5♠ J♣ 10♠ 2♦ 10♣   (pot $508, 2 players)
+  Seat 1: Pair, Seat 5: Pair
+  Main pot $508 -> Seat 5, Seat 1
+Result: Seat 1 +$4, Seat 3 -$8, Seat 5 +$4
+
+=== Hand 15/30 ===  Seat 1 SB $286, Seat 2 BB $261, Seat 3 UTG $268, Seat 4 CO $431, Seat 5 BTN $254
+[hole cards] Seat 1: 4♣ 4♥, Seat 2: A♦ 3♠, Seat 3: 10♣ 3♦, Seat 4: 2♠ 5♠, Seat 5: K♠ 5♦
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $8
+Seat 1 calls $7
+Seat 2 calls $5
+-- FLOP: 8♣ A♣ A♥   (pot $24, 3 players)
+Seat 1 checks
+Seat 2 checks
+Seat 5 bets $8
+Seat 1 calls $8
+Seat 2 calls $8
+-- TURN: 8♣ A♣ A♥ 10♥   (pot $48, 3 players)
+Seat 1 checks
+Seat 2 bets $25
+Seat 5 folds
+Seat 1 folds
+Seat 2 wins $73 uncontested
+Result: Seat 1 -$16, Seat 2 +$32, Seat 5 -$16
+
+=== Hand 16/30 ===  Seat 1 BTN $270, Seat 2 SB $293, Seat 3 BB $268, Seat 4 UTG $431, Seat 5 CO $238
+[hole cards] Seat 1: 4♣ 3♥, Seat 2: A♣ 7♦, Seat 3: 4♠ 10♣, Seat 4: 7♥ J♣, Seat 5: Q♥ K♠
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 raises to $9
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 5 wins $13 uncontested
+Result: Seat 2 -$1, Seat 3 -$3, Seat 5 +$4
+
+=== Hand 17/30 ===  Seat 1 CO $270, Seat 2 BTN $292, Seat 3 SB $265, Seat 4 BB $431, Seat 5 UTG $242
+[hole cards] Seat 1: 5♣ A♦, Seat 2: 3♣ J♦, Seat 3: 2♣ 3♥, Seat 4: 8♥ 9♠, Seat 5: 10♥ 4♦
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 4 calls $5
+-- FLOP: 9♥ 7♥ 7♣   (pot $17, 2 players)
+Seat 4 checks
+Seat 1 bets $6
+Seat 4 raises to $22
+Seat 1 folds
+Seat 4 wins $45 uncontested
+Result: Seat 1 -$14, Seat 3 -$1, Seat 4 +$15
+
+=== Hand 18/30 ===  Seat 1 UTG $256, Seat 2 CO $292, Seat 3 BTN $264, Seat 4 SB $446, Seat 5 BB $242
+[hole cards] Seat 1: A♠ J♦, Seat 2: 4♦ A♣, Seat 3: 6♦ J♠, Seat 4: 8♠ K♣, Seat 5: 9♥ 8♦
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 raises to $9
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 calls $6
+-- FLOP: 9♠ 7♠ 2♠   (pot $19, 2 players)
+Seat 5 checks
+Seat 1 bets $6
+Seat 5 calls $6
+-- TURN: 9♠ 7♠ 2♠ K♥   (pot $31, 2 players)
+Seat 5 checks
+Seat 1 checks
+-- RIVER: 9♠ 7♠ 2♠ K♥ 6♥   (pot $31, 2 players)
+Seat 5 checks
+Seat 1 checks
+SHOWDOWN: Seat 1 A♠ J♦, Seat 5 9♥ 8♦
+  Seat 1: High card, Seat 5: Pair
+  Main pot $31 -> Seat 5
+Result: Seat 1 -$15, Seat 4 -$1, Seat 5 +$16
+
+=== Hand 19/30 ===  Seat 1 BB $241, Seat 2 UTG $292, Seat 3 CO $264, Seat 4 BTN $445, Seat 5 SB $258
+[hole cards] Seat 1: Q♥ 4♦, Seat 2: 9♣ 2♦, Seat 3: K♥ Q♦, Seat 4: 7♦ A♠, Seat 5: J♥ K♦
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 calls $8
+Seat 5 raises to $36
+Seat 1 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 wins $55 uncontested
+Result: Seat 1 -$3, Seat 3 -$8, Seat 4 -$8, Seat 5 +$19
+
+=== Hand 20/30 ===  Seat 1 SB $238, Seat 2 BB $292, Seat 3 UTG $256, Seat 4 CO $437, Seat 5 BTN $277
+[hole cards] Seat 1: 4♠ 9♦, Seat 2: A♦ 9♥, Seat 3: 7♦ 2♥, Seat 4: 10♠ 5♠, Seat 5: 7♥ K♦
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $8
+Seat 1 folds
+Seat 2 raises to $27
+Seat 5 folds
+Seat 2 wins $36 uncontested
+Result: Seat 1 -$1, Seat 2 +$9, Seat 5 -$8
+
+=== Hand 21/30 ===  Seat 1 BTN $237, Seat 2 SB $301, Seat 3 BB $256, Seat 4 UTG $437, Seat 5 CO $269
+[hole cards] Seat 1: 6♥ 9♥, Seat 2: 9♦ 4♣, Seat 3: 2♥ J♠, Seat 4: J♣ 5♣, Seat 5: 4♦ 2♦
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 1 wins $12 uncontested
+Result: Seat 1 +$4, Seat 2 -$1, Seat 3 -$3
+
+=== Hand 22/30 ===  Seat 1 CO $241, Seat 2 BTN $300, Seat 3 SB $253, Seat 4 BB $437, Seat 5 UTG $269
+[hole cards] Seat 1: 4♣ 5♠, Seat 2: 9♥ 6♥, Seat 3: K♦ 5♣, Seat 4: Q♥ 4♦, Seat 5: A♦ Q♣
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 raises to $9
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 wins $13 uncontested
+Result: Seat 3 -$1, Seat 4 -$3, Seat 5 +$4
+
+=== Hand 23/30 ===  Seat 1 UTG $241, Seat 2 CO $300, Seat 3 BTN $252, Seat 4 SB $434, Seat 5 BB $273
+[hole cards] Seat 1: 2♣ 5♣, Seat 2: 9♦ A♣, Seat 3: 10♥ Q♣, Seat 4: 4♠ 7♥, Seat 5: 6♣ 2♦
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 2 wins $12 uncontested
+Result: Seat 2 +$4, Seat 4 -$1, Seat 5 -$3
+
+=== Hand 24/30 ===  Seat 1 BB $241, Seat 2 UTG $304, Seat 3 CO $252, Seat 4 BTN $433, Seat 5 SB $270
+[hole cards] Seat 1: J♣ J♥, Seat 2: J♠ A♣, Seat 3: 2♣ 9♣, Seat 4: Q♣ 10♥, Seat 5: 2♠ 3♣
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 1 raises to $28
+Seat 2 calls $20
+-- FLOP: 7♠ 5♠ K♦   (pot $57, 2 players)
+Seat 1 bets $18
+Seat 2 calls $18
+-- TURN: 7♠ 5♠ K♦ 4♠   (pot $93, 2 players)
+Seat 1 checks
+Seat 2 bets $50
+Seat 1 folds
+Seat 2 wins $143 uncontested
+Result: Seat 1 -$46, Seat 2 +$47, Seat 5 -$1
+
+=== Hand 25/30 ===  Seat 1 SB $195, Seat 2 BB $351, Seat 3 UTG $252, Seat 4 CO $433, Seat 5 BTN $269
+[hole cards] Seat 1: 8♠ 4♠, Seat 2: Q♣ 7♥, Seat 3: A♥ K♦, Seat 4: Q♦ 6♦, Seat 5: 6♥ 8♥
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 raises to $9
+Seat 4 folds
+Seat 5 calls $9
+Seat 1 folds
+Seat 2 folds
+-- FLOP: 2♣ A♦ 5♠   (pot $22, 2 players)
+Seat 3 bets $12
+Seat 5 folds
+Seat 3 wins $34 uncontested
+Result: Seat 1 -$1, Seat 2 -$3, Seat 3 +$13, Seat 5 -$9
+
+=== Hand 26/30 ===  Seat 1 BTN $194, Seat 2 SB $348, Seat 3 BB $265, Seat 4 UTG $433, Seat 5 CO $260
+[hole cards] Seat 1: 10♥ 5♠, Seat 2: 6♣ 2♥, Seat 3: 4♥ 8♥, Seat 4: K♦ 7♠, Seat 5: 6♥ 8♠
+Seat 2 posts SB $1
+Seat 3 posts BB $3
+Seat 4 folds
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 calls $5
+-- FLOP: A♦ 7♦ Q♣   (pot $17, 2 players)
+Seat 3 checks
+Seat 1 bets $6
+Seat 3 raises to $22
+Seat 1 folds
+Seat 3 wins $45 uncontested
+Result: Seat 1 -$14, Seat 2 -$1, Seat 3 +$15
+
+=== Hand 27/30 ===  Seat 1 CO $180, Seat 2 BTN $347, Seat 3 SB $280, Seat 4 BB $433, Seat 5 UTG $260
+[hole cards] Seat 1: 9♥ A♥, Seat 2: 6♦ A♦, Seat 3: Q♥ K♦, Seat 4: 3♣ 8♦, Seat 5: 10♠ 2♦
+Seat 3 posts SB $1
+Seat 4 posts BB $3
+Seat 5 folds
+Seat 1 raises to $8
+Seat 2 raises to $26
+Seat 3 folds
+Seat 4 folds
+Seat 1 calls $18
+-- FLOP: 8♣ 8♠ J♥   (pot $56, 2 players)
+Seat 1 checks
+Seat 2 bets $18
+Seat 1 calls $18
+-- TURN: 8♣ 8♠ J♥ 2♣   (pot $92, 2 players)
+Seat 1 checks
+Seat 2 checks
+-- RIVER: 8♣ 8♠ J♥ 2♣ 2♥   (pot $92, 2 players)
+Seat 1 checks
+Seat 2 checks
+SHOWDOWN: Seat 1 9♥ A♥, Seat 2 6♦ A♦
+  Seat 1: Two pair, Seat 2: Two pair
+  Main pot $92 -> Seat 1, Seat 2
+Result: Seat 1 +$2, Seat 2 +$2, Seat 3 -$1, Seat 4 -$3
+
+=== Hand 28/30 ===  Seat 1 UTG $182, Seat 2 CO $349, Seat 3 BTN $279, Seat 4 SB $430, Seat 5 BB $260
+[hole cards] Seat 1: 4♦ 3♣, Seat 2: 9♠ 7♣, Seat 3: 10♥ K♦, Seat 4: 7♦ A♦, Seat 5: 6♦ J♠
+Seat 4 posts SB $1
+Seat 5 posts BB $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 raises to $30
+Seat 5 folds
+Seat 3 raises to $72
+Seat 4 folds
+Seat 3 wins $105 uncontested
+Result: Seat 3 +$33, Seat 4 -$30, Seat 5 -$3
+
+=== Hand 29/30 ===  Seat 1 BB $182, Seat 2 UTG $349, Seat 3 CO $312, Seat 4 BTN $400, Seat 5 SB $257
+[hole cards] Seat 1: 9♦ 8♣, Seat 2: 7♦ J♦, Seat 3: 2♣ 7♠, Seat 4: 10♦ 10♠, Seat 5: 2♥ 6♠
+Seat 5 posts SB $1
+Seat 1 posts BB $3
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 1 calls $5
+-- FLOP: 6♦ A♦ 4♠   (pot $17, 2 players)
+Seat 1 checks
+Seat 4 bets $6
+Seat 1 calls $6
+-- TURN: 6♦ A♦ 4♠ 3♥   (pot $29, 2 players)
+Seat 1 checks
+Seat 4 checks
+-- RIVER: 6♦ A♦ 4♠ 3♥ 5♠   (pot $29, 2 players)
+Seat 1 bets $20
+Seat 4 folds
+Seat 1 wins $49 uncontested
+Result: Seat 1 +$15, Seat 4 -$14, Seat 5 -$1
+
+=== Hand 30/30 ===  Seat 1 SB $197, Seat 2 BB $349, Seat 3 UTG $312, Seat 4 CO $386, Seat 5 BTN $256
+[hole cards] Seat 1: 4♦ 3♦, Seat 2: J♥ 5♠, Seat 3: 8♠ 4♣, Seat 4: 4♠ 2♣, Seat 5: 4♥ J♠
+Seat 1 posts SB $1
+Seat 2 posts BB $3
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 1 calls $2
+Seat 2 checks
+-- FLOP: 8♣ Q♣ A♥   (pot $6, 2 players)
+Seat 1 checks
+Seat 2 bets $4
+Seat 1 folds
+Seat 2 wins $10 uncontested
+Result: Seat 1 -$3, Seat 2 +$3
+
+##### SESSION OVER #####
+Seat 1: stack $194, buy-ins 1, net -$106
+Seat 2: stack $352, buy-ins 1, net +$52
+Seat 3: stack $312, buy-ins 1, net +$12
+Seat 4: stack $386, buy-ins 1, net +$86
+Seat 5: stack $256, buy-ins 1, net -$44
