@@ -144,7 +144,8 @@ class Table:
             opts['fold'] = True
             opts['call'] = min(to_call, stack)
         others = any(self._can_act(q) for q in self.in_hand() if q != p)
-        if stack > to_call and others:
+        reopened = p not in self.acted      # False only after an incomplete all-in raise
+        if stack > to_call and others and reopened:
             hi = self.street_bet[p] + stack
             lo = self.current_bet + self.last_raise if self.current_bet > 0 else self.bb
             opts['raise'] = (min(lo, hi), hi)
@@ -190,13 +191,18 @@ class Table:
                 raise IllegalAction(f'Amount must be between ${lo} and ${hi} (your total for this street).')
             self._put(p, total - self.street_bet[p])
             size = total - self.current_bet
-            if size >= self.last_raise:
+            full = size >= self.last_raise
+            if full:
                 self.last_raise = size
+            if full or self.current_bet == 0:
+                # a full raise (or any opening bet) re-opens the betting to everyone
+                self.acted = set()
+            # else: an all-in raise smaller than a full raise. Players who already acted
+            # may only call or fold (they stay in self.acted, see legal()).
             verb = 'bets' if self.current_bet == 0 else 'raises to'
             record['kind'] = 'bet' if self.current_bet == 0 else 'raise'
             record['amount'] = total
             self.current_bet = total
-            self.acted = set()
             self._log(f'{name} {verb} ${total}' + (' (all-in)' if self.stacks[p] == 0 else ''))
         else:
             raise IllegalAction(f'Unknown action "{kind}".')
@@ -334,7 +340,6 @@ class Table:
         """What seat p is allowed to see right now (JSON-serialisable)."""
         players = []
         for q in range(self.n):
-            dealt = not self.hand_over or self.hand_no > 0
             cards = None
             if self.hand_no > 0 and q in getattr(self, 'hole', {}):
                 if q == p or q in self.shown:

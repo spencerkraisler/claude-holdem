@@ -2,6 +2,7 @@
 
     python -m holdem.selfplay --players claude,claude,claude,claude,claude --hands 30
     python -m holdem.selfplay --players bot,bot,bot,bot,bot,bot --hands 1000
+    python -m holdem.selfplay --players claude,claude,claude,claude,bot --brief docs/STRATEGY.md
 
 Output goes to sessions/selfplay_<timestamp>.json; summarise it with
     python -m holdem.stats sessions/selfplay_<timestamp>.json
@@ -17,14 +18,14 @@ from .players.claude_player import ClaudePlayer, available_backend, DEFAULT_MODE
 from .players.strategy_bot import StrategyBot
 
 
-def run(kinds, hands, stack=300, sb=1, bb=3, model=DEFAULT_MODEL, verbose=True):
+def run(kinds, hands, stack=300, sb=1, bb=3, model=DEFAULT_MODEL, verbose=True, brief=''):
     backend = available_backend()
     players = []
     for i, k in enumerate(kinds):
         if k == 'claude':
             if not backend:
                 raise SystemExit('No Claude backend: set ANTHROPIC_API_KEY or install the claude CLI.')
-            players.append(ClaudePlayer(f'Claude {i + 1}', backend=backend, model=model))
+            players.append(ClaudePlayer(f'Claude {i + 1}', backend=backend, model=model, brief=brief))
         else:
             players.append(StrategyBot(f'Bot {i + 1}'))
     t = Table([p.name for p in players], stack, sb, bb)
@@ -54,10 +55,12 @@ def main():
     ap.add_argument('--blinds', default='1/3')
     ap.add_argument('--model', default=DEFAULT_MODEL)
     ap.add_argument('--quiet', action='store_true')
+    ap.add_argument('--brief', help='strategy file the Claude players start from, e.g. docs/STRATEGY.md')
     a = ap.parse_args()
     sb, bb = map(int, a.blinds.split('/'))
     kinds = a.players.split(',')
-    t, players = run(kinds, a.hands, a.stack, sb, bb, a.model, verbose=not a.quiet)
+    brief = Path(a.brief).read_text() if a.brief else ''
+    t, players = run(kinds, a.hands, a.stack, sb, bb, a.model, verbose=not a.quiet, brief=brief)
     out = Path('sessions')
     out.mkdir(exist_ok=True)
     path = out / f"selfplay_{time.strftime('%Y%m%d_%H%M%S')}.json"

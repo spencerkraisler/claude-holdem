@@ -113,14 +113,20 @@ class StrategyBot(Player):
     def __init__(self, name, seed=None):
         super().__init__(name)
         self.rng = random.Random(seed)
+        self.last_reason = ''
 
     def decide(self, view):
         me = view['players'][view['seat']]
         legal = view['legal']
         hist = hand_actions(view)
+        self._eq = None
         if view['street'] == 'preflop':
-            return self._preflop(view, me, legal, hist)
-        return self._postflop(view, me, legal, hist)
+            action = self._preflop(view, me, legal, hist)
+            self.last_reason = f"{hand_code(me['cards'])} from {me['position']}: preflop chart says {action[0]}"
+        else:
+            action = self._postflop(view, me, legal, hist)
+            self.last_reason = f"estimated equity {self._eq:.0%} against {self._opp} opponent(s): {action[0]}"
+        return action
 
     # -------------------------------------------------------------- preflop
     def _preflop(self, view, me, legal, hist):
@@ -178,6 +184,7 @@ class StrategyBot(Player):
         live = [p for p in view['players'] if not p['folded'] and p['seat'] != me['seat']]
         opp = max(1, len(live))
         eq = equity(me['cards'], view['board'], opp)
+        self._eq, self._opp = eq, opp
         pot, to_call, street = view['pot'], view['to_call'], view['street']
         r = self.rng.random()
         pf_raises = [h for h in hist if h[0] == 'preflop' and h[2] == 'raises to']

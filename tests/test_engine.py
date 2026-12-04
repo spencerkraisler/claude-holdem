@@ -110,3 +110,31 @@ def test_view_hides_other_cards():
     v = t.view(0)
     assert v['players'][0]['cards'] is not None
     assert v['players'][1]['cards'] is None and v['players'][2]['cards'] is None
+
+
+def test_short_allin_raise_does_not_reopen_betting():
+    t = Table(['a', 'b', 'c'], seed=7)
+    t.stacks[2] = 20                   # seat 2 is the big blind and short
+    t.start_hand()                     # button 0 acts first, SB 1, BB 2
+    t.act(0, 'raise', 9)               # open to 9 (raise of 6)
+    t.act(1, 'call')
+    t.act(2, 'allin')                  # BB shoves to 20: raise of 11 >= 6, a full raise
+    assert 'raise' in t.legal(0)
+    t.act(0, 'raise', 40)              # re-raise to 40 (raise of 20)
+    t.act(1, 'fold')
+    assert t.hand_over or t.to_act is not None
+
+
+def test_incomplete_raise_only_allows_call_or_fold():
+    t = Table(['a', 'b', 'c'], seed=8)
+    t.stacks[2] = 14                   # BB has $14 total
+    t.start_hand()
+    t.act(0, 'raise', 9)               # open to 9 (raise of 6)
+    t.act(1, 'call')
+    t.act(2, 'allin')                  # BB all-in to 14: raise of only 5 < 6, incomplete
+    legal = t.legal(0)
+    assert 'call' in legal and 'raise' not in legal
+    t.act(0, 'call')
+    assert 'raise' not in t.legal(1)
+    t.act(1, 'call')
+    assert t.street == 'flop' or t.hand_over

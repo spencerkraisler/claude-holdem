@@ -83,16 +83,29 @@
   .modal p { color: var(--muted); margin: 0 0 14px; }
   .row { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; gap: 10px; }
   .row select, .row input { background: #0f1512; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 7px; font: inherit; width: 160px; }
-  .banner { position: absolute; left: 50%; bottom: 3%; transform: translateX(-50%); background: rgba(14,20,17,.95);
+  .banner { position: absolute; left: 50%; top: 66%; transform: translateX(-50%); background: rgba(14,20,17,.95);
             border: 1px solid var(--accent); padding: 8px 14px; border-radius: 10px; font-weight: 600; white-space: nowrap; }
   .error { color: var(--red); font-size: 13px; min-height: 18px; }
+  .scores table { width: 100%; border-collapse: collapse; }
+  .scores th { color: var(--muted); font-weight: 500; font-size: 11px; text-align: right; padding: 0 0 4px; }
+  .scores th:first-child, .scores td:first-child { text-align: left; }
+  .scores td { text-align: right; padding: 2px 0; }
+  #thoughts { font-size: 13px; margin-bottom: 12px; max-height: 210px; overflow-y: auto; }
+  #thoughts .t { padding: 5px 0; border-bottom: 1px solid #1f2924; }
+  #thoughts .who { color: var(--gold); font-weight: 600; }
+  #thoughts .why { color: var(--muted); font-style: italic; }
+  kbd { background: #24302a; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 11px; }
+  .header-actions { display: flex; gap: 8px; }
 </style>
 </head>
 <body>
 <header>
   <h1>♠ Claude Hold'em</h1>
   <div class="meta" id="meta"></div>
-  <button id="newBtn">New game</button>
+  <div class="header-actions">
+    <button id="dlBtn" title="Download this session's hand history (JSON)">Download history</button>
+    <button id="newBtn">New game</button>
+  </div>
 </header>
 
 <main>
@@ -127,6 +140,10 @@
   <aside>
     <h2>Session</h2>
     <div class="scores" id="scores"></div>
+    <div id="thoughtsWrap" hidden>
+      <h2>What the AIs were thinking</h2>
+      <div id="thoughts"></div>
+    </div>
     <h2>Hand log</h2>
     <div id="log"></div>
   </aside>
@@ -152,7 +169,16 @@
 
 <script>
 const $ = id => document.getElementById(id);
-let S = null, busy = false, stepping = false;
+let S = null, busy = false, stepping = false, STATS = [], statsHand = -1;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+// the engine writes third person ("You calls"); fix it for the human seat
+const youGrammar = s => s.replace(/\bYou (post|fold|check|call|bet|raise|win|rebuy|show)s\b/g, 'You $1');
+
+async function refreshStats() {
+  if (!S || !S.started || !S.hand_over || statsHand === S.hand_no) return;
+  statsHand = S.hand_no;
+  try { STATS = await api('/api/stats'); render(); } catch (e) { /* stats are optional */ }
+}
 
 // seat anchor points around the oval, seat 0 (you) at the bottom
 const ANCHORS = {
@@ -225,13 +251,24 @@ function render() {
 
   // log
   const log = $('log'); log.innerHTML = '';
-  S.log.forEach(t => { const d = document.createElement('div'); d.textContent = t;
+  S.log.forEach(t => { const d = document.createElement('div'); d.textContent = youGrammar(t);
     if (t.startsWith('---')) d.className = 'hdr'; log.appendChild(d); });
   log.scrollTop = log.scrollHeight;
 
   // scores
-  $('scores').innerHTML = S.players.map(p =>
-    `<div><span>${p.name}</span><span class="${p.net >= 0 ? 'pos-net' : 'neg-net'}">${p.net >= 0 ? '+' : ''}${money(p.net)}</span></div>`).join('');
+  const st = {}; STATS.forEach(r => st[r.name] = r);
+  $('scores').innerHTML = '<table><tr><th>Player</th><th title="% of hands voluntarily played">VPIP</th>'
+    + '<th title="% of hands raised preflop">PFR</th><th title="postflop (bets+raises)/calls">AF</th><th>Net</th></tr>'
+    + S.players.map(p => { const r = st[p.name];
+      return `<tr><td>${p.name}</td><td>${r ? r.vpip + '%' : '–'}</td><td>${r ? r.pfr + '%' : '–'}</td>`
+        + `<td>${r ? r.af : '–'}</td><td class="${p.net >= 0 ? 'pos-net' : 'neg-net'}">${p.net >= 0 ? '+' : ''}${money(p.net)}</td></tr>`;
+    }).join('') + '</table>';
+  // AI reasoning, revealed after the hand
+  const th = S.thoughts || [];
+  $('thoughtsWrap').hidden = !th.length;
+  $('thoughts').innerHTML = th.map(x =>
+    `<div class="t"><span class="who">${esc(x.name)}</span> · ${esc(x.street)}: ${esc(youGrammar(x.action).replace(x.name + ' ', ''))}<br>`
+    + `<span class="why">${esc(x.reason)}</span></div>`).join('');
 
   // banner
   const banner = $('banner');
@@ -260,10 +297,11 @@ function render() {
     $('raiseBtn').textContent = 'Raise';
   }
   const me = S.players[0];
-  $('hint').textContent = S.hand_over ? '' : myTurn
-    ? `Your turn. To call: ${money(S.to_call)}. Bet amounts are your total for this street.`
+  $('hint').textContent = S.hand_over ? 'Press N or click Next hand.' : myTurn
+    ? `Your turn. To call: ${money(S.to_call)}. Bet amounts are your total for this street. Keys: F fold · C check/call · R bet/raise`
     : `Waiting for ${S.players[S.to_act]?.name || '…'}`;
   $('error').textContent = S.last_error && !myTurn ? 'Claude backend issue: ' + S.last_error : '';
+  refreshStats();
 }
 
 async function pump() {
@@ -304,12 +342,22 @@ document.querySelectorAll('[data-frac]').forEach(b => b.onclick = () => {
   $('amount').value = v; $('slider').value = v; render();
 });
 $('nextBtn').onclick = async () => { S = await api('/api/next', {}); render(); pump(); };
+$('dlBtn').onclick = () => { if (S && S.started) window.location = '/api/history'; };
+document.addEventListener('keydown', e => {
+  if (!S || !S.started || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+  const k = e.key.toLowerCase();
+  if (k === 'n' && !$('nextBtn').hidden) $('nextBtn').click();
+  else if (k === 'f' && !$('foldBtn').disabled) $('foldBtn').click();
+  else if (k === 'c' && !$('callBtn').disabled) $('callBtn').click();
+  else if (k === 'r' && !$('raiseBtn').disabled) $('raiseBtn').click();
+});
 $('newBtn').onclick = () => { $('setup').style.display = 'flex'; };
 $('startBtn').onclick = async () => {
   const kind = $('optOpp').value;
   const opponents = kind === 'mix' ? ['claude', 'bot', 'claude', 'bot', 'claude'] : Array(5).fill(kind);
   const [sb, bb] = $('optBlinds').value.split('/').map(Number);
   S = await api('/api/new', {opponents, stack: +$('optStack').value, sb, bb, model: $('optModel').value});
+  STATS = []; statsHand = -1;
   $('setup').style.display = 'none';
   render(); pump();
 };

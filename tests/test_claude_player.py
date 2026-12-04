@@ -4,8 +4,9 @@ from holdem.players.claude_player import ClaudePlayer, describe_state, parse_rep
 
 
 def test_parse_reply():
-    assert parse_reply('Sure. {"action": "raise", "amount": 12.0, "notes": "x"}') == ('raise', 12, 'x')
-    assert parse_reply('{"action":"Fold"}') == ('fold', None, '')
+    assert parse_reply('Sure. {"action": "raise", "amount": 12.0, "notes": "x", "reason": "value"}') \
+        == ('raise', 12, 'x', 'value')
+    assert parse_reply('{"action":"Fold"}') == ('fold', None, '', '')
 
 
 def test_prompt_hides_other_cards():
@@ -55,3 +56,17 @@ def test_illegal_size_is_clamped():
     lo, hi = view['legal']['raise']
     assert clamp_action(view, 'raise', 1) == ('raise', lo)
     assert clamp_action(view, 'raise', 10**6) == ('raise', hi)
+
+
+def test_brief_goes_into_system_prompt():
+    seen = {}
+
+    class Spy(ClaudePlayer):
+        def _ask(self, system, user):
+            seen['system'] = system
+            return '{"action": "fold"}'
+
+    t = Table(['You', 'C1'], seed=5)
+    t.start_hand()
+    Spy('C', backend='api', brief='Always open to 2.7bb.').decide(t.view(t.to_act))
+    assert 'Always open to 2.7bb.' in seen['system']

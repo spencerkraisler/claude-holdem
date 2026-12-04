@@ -10,7 +10,8 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
 from .engine import Table, IllegalAction
-from .players.base import clamp_action
+from .players.base import clamp_action, fallback_action
+from .stats import compute as compute_stats
 from .players.claude_player import ClaudePlayer, available_backend, DEFAULT_MODEL
 from .players.strategy_bot import StrategyBot
 
@@ -45,16 +46,21 @@ def _state():
     v['kinds'] = ['human'] + [p.kind for p in game['players'][1:]]
     v['backend'] = available_backend()
     v['last_error'] = game.get('last_error')
+    # AI reasoning is revealed only once the hand is over
+    v['thoughts'] = game['thoughts'].get(t.hand_no, []) if t.hand_over else []
     return v
 
 
-def _save():
+def _session_data():
     t = game['table']
-    SESSIONS.mkdir(parents=True, exist_ok=True)
-    data = {'names': t.names, 'kinds': ['human'] + [p.kind for p in game['players'][1:]],
+    return {'names': t.names, 'kinds': ['human'] + [p.kind for p in game['players'][1:]],
             'stack': t.start_stack, 'sb': t.sb, 'bb': t.bb, 'buyins': t.buyins,
             'stacks': t.stacks, 'history': t.history, 'actions': t.actions}
-    (SESSIONS / f"session_{game['id']}.json").write_text(json.dumps(data, indent=1))
+
+
+def _save():
+    SESSIONS.mkdir(parents=True, exist_ok=True)
+    (SESSIONS / f"session_{game['id']}.json").write_text(json.dumps(_session_data(), indent=1))
 
 
 @app.get('/')
@@ -81,7 +87,7 @@ def new_game(cfg: NewGame):
     with lock:
         game.clear()
         game.update(table=Table(names, cfg.stack, cfg.sb, cfg.bb), players=players,
-                    id=time.strftime('%Y%m%d_%H%M%S'))
+                    id=time.strftime('%Y%m%d_%H%M%S'), thoughts={})
         game['table'].start_hand()
         return _state()
 
@@ -112,18 +118,29 @@ def step():
         seat = t.to_act
         view = t.view(seat, log_hands=3)
         player = game['players'][seat]
+        table_at_start = t
     # think outside the lock so /api/state stays responsive
-    action, amount = player.decide(view)
+    try:
+        action, amount = player.decide(view)
+    except Exception as e:          # never let one bad decision freeze the table
+        action, amount = fallback_action(view)
+        player.last_error = f'{type(e).__name__}: {e}'
     with lock:
-        t = game['table']
-        if t.hand_over or t.to_act != seat:
-            return _state()
+        t = game.get('table')
+        if t is not table_at_start or t.hand_over or t.to_act != seat:
+            return _state()        # a new game was started, or the hand moved on, while thinking
         action, amount = clamp_action(view, action, amount)
+        n_events = len(t.events)
         try:
             t.act(seat, action, amount)
         except IllegalAction:
             t.act(seat, *clamp_action(view, 'check', None))
         game['last_error'] = getattr(player, 'last_error', None)
+        reason = getattr(player, 'last_reason', '')
+        if reason:
+            game['thoughts'].setdefault(t.hand_no, []).append(
+                {'name': player.name, 'street': view['street'], 'action': t.events[n_events]['text'],
+                 'reason': reason})
         if t.hand_over:
             _save()
         return _state()
@@ -146,5 +163,13 @@ def history():
     with lock:
         if not game:
             raise HTTPException(400, 'No game.')
-        t = game['table']
-        return JSONResponse({'names': t.names, 'history': t.history, 'actions': t.actions})
+        return JSONResponse(_session_data(), headers={
+            'Content-Disposition': f"attachment; filename=holdem_session_{game['id']}.json"})
+
+
+@app.get('/api/stats')
+def stats():
+    with lock:
+        if not game or not game['table'].history:
+            return []
+        return compute_stats(_session_data())
