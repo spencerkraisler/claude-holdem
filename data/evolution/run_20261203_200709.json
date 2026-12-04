@@ -1,0 +1,290 @@
+{
+ "champion": {
+  "open_UTG": 0.2342440467750943,
+  "open_HJ": 0.2593144639290397,
+  "open_CO": 0.42903146278188425,
+  "open_BTN": 0.6050497757232373,
+  "open_SB": 0.13137781717242172,
+  "defend_bb": 0.3929655124554244,
+  "call_open": 0.0751778890310253,
+  "threebet_value": 0.0874382426230822,
+  "threebet_bluff": 0.0804779362243944,
+  "call_3bet": 0.10997901173698613,
+  "fourbet_value": 0.013354500627027449,
+  "light_4bet": 0.18985764265082988,
+  "open_size": 2.1369271513750894,
+  "threebet_mult": 3.607685174920341,
+  "value_eq": 0.4465465548579236,
+  "raise_eq": 0.6163776462457018,
+  "checkraise_eq": 0.4377160329298458,
+  "checkraise_freq": 0.6968546734615841,
+  "cbet_eq": 0.3250669648137396,
+  "cbet_air": 0.10645418133026249,
+  "bluff_freq": 0.0,
+  "river_stab": 0.7173659914379905,
+  "size_small": 0.3152540523643571,
+  "size_value": 1.2,
+  "size_river": 0.787692406023213,
+  "call_margin": 0.15237478061698936,
+  "bet_discount": 0.2985373695841678,
+  "commit_frac": 0.8052119526991163
+ },
+ "champion_name": "g23c1",
+ "history": [
+  {
+   "gen": 0,
+   "best": "set_mine",
+   "best_fit": 18.9,
+   "mean_fit": -0.8
+  },
+  {
+   "gen": 1,
+   "best": "g1c8",
+   "best_fit": 23.2,
+   "mean_fit": 1.8
+  },
+  {
+   "gen": 2,
+   "best": "g1c7",
+   "best_fit": 17.5,
+   "mean_fit": -5.4
+  },
+  {
+   "gen": 3,
+   "best": "g3c2",
+   "best_fit": 15.4,
+   "mean_fit": 3.5
+  },
+  {
+   "gen": 4,
+   "best": "g4c3",
+   "best_fit": 8.4,
+   "mean_fit": 0.4
+  },
+  {
+   "gen": 5,
+   "best": "g5c0",
+   "best_fit": 12.8,
+   "mean_fit": -1.7
+  },
+  {
+   "gen": 6,
+   "best": "g6c8",
+   "best_fit": 16.4,
+   "mean_fit": -3.1
+  },
+  {
+   "gen": 7,
+   "best": "g6c8",
+   "best_fit": 20.3,
+   "mean_fit": 0.0
+  },
+  {
+   "gen": 8,
+   "best": "g7c1",
+   "best_fit": 24.8,
+   "mean_fit": 1.1
+  },
+  {
+   "gen": 9,
+   "best": "g9c5",
+   "best_fit": 28.4,
+   "mean_fit": -1.8
+  },
+  {
+   "gen": 10,
+   "best": "g10c4",
+   "best_fit": 33.8,
+   "mean_fit": 1.2
+  },
+  {
+   "gen": 11,
+   "best": "g11c2",
+   "best_fit": 29.1,
+   "mean_fit": 1.0
+  },
+  {
+   "gen": 12,
+   "best": "g12c2",
+   "best_fit": 24.0,
+   "mean_fit": -0.6
+  },
+  {
+   "gen": 13,
+   "best": "g12c2",
+   "best_fit": 17.1,
+   "mean_fit": -2.3
+  },
+  {
+   "gen": 14,
+   "best": "g12c2",
+   "best_fit": 28.8,
+   "mean_fit": 3.1
+  },
+  {
+   "gen": 15,
+   "best": "g15c5",
+   "best_fit": 19.7,
+   "mean_fit": 1.9
+  },
+  {
+   "gen": 16,
+   "best": "g16c3",
+   "best_fit": 19.4,
+   "mean_fit": 2.8
+  },
+  {
+   "gen": 17,
+   "best": "g16c3",
+   "best_fit": 28.1,
+   "mean_fit": 1.2
+  },
+  {
+   "gen": 18,
+   "best": "g17c6",
+   "best_fit": 38.1,
+   "mean_fit": -0.6
+  },
+  {
+   "gen": 19,
+   "best": "g19c5",
+   "best_fit": 14.0,
+   "mean_fit": 1.8
+  },
+  {
+   "gen": 20,
+   "best": "g20c7",
+   "best_fit": 10.7,
+   "mean_fit": 1.7
+  },
+  {
+   "gen": 21,
+   "best": "g21c1",
+   "best_fit": 19.3,
+   "mean_fit": 1.2
+  },
+  {
+   "gen": 22,
+   "best": "g22c0",
+   "best_fit": 20.7,
+   "mean_fit": 1.1
+  },
+  {
+   "gen": 23,
+   "best": "g23c1",
+   "best_fit": 11.7,
+   "mean_fit": -0.3
+  },
+  {
+   "gen": 24,
+   "best": "g24c3",
+   "best_fit": 20.5,
+   "mean_fit": 1.8
+  }
+ ],
+ "validation": {
+  "vs_bot_v2": [
+   -23.50925925925926,
+   14.74846208814994
+  ],
+  "vs_default": [
+   9.52777777777778,
+   8.924037562853592
+  ],
+  "vs_claude_clone": [
+   8.487654320987653,
+   14.207836552475651
+  ],
+  "hands_each": 7200
+ },
+ "selection": [
+  {
+   "name": "g23c1",
+   "vs_default": -0.3086419753086401,
+   "se": 17.938392682248807
+  },
+  {
+   "name": "hof_g23",
+   "vs_default": -0.3086419753086401,
+   "se": 17.938392682248807
+  },
+  {
+   "name": "hof_g21",
+   "vs_default": -2.3379629629629637,
+   "se": 13.106851182813337
+  },
+  {
+   "name": "g24c3",
+   "vs_default": -2.98611111111111,
+   "se": 8.78063524439881
+  },
+  {
+   "name": "hof_g24",
+   "vs_default": -2.98611111111111,
+   "se": 8.78063524439881
+  },
+  {
+   "name": "g24c8",
+   "vs_default": -10.555555555555554,
+   "se": 19.9884193978383
+  },
+  {
+   "name": "hof_g22",
+   "vs_default": -24.598765432098766,
+   "se": 12.805195629370019
+  }
+ ],
+ "changes_vs_default": [
+  "size_value: 0.60 -> 1.20",
+  "threebet_value: 0.04 -> 0.09",
+  "call_margin: 0.06 -> 0.15",
+  "open_size: 2.67 -> 2.14",
+  "open_SB: 0.38 -> 0.13",
+  "size_river: 0.50 -> 0.79",
+  "value_eq: 0.56 -> 0.45",
+  "raise_eq: 0.72 -> 0.62",
+  "river_stab: 0.45 -> 0.72",
+  "bet_discount: 0.18 -> 0.30",
+  "fourbet_value: 0.03 -> 0.01",
+  "open_CO: 0.30 -> 0.43",
+  "open_BTN: 0.45 -> 0.61",
+  "bluff_freq: 0.10 -> 0.00",
+  "call_3bet: 0.07 -> 0.11",
+  "threebet_mult: 3.30 -> 3.61",
+  "light_4bet: 0.30 -> 0.19",
+  "open_UTG: 0.18 -> 0.23",
+  "cbet_air: 0.00 -> 0.11",
+  "checkraise_freq: 0.60 -> 0.70"
+ ],
+ "clone": {
+  "open_UTG": 0.23953211009174313,
+  "open_HJ": 0.34374193548387094,
+  "open_CO": 0.30182608695652174,
+  "open_BTN": 0.6910714285714287,
+  "open_SB": 0.5137,
+  "defend_bb": 0.63252,
+  "call_open": 0.08,
+  "threebet_value": 0.06821389891696751,
+  "threebet_bluff": 0.2536880538234329,
+  "call_3bet": 0.0438675,
+  "fourbet_value": 0.027,
+  "light_4bet": 0.287625,
+  "open_size": 2.67,
+  "threebet_mult": 3.3,
+  "value_eq": 0.56,
+  "raise_eq": 0.72,
+  "checkraise_eq": 0.42,
+  "checkraise_freq": 0.6,
+  "cbet_eq": 0.33,
+  "cbet_air": 0.6119783783783784,
+  "bluff_freq": 0.09702272727272726,
+  "river_stab": 0.45,
+  "size_small": 0.33,
+  "size_value": 0.6,
+  "size_river": 0.5,
+  "call_margin": 0.038840625000000004,
+  "bet_discount": 0.18,
+  "commit_frac": 0.8
+ },
+ "time": "2026-12-03 20:07"
+}
