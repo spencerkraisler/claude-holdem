@@ -4,8 +4,9 @@ See docs/STRATEGY.md for the reasoning behind each rule. The bot needs no networ
 and decides in well under a second. It is deliberately simple:
 
   preflop : position-dependent opening ranges, 3-bet/call/fold by hand tier
-  postflop: Monte Carlo equity against the number of live opponents,
-            discounted when facing aggression, then bet/raise/call/fold thresholds
+  postflop: Monte Carlo equity against each live opponent's likely range (read from
+            their preflop actions), discounted when facing aggression, then
+            bet/raise/call/fold thresholds
 """
 import random
 
@@ -54,24 +55,66 @@ OPEN = {
     'SB':   _expand('22+, A2s+, K7s+, Q8s+, J8s+, T8s+, 97s+, 87s, 76s, 65s, A5o+, K9o+, QTo+, JTo'),
     'BTN/SB': _expand('22+, A2s+, K2s+, Q5s+, J7s+, T7s+, 96s+, 85s+, 75s+, 64s+, 54s, A2o+, K7o+, Q9o+, J9o+, T8o+, 98o'),
 }
-DEFEND_BB = _expand('22+, A2s+, K6s+, Q8s+, J8s+, T8s+, 97s+, 86s+, 76s, 65s, A7o+, KTo+, QTo+, JTo')
+DEFEND_BB = _expand('22+, A2s+, K5s+, Q7s+, J8s+, T7s+, 96s+, 86s+, 75s+, 65s, 54s, '
+                    'A5o+, K9o+, Q9o+, J9o+, T9o, 98o')
+JAM_4BET = _expand('QQ+, AKs, AKo')                  # facing a 4-bet: shove these, fold the rest
+
+# Likely holdings of an opponent, judged from their preflop action (used for equity).
+RANGE_OPEN = OPEN['HJ'] | OPEN['CO']
+RANGE_CALL = DEFEND_BB | OPEN['CO']
+RANGE_3BET = _expand('88+, ATs+, KTs+, QJs, AJo+, KQo, A5s, A4s')
+RANGE_4BET = _expand('TT+, AQs+, AKo, A5s')
 
 
 # ---------------------------------------------------------------- postflop equity
 def equity(hole, board, opponents, sims=250):
+    """Win probability against opponents' hands.
+
+    opponents: an int (that many random hands) or a list with one entry per opponent,
+    each a set of hand codes (their likely range) or None (any two cards).
+    """
+    ranges = [None] * opponents if isinstance(opponents, int) else list(opponents)
     deck = [c for c in DECK if c not in hole and c not in board]
-    need = 2 * opponents + 5 - len(board)
     wins = 0.0
     for _ in range(sims):
-        smp = rng.sample(deck, need)
-        b = board + smp[2 * opponents:]
+        pool = deck[:]
+        rng.shuffle(pool)
+        hands = []
+        for rg in ranges:
+            pick = None
+            if rg:
+                for _try in range(40):          # rejection-sample a hand from the range
+                    i, j = rng.sample(range(len(pool)), 2)
+                    if hand_code([pool[i], pool[j]]) in rg:
+                        pick = (i, j)
+                        break
+            if pick is None:
+                pick = (0, 1)
+            i, j = sorted(pick, reverse=True)
+            hands.append([pool.pop(i), pool.pop(j)])
+        b = board + pool[:5 - len(board)]
         me = best_hand(hole + b)
-        best_opp = max(best_hand(smp[2 * i:2 * i + 2] + b) for i in range(opponents))
+        best_opp = max(best_hand(h + b) for h in hands)
         if me > best_opp:
             wins += 1
         elif me == best_opp:
             wins += 0.5
     return wins / sims
+
+
+def opponent_range(name, hist):
+    """Likely range of `name` from this hand's preflop actions."""
+    level, best = 0, None            # level = number of raises so far
+    for street, who, verb, _ in hist:
+        if street != 'preflop':
+            break
+        if verb == 'raises to':
+            level += 1
+            if who == name:
+                best = RANGE_OPEN if level == 1 else RANGE_3BET if level == 2 else RANGE_4BET
+        elif verb == 'calls' and who == name and best is None:
+            best = RANGE_CALL if level <= 1 else RANGE_3BET
+    return best
 
 
 def hand_actions(view):
@@ -105,15 +148,18 @@ class StrategyBot(Player):
     threebet_oop = 3.6
     squeeze_mult = 4.0      # squeeze: 4x the open + 1x per caller
     light_4bet = 0.30       # how often to 4-bet a blocker hand vs a wide 3-bettor in position
-    value_eq = 0.62         # equity to bet for value
-    raise_eq = 0.78         # equity to raise a bet for value
-    checkraise_eq = 0.50    # equity (draws / top pair) to check-raise a small bet
+    max_light_4bets = 2     # session 2: light-4-bet the same player at most twice
+    value_eq = 0.56         # equity (vs likely ranges) to bet for value
+    raise_eq = 0.72         # equity to raise a bet for value
+    checkraise_eq = 0.42    # equity (draws / top pair) to check-raise a small bet
+    cbet_eq = 0.33          # minimum equity for a small c-bet heads-up
     river_stab = 0.45       # stab frequency when the aggressor checked back the turn
 
     def __init__(self, name, seed=None):
         super().__init__(name)
         self.rng = random.Random(seed)
         self.last_reason = ''
+        self.light_4bets = {}           # opponent name -> light 4-bets made against them
 
     def decide(self, view):
         me = view['players'][view['seat']]
@@ -154,9 +200,9 @@ class StrategyBot(Player):
         in_position = pos in ('BTN', 'CO', 'BTN/SB')
         call_frac = legal.get('call', 0) / max(1, me['stack'] + me['bet'])
         if len(raises) == 1:                             # facing an open
-            if callers_after_raise and 'raise' in legal and (
-                    code in TIER1 or (pos in ('SB', 'BB') and code in TIER2 and self.rng.random() < 0.5)):
-                return self._raise_to(legal, cur * (self.squeeze_mult + callers_after_raise))   # squeeze
+            # session 2: squeezes got called by pairs, so squeeze for value only
+            if callers_after_raise and 'raise' in legal and code in TIER1:
+                return self._raise_to(legal, cur * (self.squeeze_mult + callers_after_raise))
             if code in TIER1 and 'raise' in legal:
                 return self._raise_to(legal, cur * (self.threebet_ip if in_position else self.threebet_oop))
             if code in TIER2:
@@ -166,15 +212,22 @@ class StrategyBot(Player):
             if in_position and code in OPEN['CO'] and cur <= 3 * bb and not callers_after_raise:
                 return ('call', None)
             return self._fold(legal)
-        # facing a 3-bet or more
-        if code in _expand('QQ+, AKs, AKo') and 'raise' in legal:
+        if len(raises) >= 3:
+            # session 2: facing a 4-bet or a 5-bet shove, jam or fold; never flat a dominated hand
+            if code in JAM_4BET:
+                return ('allin', None) if 'raise' in legal else ('call', None)
+            return self._fold(legal)
+        # facing a 3-bet
+        three_bettor = raises[-1][1]
+        if code in JAM_4BET and 'raise' in legal:
             return self._raise_to(legal, cur * 2.4)
-        if len(raises) == 2 and in_position and blocker and 'raise' in legal \
-                and self.rng.random() < self.light_4bet:
+        if in_position and blocker and 'raise' in legal and self.rng.random() < self.light_4bet \
+                and self.light_4bets.get(three_bettor, 0) < self.max_light_4bets:
+            self.light_4bets[three_bettor] = self.light_4bets.get(three_bettor, 0) + 1
             return self._raise_to(legal, cur * 2.4)      # light 4-bet with an A/K blocker
         if code in TIER1 and call_frac < 0.35:
             return ('call', None)
-        if code in TIER2 and len(raises) == 2 and in_position and call_frac < 0.15:
+        if code in TIER2 and in_position and call_frac < 0.15:
             return ('call', None)
         return self._fold(legal)
 
@@ -183,7 +236,10 @@ class StrategyBot(Player):
         name = me['name']
         live = [p for p in view['players'] if not p['folded'] and p['seat'] != me['seat']]
         opp = max(1, len(live))
-        eq = equity(me['cards'], view['board'], opp)
+        # session 2: equity against random hands overrated board-heavy holdings
+        # (77 on A-A-A shoved into TT), so weigh each opponent's likely range
+        ranges = [opponent_range(p['name'], hist) for p in live] or [None]
+        eq = equity(me['cards'], view['board'], ranges)
         self._eq, self._opp = eq, opp
         pot, to_call, street = view['pot'], view['to_call'], view['street']
         r = self.rng.random()
@@ -198,9 +254,11 @@ class StrategyBot(Player):
             if 'raise' not in legal:
                 return ('check', None)
             if eq > self.value_eq:
-                return self._raise_to(legal, max(view['bb'], (0.66 if eq > 0.8 else 0.5) * pot))
+                # session 2: callers pay off 40-60% pot but fold pairs to jams
+                size = 0.5 if street == 'river' else (0.66 if eq > 0.75 else 0.5)
+                return self._raise_to(legal, max(view['bb'], size * pot))
             # lesson: c-bet with equity or as a small stab heads-up, not with pure air into raisers
-            if street == 'flop' and i_was_aggressor and opp == 1 and eq > 0.38:
+            if street == 'flop' and i_was_aggressor and opp == 1 and eq > self.cbet_eq:
                 return self._raise_to(legal, max(view['bb'], 0.33 * pot))
             # lesson: when the turn checks through, the field is capped; stab the river
             if street == 'river' and prev_checked_through and opp <= 2 and r < self.river_stab:
@@ -233,6 +291,6 @@ class StrategyBot(Player):
     def _raise_to(self, legal, target):
         lo, hi = legal['raise']
         t = int(round(max(lo, min(hi, target))))
-        if t > 0.6 * hi:        # committing most of the stack anyway: just shove
+        if t > 0.8 * hi:        # committing nearly all of the stack anyway: just shove
             t = hi
         return ('raise', t)

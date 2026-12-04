@@ -1,0 +1,5822 @@
+{
+ "names": [
+  "Seat 1",
+  "Seat 2",
+  "Seat 3",
+  "Seat 4",
+  "Seat 5",
+  "Seat 6"
+ ],
+ "kinds": [
+  "claude",
+  "claude",
+  "claude",
+  "claude",
+  "claude",
+  "bot"
+ ],
+ "stack": 300,
+ "sb": 1,
+ "bb": 3,
+ "buyins": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "stacks": [
+  291,
+  560,
+  218,
+  282,
+  389,
+  60
+ ],
+ "history": [
+  {
+   "hand": 1,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "6c",
+     "Kh"
+    ],
+    "1": [
+     "4d",
+     "5h"
+    ],
+    "2": [
+     "4h",
+     "2h"
+    ],
+    "3": [
+     "8d",
+     "Jc"
+    ],
+    "4": [
+     "8s",
+     "8h"
+    ],
+    "5": [
+     "3c",
+     "Ah"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    -1,
+    -3,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "hand": 2,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "Qh",
+     "2s"
+    ],
+    "1": [
+     "3d",
+     "6h"
+    ],
+    "2": [
+     "7c",
+     "4d"
+    ],
+    "3": [
+     "6c",
+     "9h"
+    ],
+    "4": [
+     "5c",
+     "Kd"
+    ],
+    "5": [
+     "Ks",
+     "9d"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 3,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "Ac",
+     "7h"
+    ],
+    "1": [
+     "Th",
+     "8c"
+    ],
+    "2": [
+     "Ah",
+     "6c"
+    ],
+    "3": [
+     "4h",
+     "3d"
+    ],
+    "4": [
+     "Js",
+     "Jh"
+    ],
+    "5": [
+     "Td",
+     "Kh"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    0,
+    -8,
+    -1,
+    9,
+    0
+   ]
+  },
+  {
+   "hand": 4,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "5s",
+     "2d"
+    ],
+    "1": [
+     "6h",
+     "Jh"
+    ],
+    "2": [
+     "4s",
+     "7d"
+    ],
+    "3": [
+     "7h",
+     "8d"
+    ],
+    "4": [
+     "8c",
+     "Js"
+    ],
+    "5": [
+     "Ac",
+     "6d"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    4,
+    -1,
+    -3
+   ]
+  },
+  {
+   "hand": 5,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "Kh",
+     "9c"
+    ],
+    "1": [
+     "8d",
+     "Ad"
+    ],
+    "2": [
+     "Jc",
+     "Ks"
+    ],
+    "3": [
+     "2c",
+     "Qh"
+    ],
+    "4": [
+     "9h",
+     "Jd"
+    ],
+    "5": [
+     "8c",
+     "4s"
+    ]
+   },
+   "board": [
+    "Kc",
+    "7s",
+    "Qd",
+    "Jh",
+    "4h"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    17,
+    -16,
+    0,
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "hand": 6,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "Qc",
+     "Qh"
+    ],
+    "1": [
+     "8s",
+     "Ac"
+    ],
+    "2": [
+     "5d",
+     "7c"
+    ],
+    "3": [
+     "9s",
+     "6h"
+    ],
+    "4": [
+     "Tc",
+     "Ts"
+    ],
+    "5": [
+     "6s",
+     "5c"
+    ]
+   },
+   "board": [
+    "Jh",
+    "8d",
+    "2c",
+    "Ks",
+    "2h"
+   ],
+   "shown": {
+    "0": [
+     "Qc",
+     "Qh"
+    ],
+    "4": [
+     "Tc",
+     "Ts"
+    ]
+   },
+   "how": "showdown",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    113,
+    -3,
+    0,
+    0,
+    -110,
+    0
+   ]
+  },
+  {
+   "hand": 7,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "7h",
+     "3d"
+    ],
+    "1": [
+     "3c",
+     "5d"
+    ],
+    "2": [
+     "Kh",
+     "Qs"
+    ],
+    "3": [
+     "Jd",
+     "5s"
+    ],
+    "4": [
+     "Th",
+     "Ts"
+    ],
+    "5": [
+     "7s",
+     "7c"
+    ]
+   },
+   "board": [
+    "6s",
+    "As",
+    "4c",
+    "Ac",
+    "Ah"
+   ],
+   "shown": {
+    "4": [
+     "Th",
+     "Ts"
+    ],
+    "5": [
+     "7s",
+     "7c"
+    ]
+   },
+   "how": "showdown",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    -1,
+    -85,
+    0,
+    288,
+    -202
+   ]
+  },
+  {
+   "hand": 8,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "4d",
+     "5s"
+    ],
+    "1": [
+     "Ad",
+     "Ah"
+    ],
+    "2": [
+     "7s",
+     "6c"
+    ],
+    "3": [
+     "Qs",
+     "Kc"
+    ],
+    "4": [
+     "9c",
+     "7d"
+    ],
+    "5": [
+     "2d",
+     "Ac"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    0,
+    27,
+    -1,
+    -26,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 9,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "7d",
+     "Js"
+    ],
+    "1": [
+     "9c",
+     "4d"
+    ],
+    "2": [
+     "2s",
+     "Th"
+    ],
+    "3": [
+     "Kd",
+     "5d"
+    ],
+    "4": [
+     "Jd",
+     "Tc"
+    ],
+    "5": [
+     "7c",
+     "2c"
+    ]
+   },
+   "board": [
+    "4s",
+    "6c",
+    "Ts"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    -9,
+    9,
+    0
+   ]
+  },
+  {
+   "hand": 10,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "3s",
+     "7s"
+    ],
+    "1": [
+     "2d",
+     "Kd"
+    ],
+    "2": [
+     "Jc",
+     "6c"
+    ],
+    "3": [
+     "Jh",
+     "4h"
+    ],
+    "4": [
+     "4s",
+     "5d"
+    ],
+    "5": [
+     "Ts",
+     "8c"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    4,
+    -1,
+    -3
+   ]
+  },
+  {
+   "hand": 11,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "4c",
+     "Jd"
+    ],
+    "1": [
+     "6s",
+     "2c"
+    ],
+    "2": [
+     "7s",
+     "7c"
+    ],
+    "3": [
+     "Qc",
+     "As"
+    ],
+    "4": [
+     "8s",
+     "5d"
+    ],
+    "5": [
+     "Qd",
+     "Ac"
+    ]
+   },
+   "board": [
+    "5s",
+    "2d",
+    "Ad"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    -3,
+    0,
+    -26,
+    30,
+    0,
+    -1
+   ]
+  },
+  {
+   "hand": 12,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "7d",
+     "3c"
+    ],
+    "1": [
+     "Td",
+     "8h"
+    ],
+    "2": [
+     "6c",
+     "Ac"
+    ],
+    "3": [
+     "Jh",
+     "3d"
+    ],
+    "4": [
+     "7h",
+     "9h"
+    ],
+    "5": [
+     "4h",
+     "7s"
+    ]
+   },
+   "board": [
+    "8d",
+    "5h",
+    "Kh",
+    "2h",
+    "2d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    -1,
+    18,
+    -17,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 13,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "7h",
+     "8c"
+    ],
+    "1": [
+     "Jc",
+     "Qh"
+    ],
+    "2": [
+     "5h",
+     "6h"
+    ],
+    "3": [
+     "Th",
+     "6s"
+    ],
+    "4": [
+     "4h",
+     "3c"
+    ],
+    "5": [
+     "2d",
+     "7s"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    -8,
+    11,
+    -3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 14,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "6d",
+     "8h"
+    ],
+    "1": [
+     "8c",
+     "7c"
+    ],
+    "2": [
+     "Kd",
+     "9c"
+    ],
+    "3": [
+     "8s",
+     "9d"
+    ],
+    "4": [
+     "Kc",
+     "Kh"
+    ],
+    "5": [
+     "3h",
+     "Qs"
+    ]
+   },
+   "board": [
+    "6c",
+    "4h",
+    "4d",
+    "As",
+    "Tc"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    -22,
+    -1,
+    -8,
+    31,
+    0
+   ]
+  },
+  {
+   "hand": 15,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "Tc",
+     "9d"
+    ],
+    "1": [
+     "7d",
+     "Kd"
+    ],
+    "2": [
+     "8d",
+     "6h"
+    ],
+    "3": [
+     "4c",
+     "7c"
+    ],
+    "4": [
+     "2s",
+     "Ks"
+    ],
+    "5": [
+     "4d",
+     "As"
+    ]
+   },
+   "board": [
+    "Js",
+    "3d",
+    "7h",
+    "2c",
+    "Td"
+   ],
+   "shown": {
+    "1": [
+     "7d",
+     "Kd"
+    ],
+    "4": [
+     "2s",
+     "Ks"
+    ]
+   },
+   "how": "showdown",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    0,
+    18,
+    0,
+    -1,
+    -17,
+    0
+   ]
+  },
+  {
+   "hand": 16,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "Qd",
+     "Ah"
+    ],
+    "1": [
+     "7c",
+     "9d"
+    ],
+    "2": [
+     "5s",
+     "Ac"
+    ],
+    "3": [
+     "8c",
+     "8s"
+    ],
+    "4": [
+     "9h",
+     "2d"
+    ],
+    "5": [
+     "6c",
+     "7h"
+    ]
+   },
+   "board": [
+    "Qs",
+    "4h",
+    "Kh"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    12,
+    0,
+    0,
+    -8,
+    -1,
+    -3
+   ]
+  },
+  {
+   "hand": 17,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "2d",
+     "Js"
+    ],
+    "1": [
+     "7d",
+     "Qd"
+    ],
+    "2": [
+     "5h",
+     "5d"
+    ],
+    "3": [
+     "2s",
+     "Jd"
+    ],
+    "4": [
+     "9h",
+     "7h"
+    ],
+    "5": [
+     "8s",
+     "3h"
+    ]
+   },
+   "board": [
+    "5c",
+    "Ts",
+    "9s",
+    "Th",
+    "4d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    2
+   ],
+   "deltas": [
+    -3,
+    0,
+    58,
+    0,
+    -54,
+    -1
+   ]
+  },
+  {
+   "hand": 18,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "5c",
+     "Th"
+    ],
+    "1": [
+     "5d",
+     "6s"
+    ],
+    "2": [
+     "7s",
+     "As"
+    ],
+    "3": [
+     "9c",
+     "7d"
+    ],
+    "4": [
+     "Ah",
+     "Jd"
+    ],
+    "5": [
+     "9d",
+     "6h"
+    ]
+   },
+   "board": [
+    "Jh",
+    "Jc",
+    "2c",
+    "4c"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    -1,
+    -8,
+    -20,
+    0,
+    29,
+    0
+   ]
+  },
+  {
+   "hand": 19,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "4d",
+     "3h"
+    ],
+    "1": [
+     "Js",
+     "Ad"
+    ],
+    "2": [
+     "Th",
+     "7h"
+    ],
+    "3": [
+     "2c",
+     "3s"
+    ],
+    "4": [
+     "8c",
+     "6c"
+    ],
+    "5": [
+     "5d",
+     "2d"
+    ]
+   },
+   "board": [
+    "Kc",
+    "Ac",
+    "Ah",
+    "3d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    0,
+    58,
+    -3,
+    0,
+    -55,
+    0
+   ]
+  },
+  {
+   "hand": 20,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "2d",
+     "7c"
+    ],
+    "1": [
+     "Qh",
+     "Qc"
+    ],
+    "2": [
+     "4s",
+     "7d"
+    ],
+    "3": [
+     "3d",
+     "7h"
+    ],
+    "4": [
+     "2s",
+     "Td"
+    ],
+    "5": [
+     "6h",
+     "Kc"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    0,
+    4,
+    -1,
+    -3,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 21,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "Jd",
+     "2c"
+    ],
+    "1": [
+     "Td",
+     "6c"
+    ],
+    "2": [
+     "Qd",
+     "3h"
+    ],
+    "3": [
+     "8s",
+     "7h"
+    ],
+    "4": [
+     "7c",
+     "7d"
+    ],
+    "5": [
+     "Kh",
+     "4h"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    -9,
+    9,
+    0
+   ]
+  },
+  {
+   "hand": 22,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "Ks",
+     "9s"
+    ],
+    "1": [
+     "3d",
+     "9h"
+    ],
+    "2": [
+     "Qc",
+     "6d"
+    ],
+    "3": [
+     "9c",
+     "3s"
+    ],
+    "4": [
+     "Kd",
+     "Qh"
+    ],
+    "5": [
+     "7d",
+     "Qs"
+    ]
+   },
+   "board": [
+    "As",
+    "6h",
+    "2d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    11,
+    0,
+    0,
+    0,
+    -8,
+    -3
+   ]
+  },
+  {
+   "hand": 23,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "3c",
+     "4d"
+    ],
+    "1": [
+     "7s",
+     "Jc"
+    ],
+    "2": [
+     "8c",
+     "2c"
+    ],
+    "3": [
+     "4c",
+     "Jh"
+    ],
+    "4": [
+     "5d",
+     "2d"
+    ],
+    "5": [
+     "Qh",
+     "Tc"
+    ]
+   },
+   "board": [
+    "3s",
+    "Ts",
+    "6d",
+    "Ah"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    -14,
+    0,
+    0,
+    0,
+    15,
+    -1
+   ]
+  },
+  {
+   "hand": 24,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "6d",
+     "Js"
+    ],
+    "1": [
+     "Jd",
+     "Qh"
+    ],
+    "2": [
+     "Td",
+     "Kd"
+    ],
+    "3": [
+     "8s",
+     "4h"
+    ],
+    "4": [
+     "Qd",
+     "As"
+    ],
+    "5": [
+     "2h",
+     "8h"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    2
+   ],
+   "deltas": [
+    -1,
+    -3,
+    30,
+    0,
+    -26,
+    0
+   ]
+  },
+  {
+   "hand": 25,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "As",
+     "8d"
+    ],
+    "1": [
+     "6s",
+     "Ad"
+    ],
+    "2": [
+     "3s",
+     "7d"
+    ],
+    "3": [
+     "Js",
+     "Td"
+    ],
+    "4": [
+     "Kc",
+     "5s"
+    ],
+    "5": [
+     "8h",
+     "Jh"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    33,
+    -30,
+    -3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 26,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "8s",
+     "Kd"
+    ],
+    "1": [
+     "8h",
+     "2d"
+    ],
+    "2": [
+     "7h",
+     "8d"
+    ],
+    "3": [
+     "Kc",
+     "8c"
+    ],
+    "4": [
+     "7s",
+     "Ah"
+    ],
+    "5": [
+     "3s",
+     "6c"
+    ]
+   },
+   "board": [
+    "2h",
+    "Ac",
+    "5c"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    -18,
+    18,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 27,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "6d",
+     "7s"
+    ],
+    "1": [
+     "Js",
+     "Kh"
+    ],
+    "2": [
+     "Ad",
+     "5s"
+    ],
+    "3": [
+     "8c",
+     "Kd"
+    ],
+    "4": [
+     "2c",
+     "4s"
+    ],
+    "5": [
+     "Jc",
+     "Ks"
+    ]
+   },
+   "board": [
+    "2d",
+    "5h",
+    "Jh",
+    "7d",
+    "7c"
+   ],
+   "shown": {
+    "1": [
+     "Js",
+     "Kh"
+    ],
+    "5": [
+     "Jc",
+     "Ks"
+    ]
+   },
+   "how": "showdown",
+   "winners": [
+    1,
+    5
+   ],
+   "deltas": [
+    0,
+    2,
+    0,
+    -1,
+    -3,
+    2
+   ]
+  },
+  {
+   "hand": 28,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "6d",
+     "8d"
+    ],
+    "1": [
+     "3h",
+     "Js"
+    ],
+    "2": [
+     "Jh",
+     "4h"
+    ],
+    "3": [
+     "Ac",
+     "8s"
+    ],
+    "4": [
+     "7h",
+     "As"
+    ],
+    "5": [
+     "3c",
+     "6s"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    31,
+    -28,
+    -3
+   ]
+  },
+  {
+   "hand": 29,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "5h",
+     "8s"
+    ],
+    "1": [
+     "9c",
+     "Ts"
+    ],
+    "2": [
+     "Jh",
+     "2h"
+    ],
+    "3": [
+     "8d",
+     "3c"
+    ],
+    "4": [
+     "Js",
+     "3d"
+    ],
+    "5": [
+     "Qc",
+     "Qh"
+    ]
+   },
+   "board": [
+    "4c",
+    "Qd",
+    "Kc"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    5
+   ],
+   "deltas": [
+    -8,
+    0,
+    0,
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "hand": 30,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "7d",
+     "Kd"
+    ],
+    "1": [
+     "Jc",
+     "6s"
+    ],
+    "2": [
+     "4h",
+     "7c"
+    ],
+    "3": [
+     "8c",
+     "8h"
+    ],
+    "4": [
+     "7s",
+     "3s"
+    ],
+    "5": [
+     "9c",
+     "9d"
+    ]
+   },
+   "board": [
+    "Kh",
+    "4s",
+    "5d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    51,
+    -3,
+    0,
+    -40,
+    0,
+    -8
+   ]
+  },
+  {
+   "hand": 31,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "8s",
+     "6d"
+    ],
+    "1": [
+     "7s",
+     "Ad"
+    ],
+    "2": [
+     "6h",
+     "5h"
+    ],
+    "3": [
+     "8d",
+     "Kc"
+    ],
+    "4": [
+     "8c",
+     "9d"
+    ],
+    "5": [
+     "2d",
+     "2s"
+    ]
+   },
+   "board": [
+    "Ah",
+    "4s",
+    "7d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    2
+   ],
+   "deltas": [
+    0,
+    -1,
+    15,
+    0,
+    0,
+    -14
+   ]
+  },
+  {
+   "hand": 32,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "8h",
+     "Ad"
+    ],
+    "1": [
+     "Ah",
+     "Qs"
+    ],
+    "2": [
+     "3d",
+     "3c"
+    ],
+    "3": [
+     "4s",
+     "4c"
+    ],
+    "4": [
+     "8s",
+     "6d"
+    ],
+    "5": [
+     "7h",
+     "Qd"
+    ]
+   },
+   "board": [
+    "6h",
+    "3h",
+    "9d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    72,
+    -68,
+    -1,
+    -3,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 33,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "Ah",
+     "Ad"
+    ],
+    "1": [
+     "4h",
+     "6c"
+    ],
+    "2": [
+     "Qc",
+     "Js"
+    ],
+    "3": [
+     "4c",
+     "9s"
+    ],
+    "4": [
+     "6h",
+     "2s"
+    ],
+    "5": [
+     "Jc",
+     "7h"
+    ]
+   },
+   "board": [
+    "6s",
+    "2d",
+    "2h",
+    "5d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    21,
+    0,
+    -17,
+    -1,
+    -3,
+    0
+   ]
+  },
+  {
+   "hand": 34,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "2c",
+     "Ts"
+    ],
+    "1": [
+     "8s",
+     "6h"
+    ],
+    "2": [
+     "7d",
+     "Qh"
+    ],
+    "3": [
+     "4h",
+     "Jc"
+    ],
+    "4": [
+     "Qs",
+     "9h"
+    ],
+    "5": [
+     "Th",
+     "7c"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    0,
+    4,
+    -1,
+    -3
+   ]
+  },
+  {
+   "hand": 35,
+   "button": 4,
+   "positions": {
+    "4": "BTN",
+    "5": "SB",
+    "0": "BB",
+    "1": "UTG",
+    "2": "HJ",
+    "3": "CO"
+   },
+   "hole": {
+    "0": [
+     "2s",
+     "As"
+    ],
+    "1": [
+     "4d",
+     "3d"
+    ],
+    "2": [
+     "2h",
+     "Js"
+    ],
+    "3": [
+     "5s",
+     "9s"
+    ],
+    "4": [
+     "Kd",
+     "9d"
+    ],
+    "5": [
+     "6s",
+     "Ah"
+    ]
+   },
+   "board": [
+    "Ac",
+    "Qc",
+    "5d"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    0
+   ],
+   "deltas": [
+    14,
+    0,
+    0,
+    0,
+    -13,
+    -1
+   ]
+  },
+  {
+   "hand": 36,
+   "button": 5,
+   "positions": {
+    "5": "BTN",
+    "0": "SB",
+    "1": "BB",
+    "2": "UTG",
+    "3": "HJ",
+    "4": "CO"
+   },
+   "hole": {
+    "0": [
+     "2s",
+     "2d"
+    ],
+    "1": [
+     "5d",
+     "Tc"
+    ],
+    "2": [
+     "Kd",
+     "Ks"
+    ],
+    "3": [
+     "Ts",
+     "4d"
+    ],
+    "4": [
+     "7s",
+     "Qh"
+    ],
+    "5": [
+     "5c",
+     "Th"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    2
+   ],
+   "deltas": [
+    -1,
+    -3,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 37,
+   "button": 0,
+   "positions": {
+    "0": "BTN",
+    "1": "SB",
+    "2": "BB",
+    "3": "UTG",
+    "4": "HJ",
+    "5": "CO"
+   },
+   "hole": {
+    "0": [
+     "7h",
+     "6s"
+    ],
+    "1": [
+     "9s",
+     "5d"
+    ],
+    "2": [
+     "Tc",
+     "Ks"
+    ],
+    "3": [
+     "Jd",
+     "7s"
+    ],
+    "4": [
+     "Th",
+     "3s"
+    ],
+    "5": [
+     "Js",
+     "4c"
+    ]
+   },
+   "board": [
+    "9c",
+    "Kh",
+    "Jh",
+    "4h",
+    "Ts"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    2
+   ],
+   "deltas": [
+    -19,
+    -1,
+    20,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 38,
+   "button": 1,
+   "positions": {
+    "1": "BTN",
+    "2": "SB",
+    "3": "BB",
+    "4": "UTG",
+    "5": "HJ",
+    "0": "CO"
+   },
+   "hole": {
+    "0": [
+     "6c",
+     "3h"
+    ],
+    "1": [
+     "4c",
+     "8s"
+    ],
+    "2": [
+     "7h",
+     "Td"
+    ],
+    "3": [
+     "3d",
+     "9c"
+    ],
+    "4": [
+     "8d",
+     "4d"
+    ],
+    "5": [
+     "9d",
+     "As"
+    ]
+   },
+   "board": [],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    3
+   ],
+   "deltas": [
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "hand": 39,
+   "button": 2,
+   "positions": {
+    "2": "BTN",
+    "3": "SB",
+    "4": "BB",
+    "5": "UTG",
+    "0": "HJ",
+    "1": "CO"
+   },
+   "hole": {
+    "0": [
+     "Qd",
+     "Ah"
+    ],
+    "1": [
+     "Ad",
+     "Kc"
+    ],
+    "2": [
+     "Ac",
+     "2h"
+    ],
+    "3": [
+     "7h",
+     "Qs"
+    ],
+    "4": [
+     "9d",
+     "7s"
+    ],
+    "5": [
+     "Qc",
+     "3c"
+    ]
+   },
+   "board": [
+    "Jc",
+    "3h",
+    "7c",
+    "Js",
+    "5s"
+   ],
+   "shown": {
+    "0": [
+     "Qd",
+     "Ah"
+    ],
+    "1": [
+     "Ad",
+     "Kc"
+    ]
+   },
+   "how": "showdown",
+   "winners": [
+    1
+   ],
+   "deltas": [
+    -278,
+    282,
+    0,
+    -1,
+    -3,
+    0
+   ]
+  },
+  {
+   "hand": 40,
+   "button": 3,
+   "positions": {
+    "3": "BTN",
+    "4": "SB",
+    "5": "BB",
+    "0": "UTG",
+    "1": "HJ",
+    "2": "CO"
+   },
+   "hole": {
+    "0": [
+     "Qh",
+     "Kc"
+    ],
+    "1": [
+     "Td",
+     "5c"
+    ],
+    "2": [
+     "As",
+     "7c"
+    ],
+    "3": [
+     "Kd",
+     "9s"
+    ],
+    "4": [
+     "Jh",
+     "Ah"
+    ],
+    "5": [
+     "6c",
+     "Qs"
+    ]
+   },
+   "board": [
+    "9h",
+    "6s",
+    "6h"
+   ],
+   "shown": {},
+   "how": "fold",
+   "winners": [
+    4
+   ],
+   "deltas": [
+    -16,
+    0,
+    0,
+    0,
+    19,
+    -3
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "hand": 1,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 1,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 9
+  },
+  {
+   "hand": 1,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 9,
+   "pot": 13
+  },
+  {
+   "hand": 1,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 9,
+   "pot": 13
+  },
+  {
+   "hand": 1,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 13
+  },
+  {
+   "hand": 1,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 6,
+   "pot": 13
+  },
+  {
+   "hand": 2,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 2,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 2,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 2,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 2,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 2,
+   "pot": 4
+  },
+  {
+   "hand": 3,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 3,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 3,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 3,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 3,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 3,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 28
+  },
+  {
+   "hand": 3,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 20,
+   "pot": 37
+  },
+  {
+   "hand": 4,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 4,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 4,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 4,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 4,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 4,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 12
+  },
+  {
+   "hand": 5,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 5,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 5,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 5,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 5,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 5,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 5
+  },
+  {
+   "hand": 5,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 5,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 17,
+   "amount": 8
+  },
+  {
+   "hand": 5,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 25,
+   "amount": 8
+  },
+  {
+   "hand": 5,
+   "seat": 0,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 33
+  },
+  {
+   "hand": 5,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 33
+  },
+  {
+   "hand": 5,
+   "seat": 0,
+   "pos": "BB",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 33,
+   "amount": 12
+  },
+  {
+   "hand": 5,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 12,
+   "pot": 45
+  },
+  {
+   "hand": 6,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 6,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 6,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 6,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 6,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 30
+  },
+  {
+   "hand": 6,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 27,
+   "pot": 41
+  },
+  {
+   "hand": 6,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 22,
+   "pot": 41,
+   "amount": 22
+  },
+  {
+   "hand": 6,
+   "seat": 0,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 63,
+   "amount": 35
+  },
+  {
+   "hand": 6,
+   "seat": 4,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 35,
+   "pot": 98,
+   "amount": 35
+  },
+  {
+   "hand": 6,
+   "seat": 0,
+   "pos": "SB",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 133
+  },
+  {
+   "hand": 6,
+   "seat": 4,
+   "pos": "CO",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 133
+  },
+  {
+   "hand": 6,
+   "seat": 0,
+   "pos": "SB",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 133,
+   "amount": 45
+  },
+  {
+   "hand": 6,
+   "seat": 4,
+   "pos": "CO",
+   "street": "river",
+   "kind": "call",
+   "to_call": 45,
+   "pot": 178,
+   "amount": 45
+  },
+  {
+   "hand": 7,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 7,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 7,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 20
+  },
+  {
+   "hand": 7,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 7,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 5,
+   "pot": 20,
+   "amount": 40
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 32,
+   "pot": 57,
+   "amount": 32
+  },
+  {
+   "hand": 7,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 32,
+   "pot": 89,
+   "amount": 32
+  },
+  {
+   "hand": 7,
+   "seat": 2,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 121
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 121
+  },
+  {
+   "hand": 7,
+   "seat": 5,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 121
+  },
+  {
+   "hand": 7,
+   "seat": 2,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 121,
+   "amount": 45
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "turn",
+   "kind": "call",
+   "to_call": 45,
+   "pot": 166,
+   "amount": 45
+  },
+  {
+   "hand": 7,
+   "seat": 5,
+   "pos": "CO",
+   "street": "turn",
+   "kind": "call",
+   "to_call": 45,
+   "pot": 211,
+   "amount": 45
+  },
+  {
+   "hand": 7,
+   "seat": 2,
+   "pos": "BB",
+   "street": "river",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 256
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "river",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 256
+  },
+  {
+   "hand": 7,
+   "seat": 5,
+   "pos": "CO",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 256,
+   "amount": 211
+  },
+  {
+   "hand": 7,
+   "seat": 2,
+   "pos": "BB",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 211,
+   "pot": 467
+  },
+  {
+   "hand": 7,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "river",
+   "kind": "call",
+   "to_call": 211,
+   "pot": 467,
+   "amount": 117
+  },
+  {
+   "hand": 8,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 8,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 8,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 8,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 8,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 8,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 26
+  },
+  {
+   "hand": 8,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 18,
+   "pot": 35,
+   "amount": 66
+  },
+  {
+   "hand": 8,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 40,
+   "pot": 93
+  },
+  {
+   "hand": 9,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 9,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 9,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 9,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 9,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 2,
+   "pot": 4,
+   "amount": 9
+  },
+  {
+   "hand": 9,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 6,
+   "pot": 12,
+   "amount": 6
+  },
+  {
+   "hand": 9,
+   "seat": 3,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 18
+  },
+  {
+   "hand": 9,
+   "seat": 4,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 18,
+   "amount": 12
+  },
+  {
+   "hand": 9,
+   "seat": 3,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 12,
+   "pot": 30
+  },
+  {
+   "hand": 10,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 10,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 10,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 10,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 10,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 10,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 12
+  },
+  {
+   "hand": 11,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 11,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 11,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 26
+  },
+  {
+   "hand": 11,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 26,
+   "pot": 38
+  },
+  {
+   "hand": 11,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 38
+  },
+  {
+   "hand": 11,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 23,
+   "pot": 38
+  },
+  {
+   "hand": 11,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 18,
+   "pot": 38,
+   "amount": 18
+  },
+  {
+   "hand": 11,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 56
+  },
+  {
+   "hand": 11,
+   "seat": 3,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 56,
+   "amount": 20
+  },
+  {
+   "hand": 11,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 20,
+   "pot": 76
+  },
+  {
+   "hand": 12,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 12,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 12,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 12,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 12,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 12,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 5
+  },
+  {
+   "hand": 12,
+   "seat": 1,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 12,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 17,
+   "amount": 9
+  },
+  {
+   "hand": 12,
+   "seat": 1,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 9,
+   "pot": 26,
+   "amount": 9
+  },
+  {
+   "hand": 12,
+   "seat": 1,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 12,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 12,
+   "seat": 1,
+   "pos": "BB",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 35,
+   "amount": 12
+  },
+  {
+   "hand": 12,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 12,
+   "pot": 47
+  },
+  {
+   "hand": 13,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 13,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 13,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 13,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 13,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 30
+  },
+  {
+   "hand": 13,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 27,
+   "pot": 41
+  },
+  {
+   "hand": 13,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 22,
+   "pot": 41
+  },
+  {
+   "hand": 14,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 14,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 14,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 14,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 14,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 14,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 20,
+   "amount": 5
+  },
+  {
+   "hand": 14,
+   "seat": 3,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 25
+  },
+  {
+   "hand": 14,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 25,
+   "amount": 14
+  },
+  {
+   "hand": 14,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 14,
+   "pot": 39,
+   "amount": 14
+  },
+  {
+   "hand": 14,
+   "seat": 3,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 14,
+   "pot": 53
+  },
+  {
+   "hand": 14,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 53
+  },
+  {
+   "hand": 14,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 53
+  },
+  {
+   "hand": 14,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 53,
+   "amount": 25
+  },
+  {
+   "hand": 14,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 78
+  },
+  {
+   "hand": 15,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 15,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 15,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 15,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 15,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 15,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 5
+  },
+  {
+   "hand": 15,
+   "seat": 4,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 15,
+   "seat": 1,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 17,
+   "amount": 9
+  },
+  {
+   "hand": 15,
+   "seat": 4,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 9,
+   "pot": 26,
+   "amount": 9
+  },
+  {
+   "hand": 15,
+   "seat": 4,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 15,
+   "seat": 1,
+   "pos": "CO",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 15,
+   "seat": 4,
+   "pos": "BB",
+   "street": "river",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 15,
+   "seat": 1,
+   "pos": "CO",
+   "street": "river",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 35
+  },
+  {
+   "hand": 16,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 16,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 16,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 16,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 16,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 16,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 20
+  },
+  {
+   "hand": 16,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 20,
+   "amount": 13
+  },
+  {
+   "hand": 16,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 13,
+   "pot": 33
+  },
+  {
+   "hand": 17,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 17,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 17,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 17,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 17,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 17,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 20
+  },
+  {
+   "hand": 17,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 20,
+   "amount": 14
+  },
+  {
+   "hand": 17,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 14,
+   "pot": 34,
+   "amount": 14
+  },
+  {
+   "hand": 17,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 48,
+   "amount": 32
+  },
+  {
+   "hand": 17,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "turn",
+   "kind": "call",
+   "to_call": 32,
+   "pot": 80,
+   "amount": 32
+  },
+  {
+   "hand": 17,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 112,
+   "amount": 101
+  },
+  {
+   "hand": 17,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 101,
+   "pot": 213
+  },
+  {
+   "hand": 18,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 18,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 18,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 18,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 20
+  },
+  {
+   "hand": 18,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 18,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 20,
+   "amount": 5
+  },
+  {
+   "hand": 18,
+   "seat": 1,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 25
+  },
+  {
+   "hand": 18,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 25
+  },
+  {
+   "hand": 18,
+   "seat": 4,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 25,
+   "amount": 12
+  },
+  {
+   "hand": 18,
+   "seat": 1,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 12,
+   "pot": 37
+  },
+  {
+   "hand": 18,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 12,
+   "pot": 37,
+   "amount": 12
+  },
+  {
+   "hand": 18,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 49
+  },
+  {
+   "hand": 18,
+   "seat": 4,
+   "pos": "CO",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 49,
+   "amount": 30
+  },
+  {
+   "hand": 18,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "turn",
+   "kind": "fold",
+   "to_call": 30,
+   "pot": 79
+  },
+  {
+   "hand": 19,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 19,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 19,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 19,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 19,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 30
+  },
+  {
+   "hand": 19,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 27,
+   "pot": 41
+  },
+  {
+   "hand": 19,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 22,
+   "pot": 41,
+   "amount": 22
+  },
+  {
+   "hand": 19,
+   "seat": 1,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 63,
+   "amount": 25
+  },
+  {
+   "hand": 19,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 25,
+   "pot": 88,
+   "amount": 25
+  },
+  {
+   "hand": 19,
+   "seat": 1,
+   "pos": "SB",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 113,
+   "amount": 60
+  },
+  {
+   "hand": 19,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "turn",
+   "kind": "fold",
+   "to_call": 60,
+   "pot": 173
+  },
+  {
+   "hand": 20,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 20,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 20,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 20,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 20,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 20,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 12
+  },
+  {
+   "hand": 21,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 21,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 21,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 21,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 21,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 2,
+   "pot": 4,
+   "amount": 9
+  },
+  {
+   "hand": 21,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 6,
+   "pot": 12,
+   "amount": 27
+  },
+  {
+   "hand": 21,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 18,
+   "pot": 36
+  },
+  {
+   "hand": 22,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 22,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 22,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 22,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 22,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 7
+  },
+  {
+   "hand": 22,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 19
+  },
+  {
+   "hand": 22,
+   "seat": 4,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 19
+  },
+  {
+   "hand": 22,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 19,
+   "amount": 8
+  },
+  {
+   "hand": 22,
+   "seat": 4,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 27
+  },
+  {
+   "hand": 23,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 23,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 23,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 23,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 7
+  },
+  {
+   "hand": 23,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 6,
+   "pot": 11
+  },
+  {
+   "hand": 23,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 4,
+   "pot": 11,
+   "amount": 4
+  },
+  {
+   "hand": 23,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 15
+  },
+  {
+   "hand": 23,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 15,
+   "amount": 7
+  },
+  {
+   "hand": 23,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 7,
+   "pot": 22,
+   "amount": 7
+  },
+  {
+   "hand": 23,
+   "seat": 0,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 29
+  },
+  {
+   "hand": 23,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 29,
+   "amount": 18
+  },
+  {
+   "hand": 23,
+   "seat": 0,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "fold",
+   "to_call": 18,
+   "pot": 47
+  },
+  {
+   "hand": 24,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 24,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 24,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 26
+  },
+  {
+   "hand": 24,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 26,
+   "pot": 38
+  },
+  {
+   "hand": 24,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 38
+  },
+  {
+   "hand": 24,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 23,
+   "pot": 38
+  },
+  {
+   "hand": 24,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 18,
+   "pot": 38,
+   "amount": 60
+  },
+  {
+   "hand": 24,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 34,
+   "pot": 90
+  },
+  {
+   "hand": 25,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 25,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 25,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 25,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 25,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 30
+  },
+  {
+   "hand": 25,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 27,
+   "pot": 41
+  },
+  {
+   "hand": 25,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 22,
+   "pot": 41,
+   "amount": 72
+  },
+  {
+   "hand": 25,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 42,
+   "pot": 105
+  },
+  {
+   "hand": 26,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 26,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 26,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 26,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 26,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 2,
+   "pot": 4,
+   "amount": 9
+  },
+  {
+   "hand": 26,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 6,
+   "pot": 12,
+   "amount": 6
+  },
+  {
+   "hand": 26,
+   "seat": 2,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 18,
+   "amount": 9
+  },
+  {
+   "hand": 26,
+   "seat": 3,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "raise",
+   "to_call": 9,
+   "pot": 27,
+   "amount": 30
+  },
+  {
+   "hand": 26,
+   "seat": 2,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 21,
+   "pot": 57
+  },
+  {
+   "hand": 27,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 27,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 27,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 27,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 20
+  },
+  {
+   "hand": 27,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 27,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 20
+  },
+  {
+   "hand": 27,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 20,
+   "amount": 13
+  },
+  {
+   "hand": 27,
+   "seat": 1,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "raise",
+   "to_call": 13,
+   "pot": 33,
+   "amount": 74
+  },
+  {
+   "hand": 27,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 61,
+   "pot": 107,
+   "amount": 61
+  },
+  {
+   "hand": 28,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 28,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 28,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 28,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 28,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 28
+  },
+  {
+   "hand": 28,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 39
+  },
+  {
+   "hand": 28,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 20,
+   "pot": 39,
+   "amount": 72
+  },
+  {
+   "hand": 28,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 44,
+   "pot": 103
+  },
+  {
+   "hand": 29,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 29,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 29,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 29,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 29,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 2,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 29,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 11,
+   "amount": 5
+  },
+  {
+   "hand": 29,
+   "seat": 5,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 16,
+   "amount": 11
+  },
+  {
+   "hand": 29,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 11,
+   "pot": 27
+  },
+  {
+   "hand": 30,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 30,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 30,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 30,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 30,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 7,
+   "pot": 20,
+   "amount": 40
+  },
+  {
+   "hand": 30,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 37,
+   "pot": 59
+  },
+  {
+   "hand": 30,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 32,
+   "pot": 59,
+   "amount": 32
+  },
+  {
+   "hand": 30,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 32,
+   "pot": 91
+  },
+  {
+   "hand": 30,
+   "seat": 0,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 91,
+   "amount": 40
+  },
+  {
+   "hand": 30,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 40,
+   "pot": 131
+  },
+  {
+   "hand": 31,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 31,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 31,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 31,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 31,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 31,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 5
+  },
+  {
+   "hand": 31,
+   "seat": 2,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 31,
+   "seat": 5,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 17,
+   "amount": 6
+  },
+  {
+   "hand": 31,
+   "seat": 2,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "raise",
+   "to_call": 6,
+   "pot": 23,
+   "amount": 24
+  },
+  {
+   "hand": 31,
+   "seat": 5,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 18,
+   "pot": 47
+  },
+  {
+   "hand": 32,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 32,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 32,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 32,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 26
+  },
+  {
+   "hand": 32,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 38
+  },
+  {
+   "hand": 32,
+   "seat": 3,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 23,
+   "pot": 38
+  },
+  {
+   "hand": 32,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 18,
+   "pot": 38,
+   "amount": 68
+  },
+  {
+   "hand": 32,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 42,
+   "pot": 98,
+   "amount": 42
+  },
+  {
+   "hand": 32,
+   "seat": 0,
+   "pos": "CO",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 140,
+   "amount": 45
+  },
+  {
+   "hand": 32,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 45,
+   "pot": 185
+  },
+  {
+   "hand": 33,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 33,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 33,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 33,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 8
+  },
+  {
+   "hand": 33,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 20
+  },
+  {
+   "hand": 33,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 20
+  },
+  {
+   "hand": 33,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 20,
+   "amount": 9
+  },
+  {
+   "hand": 33,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "call",
+   "to_call": 9,
+   "pot": 29,
+   "amount": 9
+  },
+  {
+   "hand": 33,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 38,
+   "amount": 26
+  },
+  {
+   "hand": 33,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "turn",
+   "kind": "fold",
+   "to_call": 26,
+   "pot": 64
+  },
+  {
+   "hand": 34,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 34,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 34,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 34,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 34,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 34,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 12
+  },
+  {
+   "hand": 35,
+   "seat": 1,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 35,
+   "seat": 2,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 35,
+   "seat": 3,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 35,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 7
+  },
+  {
+   "hand": 35,
+   "seat": 5,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 6,
+   "pot": 11
+  },
+  {
+   "hand": 35,
+   "seat": 0,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 4,
+   "pot": 11,
+   "amount": 4
+  },
+  {
+   "hand": 35,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 15
+  },
+  {
+   "hand": 35,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 15,
+   "amount": 6
+  },
+  {
+   "hand": 35,
+   "seat": 0,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "raise",
+   "to_call": 6,
+   "pot": 21,
+   "amount": 20
+  },
+  {
+   "hand": 35,
+   "seat": 4,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 14,
+   "pot": 41
+  },
+  {
+   "hand": 36,
+   "seat": 2,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 36,
+   "seat": 3,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 36,
+   "seat": 4,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 36,
+   "seat": 5,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 36,
+   "seat": 0,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 36,
+   "seat": 1,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 12
+  },
+  {
+   "hand": 37,
+   "seat": 3,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 37,
+   "seat": 4,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 37,
+   "seat": 5,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 37,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 37,
+   "seat": 1,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 7,
+   "pot": 12
+  },
+  {
+   "hand": 37,
+   "seat": 2,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 5,
+   "pot": 12,
+   "amount": 5
+  },
+  {
+   "hand": 37,
+   "seat": 2,
+   "pos": "BB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 37,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 17
+  },
+  {
+   "hand": 37,
+   "seat": 2,
+   "pos": "BB",
+   "street": "turn",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 17,
+   "amount": 11
+  },
+  {
+   "hand": 37,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "turn",
+   "kind": "call",
+   "to_call": 11,
+   "pot": 28,
+   "amount": 11
+  },
+  {
+   "hand": 37,
+   "seat": 2,
+   "pos": "BB",
+   "street": "river",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 39,
+   "amount": 15
+  },
+  {
+   "hand": 37,
+   "seat": 0,
+   "pos": "BTN",
+   "street": "river",
+   "kind": "fold",
+   "to_call": 15,
+   "pot": 54
+  },
+  {
+   "hand": 38,
+   "seat": 4,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 38,
+   "seat": 5,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 38,
+   "seat": 0,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 38,
+   "seat": 1,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 38,
+   "seat": 2,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 2,
+   "pot": 4
+  },
+  {
+   "hand": 39,
+   "seat": 5,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 3,
+   "pot": 4
+  },
+  {
+   "hand": 39,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 39,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 8,
+   "pot": 12,
+   "amount": 26
+  },
+  {
+   "hand": 39,
+   "seat": 2,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 26,
+   "pot": 38
+  },
+  {
+   "hand": 39,
+   "seat": 3,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 25,
+   "pot": 38
+  },
+  {
+   "hand": 39,
+   "seat": 4,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 23,
+   "pot": 38
+  },
+  {
+   "hand": 39,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 18,
+   "pot": 38,
+   "amount": 70
+  },
+  {
+   "hand": 39,
+   "seat": 1,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 44,
+   "pot": 100,
+   "amount": 278
+  },
+  {
+   "hand": 39,
+   "seat": 0,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 208,
+   "pot": 352,
+   "amount": 208
+  },
+  {
+   "hand": 40,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "preflop",
+   "kind": "raise",
+   "to_call": 3,
+   "pot": 4,
+   "amount": 8
+  },
+  {
+   "hand": 40,
+   "seat": 1,
+   "pos": "HJ",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 40,
+   "seat": 2,
+   "pos": "CO",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 40,
+   "seat": 3,
+   "pos": "BTN",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 8,
+   "pot": 12
+  },
+  {
+   "hand": 40,
+   "seat": 4,
+   "pos": "SB",
+   "street": "preflop",
+   "kind": "call",
+   "to_call": 7,
+   "pot": 12,
+   "amount": 7
+  },
+  {
+   "hand": 40,
+   "seat": 5,
+   "pos": "BB",
+   "street": "preflop",
+   "kind": "fold",
+   "to_call": 5,
+   "pot": 19
+  },
+  {
+   "hand": 40,
+   "seat": 4,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "check",
+   "to_call": 0,
+   "pot": 19
+  },
+  {
+   "hand": 40,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "bet",
+   "to_call": 0,
+   "pot": 19,
+   "amount": 8
+  },
+  {
+   "hand": 40,
+   "seat": 4,
+   "pos": "SB",
+   "street": "flop",
+   "kind": "raise",
+   "to_call": 8,
+   "pot": 27,
+   "amount": 30
+  },
+  {
+   "hand": 40,
+   "seat": 0,
+   "pos": "UTG",
+   "street": "flop",
+   "kind": "fold",
+   "to_call": 22,
+   "pot": 57
+  }
+ ]
+}

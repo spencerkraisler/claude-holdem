@@ -1,94 +1,127 @@
 # Strategy distilled from Claude self-play
 
+**Version 2.** Built from two sessions: 70 hands and 10 independent Claude players.
+See "What changed in v2" at the bottom.
+
 ## Where this comes from
 
-Five independent copies of Claude played 30 hands of 5-handed No-Limit Hold'em, $1/$3 blinds,
-$300 stacks. Each copy saw only its own cards. None used calculators or simulations. After the
-session each one wrote up its strategy, its reads on the others, its key hands and its lessons.
-The raw material is in `data/selfplay_2026-12-03/`.
+**Session 1** (`data/selfplay_2026-12-03/`): five copies of Claude played 30 hands, 5-handed,
+$1/$3 blinds, $300 stacks. Each saw only its own cards and used no calculators. Afterwards each
+wrote up its strategy, its reads and its lessons. Version 1 of this document came from those notes.
 
-| Seat | Net | VPIP | PFR | Aggression factor | Style the others saw |
+**Session 2** (`data/selfplay_2026-12-03_s2/`): 40 hands, 6-handed, same stakes. Seats 1–3 were
+given version 1 as a starting strategy and told to test it. Seats 4–5 played their own way.
+Seat 6 was the offline strategy bot. Each Claude player then judged every rule as keep, change
+or drop, using evidence from the session.
+
+| Session 2 | Started from | Net | VPIP | PFR | AF |
 |---|---|---|---|---|---|
-| 4 | **+$86** | 30% | 17% | 8.0 | Loose-aggressive 3-bettor, check-raiser |
-| 2 | **+$52** | 27% | 23% | 2.5 | Solid tight-aggressive |
-| 3 | +$12 | 40% | 30% | 3.5 | Loose-aggressive, wide caller of 3-bets |
-| 5 | −$44 | 43% | 27% | 0.67 | Aggressive preflop, gave up after the flop |
-| 1 | −$106 | 50% | 33% | 1.2 | Small automatic c-bets, folded to raises |
+| Seat 2 | v1 strategy | **+$260** | 32% | 22% | 3.0 |
+| Seat 5 | own judgment | **+$89** | 42% | 28% | 1.1 |
+| Seat 1 | v1 strategy | −$9 | 38% | 28% | 3.7 |
+| Seat 4 | own judgment | −$18 | 30% | 22% | 2.0 |
+| Seat 3 | v1 strategy | −$82 | 30% | 22% | 4.5 |
+| Seat 6 | strategy bot v1 | −$240 | 12% | 8% | 2.0 |
 
-Thirty hands is a tiny sample. One pot ($223, hand 13) decided most of the spread. So read the
-table as a description of what happened, not as proof. The lessons below are the ones that all
-five players reached on their own. That agreement matters more than the money.
+The seats using v1 won $169 between them, and the free seats won $71. That gap is noise. One
+$560 pot (hand 39) decided most of it. The useful evidence is the rule-by-rule verdicts. All three
+testers kept most rules, and they agreed on what to change.
 
 ## The strategy
 
 ### Preflop
 
-Open to about 2.7 big blinds from every position. Every seat converged on this size: 22 of the 28
-opens were exactly $8. Raise or fold. In 30 hands only one player limped, once, from the small blind.
+**Open to about 2.7 big blinds, or fold.** In both sessions almost every open was $8 at $1/$3.
+In 70 hands only one hand was limped, from the small blind.
 
-Open roughly 20% of hands from UTG, 28% from the cutoff and 40% or more from the button. Steal
-with hands that can continue when re-raised, such as pairs, suited aces and suited broadways.
-Pure junk steals got 3-bet and folded. That was Seat 5's main leak.
+**Open about 20% of hands from early position, 28% from the cutoff, and 30–40% from the button.**
+Use the low end of the button range when the blinds 3-bet often. Steal with hands that can continue
+against a 3-bet, such as pairs, suited aces and suited kings. Suited aces and kings can also 4-bet
+bluff. Pure junk steals got 3-bet and folded in both sessions.
 
-In the big blind, defend wide against small opens, because calling $5 to win $12 is a good price.
+**Defend the big blind wide against small opens.** Calling $5 to win $12 is a good price. Don't
+fold everything when you are card-dead. One player said that passivity was his main leak. But
+have a plan: with bottom pair, fold to the first bet or play aggressively. Don't call once and then
+fold.
 
-The table re-raised a lot: 13 re-raises in 30 hands. Against a player who 3-bets wide, there are two
-good answers. You can 4-bet light with a blocker hand (an ace or a king), which won Seat 3 a pot
-on hand 28. Or you can 3-bet them for value with hands that make strong pairs. Flatting a wide
-3-bet out of position with a weak hand was the single most expensive play of the session.
+**Against a player who 3-bets wide, 4-bet light with an ace or king blocker.** This was the most
+profitable preflop play across both sessions. Seat 1 of session 2 called it his biggest earner,
+worth about $290. Do it at most twice against the same player. After that, 4-bet only for value.
+Players adjust, and the third light 4-bet ran into a shove.
 
-When someone opens and another player calls, squeeze to about 4 times the open plus one more open
-for each caller. The caller's range is capped and the opener's is wide, so the squeeze takes the
-pot often.
+**Facing a 4-bet, shove or fold.** Don't flat a 4-bet with a hand like AQ and then fold the flop.
+That line cost $68 in session 2.
 
-Read rare aggression as strength. A first 4-bet from a player who usually calls, a squeeze from a
-tight player, and a cold 4-bet were all value hands in this session.
+**Squeeze for value, not as a bluff.** In session 1 a squeeze took the pot. In session 2, two
+callers both called a light squeeze with pairs, and the squeezer lost his biggest pot. Squeeze
+light only when you have seen the callers fold.
+
+**Read rare aggression as strength, but keep count.** A tight player's first 4-bet, a squeeze from
+a tight player, and a river lead from a passive player were value in both sessions. A player who
+4-bets every one of your 3-bets is wide, so widen your shoving range against him. A 5-bet shove is
+still value-heavy, even from that player. Hand 39 of session 2 shows both sides: Seat 2 counted
+Seat 1's 4-bets and shoved AK, and Seat 1 called the shove with AQ and lost $278.
 
 ### Flop
 
-This was the clearest lesson. A small, automatic c-bet of about a third of the pot is a leak against
-thinking opponents. The median flop bet was 35% of the pot, and players learned within a few hands
-to raise it. The losing seat bet small on nearly every flop and folded to every raise.
+**Don't c-bet small out of habit.** Small c-bets got raised or check-raised many times in both
+sessions. But session 2 refined this rule. A small c-bet on a dry board that favours your range
+(ace-high, or paired) often takes the pot at once. Treat it as a one-time bet: if you get raised,
+give up. On connected boards, monotone boards and low boards that hit the caller, check back
+hands with no equity.
 
-So c-bet when your hand has equity or the board clearly favours your range. Check back air on
-boards that hit the caller, especially monotone and connected boards. Seat 4's worst hand came
-from a zero-equity c-bet on a monotone flop.
+**Check-raise small c-bets with draws and top pairs.** This was the most common winning postflop
+play in both sessions. Every tester kept the rule.
 
-From the other side, check-raise small c-bets with draws and top pairs. Seats 3, 4 and 5 listed
-this as a lesson. Seats 1 and 2 learned it by being check-raised.
-
-Decide your whole line before you call. Calling the flop and folding the turn was a common
-mistake. Seats 1 and 5 both listed it as a lesson. With a medium hand, either fold now or plan to call down.
+**Decide your whole line before you call.** The most repeated mistake was calling the flop and
+folding the turn. Players named it in their own key hands at least four times across the two
+sessions. With a medium hand, either fold now or plan to call down.
 
 ### Turn and river
 
-When the preflop aggressor checks back the turn, their range is capped. Bet the river with a wide
-range. This won Seat 1 a pot against the table's most aggressive player.
+**When the preflop raiser checks back the turn, bet the river with a wide range.** Their range is
+capped. This worked every time it was tried.
 
-Against players who call with any pair, do not semi-bluff a medium made hand. Check, take the free
-card, and save your bets for value. Seat 3 lost $110 by turning a pair and a flush draw into a bluff
-against a player who never folds a pair.
+**Don't bluff or semi-bluff players who call with any pair.** That includes two players who just
+called a squeeze. They will not both fold.
 
-Value-bet thinner against calling stations. Two seats checked back top pair on the river against
-opponents who would have called with worse.
+**Value-bet thinner against calling stations, at 40–60% of the pot.** Stations call medium bets
+with worse pairs but fold them to jams. Twice in session 2 a player bet big with a strong hand and
+got a fold where a smaller bet would likely have been called.
+
+**Give big river shoves credit.** Both river shoves in session 2 (hands 7 and 17) were full houses.
 
 ## How the offline bot uses it
 
-`holdem/players/strategy_bot.py` follows these rules directly:
+`holdem/players/strategy_bot.py` follows these rules:
 
-- **Preflop:** position-based opening ranges, a 2.67bb open, raise-or-fold from the small blind, squeezes, and light 4-bets with blockers about 30% of the time in position.
-- **Flop:** c-bets only with real equity, and check-raises small bets with draws and top pairs.
-- **Facing bets:** fold thresholds get stricter when a bet is large or when a player raises again on the same street.
-- **River:** stabs when the turn checks through.
+- **Preflop:** opens 2.67bb raise-or-fold, defends the big blind wide, and squeezes only for value. It 4-bets light with A/K blockers in position, at most twice per opponent. Facing a 4-bet it shoves QQ+/AK and folds everything else.
+- **Equity:** it estimates equity against each opponent's likely range, judged from their preflop action (open, call, 3-bet, 4-bet). It no longer uses random hands.
+- **Flop:** it c-bets heads-up only with some equity, and check-raises small bets with draws and top pairs.
+- **Bet sizing:** river value bets are half-pot, and it shoves only when a bet would commit 80% of its stack.
+- **River:** it bets when the turn checks through.
 
-Over 400 hands at a 6-handed table with three copies of the bot:
+**Results:**
 
-| Opponent type | Bot result (bb/100) |
-|---|---|
-| Calling station | +526 |
-| Maniac (raises 35%, calls 80%) | +605 |
-| Nit (plays only premium hands) | +2 |
+| Matchup (6-handed, 3 vs 3) | Hands | Bot v2 result (bb/100) |
+|---|---|---|
+| v2 vs v1 (alternating seats) | 3,600 | **+16.5** (≈2.7 standard errors) |
+| v2 vs calling stations | 300 | +531 |
+| v2 vs maniacs | 300 | +1,146 |
+| v2 vs nits | 300 | +8 |
 
-It beats loose players by a wide margin and breaks about even against very tight ones. It has not
-been measured against Claude yet. Run `python -m holdem.selfplay --players claude,bot,claude,bot,claude`
-to test that.
+Against Claude, bot v1 lost $240 in 40 hands. Most of that was one hand. On an A-A-A board it
+shoved the river with 77 and lost to TT. Against random hands, sevens-full looks like a monster,
+with 85% equity. Against the hands that actually stayed in that pot it has 27%. Version 2 fixes this.
+Bot v2 has not played against Claude yet.
+
+## What changed in v2
+
+- **Squeeze:** changed from "squeeze often" to "squeeze for value only."
+- **Rare aggression:** "rare aggression is strength" now comes with a counter. A repeat 4-bettor is wide, but a 5-bet shove is still strong.
+- **New rule, light 4-bets:** 4-bet the same player light at most twice.
+- **New rule, facing a 4-bet:** shove or fold.
+- **Small c-bets:** these are allowed on dry, range-favouring boards as a one-time bet.
+- **Button steals:** the button range drops to 30% when the blinds 3-bet often.
+- **Value sizing:** value bets against stations should be medium-sized, not jams.
+- **The bot:** it now estimates equity against likely ranges, squeezes for value only, follows the 4-bet rules, and uses smaller river value bets.

@@ -1,0 +1,596 @@
+--- Hand 1 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 raises to $9
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 5 wins $13
+--- Hand 2 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 wins $4
+--- Hand 3 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 raises to $28
+Seat 3 folds
+Seat 5 wins $37
+--- Hand 4 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 6 folds
+Seat 4 wins $12
+--- Hand 5 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 calls $5
+Flop: K♣ 7♠ Q♦  (pot $17)
+Seat 1 checks
+Seat 2 bets $8
+Seat 1 calls $8
+Turn: K♣ 7♠ Q♦ J♥  (pot $33)
+Seat 1 checks
+Seat 2 checks
+River: K♣ 7♠ Q♦ J♥ 4♥  (pot $33)
+Seat 1 bets $12
+Seat 2 folds
+Seat 1 wins $45
+--- Hand 6 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $8
+Seat 6 folds
+Seat 1 raises to $30
+Seat 2 folds
+Seat 5 calls $22
+Flop: J♥ 8♦ 2♣  (pot $63)
+Seat 1 bets $35
+Seat 5 calls $35
+Turn: J♥ 8♦ 2♣ K♠  (pot $133)
+Seat 1 checks
+Seat 5 checks
+River: J♥ 8♦ 2♣ K♠ 2♥  (pot $133)
+Seat 1 bets $45
+Seat 5 calls $45
+Showdown: Seat 1 Q♣ Q♥, Seat 5 10♣ 10♠
+Seat 1: Two pair, Seat 5: Two pair
+Seat 1 wins the main pot ($223) with Two pair
+--- Hand 7 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 raises to $8
+Seat 6 calls $8
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $40
+Seat 5 calls $32
+Seat 6 calls $32
+Flop: 6♠ A♠ 4♣  (pot $121)
+Seat 3 checks
+Seat 5 checks
+Seat 6 checks
+Turn: 6♠ A♠ 4♣ A♣  (pot $121)
+Seat 3 bets $45
+Seat 5 calls $45
+Seat 6 calls $45
+River: 6♠ A♠ 4♣ A♣ A♥  (pot $256)
+Seat 3 checks
+Seat 5 checks
+Seat 6 bets $211 (all-in)
+Seat 3 folds
+Seat 5 calls $117 (all-in)
+Showdown: Seat 5 10♥ 10♠, Seat 6 7♠ 7♣
+Seat 5: Full house, Seat 6: Full house
+Seat 5 wins the main pot ($490) with Full house
+Uncalled $94 returned to Seat 6
+--- Hand 8 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 raises to $26
+Seat 2 raises to $66
+Seat 4 folds
+Seat 2 wins $93
+--- Hand 9 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $9
+Seat 5 calls $6
+Flop: 4♠ 6♣ 10♠  (pot $18)
+Seat 4 checks
+Seat 5 bets $12
+Seat 4 folds
+Seat 5 wins $30
+--- Hand 10 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 6 folds
+Seat 4 wins $12
+--- Hand 11 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 raises to $26
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 3 calls $18
+Flop: 5♠ 2♦ A♦  (pot $56)
+Seat 3 checks
+Seat 4 bets $20
+Seat 3 folds
+Seat 4 wins $76
+--- Hand 12 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 calls $5
+Flop: 8♦ 5♥ K♥  (pot $17)
+Seat 2 checks
+Seat 3 bets $9
+Seat 2 calls $9
+Turn: 8♦ 5♥ K♥ 2♥  (pot $35)
+Seat 2 checks
+Seat 3 checks
+River: 8♦ 5♥ K♥ 2♥ 2♦  (pot $35)
+Seat 2 bets $12
+Seat 3 folds
+Seat 2 wins $47
+--- Hand 13 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 raises to $30
+Seat 3 folds
+Seat 1 folds
+Seat 2 wins $41
+--- Hand 14 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 raises to $8
+Seat 6 folds
+Seat 1 folds
+Seat 2 calls $8
+Seat 3 folds
+Seat 4 calls $5
+Flop: 6♣ 4♥ 4♦  (pot $25)
+Seat 4 checks
+Seat 5 bets $14
+Seat 2 calls $14
+Seat 4 folds
+Turn: 6♣ 4♥ 4♦ A♠  (pot $53)
+Seat 5 checks
+Seat 2 checks
+River: 6♣ 4♥ 4♦ A♠ 10♣  (pot $53)
+Seat 5 bets $25
+Seat 2 folds
+Seat 5 wins $78
+--- Hand 15 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 folds
+Seat 5 calls $5
+Flop: J♠ 3♦ 7♥  (pot $17)
+Seat 5 checks
+Seat 2 bets $9
+Seat 5 calls $9
+Turn: J♠ 3♦ 7♥ 2♣  (pot $35)
+Seat 5 checks
+Seat 2 checks
+River: J♠ 3♦ 7♥ 2♣ 10♦  (pot $35)
+Seat 5 checks
+Seat 2 checks
+Showdown: Seat 2 7♦ K♦, Seat 5 2♠ K♠
+Seat 2: Pair, Seat 5: Pair
+Seat 2 wins the main pot ($35) with Pair
+--- Hand 16 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 4 calls $8
+Seat 5 folds
+Seat 6 folds
+Flop: Q♠ 4♥ K♥  (pot $20)
+Seat 1 bets $13
+Seat 4 folds
+Seat 1 wins $33
+--- Hand 17 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 folds
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 calls $8
+Seat 6 folds
+Seat 1 folds
+Flop: 5♣ 10♠ 9♠  (pot $20)
+Seat 3 bets $14
+Seat 5 calls $14
+Turn: 5♣ 10♠ 9♠ 10♥  (pot $48)
+Seat 3 bets $32
+Seat 5 calls $32
+River: 5♣ 10♠ 9♠ 10♥ 4♦  (pot $112)
+Seat 3 bets $101 (all-in)
+Seat 5 folds
+Seat 3 wins $213
+--- Hand 18 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 calls $8
+Seat 6 folds
+Seat 1 folds
+Seat 2 calls $5
+Flop: J♥ J♣ 2♣  (pot $25)
+Seat 2 checks
+Seat 3 checks
+Seat 5 bets $12
+Seat 2 folds
+Seat 3 calls $12
+Turn: J♥ J♣ 2♣ 4♣  (pot $49)
+Seat 3 checks
+Seat 5 bets $30
+Seat 3 folds
+Seat 5 wins $79
+--- Hand 19 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 raises to $8
+Seat 6 folds
+Seat 1 folds
+Seat 2 raises to $30
+Seat 3 folds
+Seat 5 calls $22
+Flop: K♣ A♣ A♥  (pot $63)
+Seat 2 bets $25
+Seat 5 calls $25
+Turn: K♣ A♣ A♥ 3♦  (pot $113)
+Seat 2 bets $60
+Seat 5 folds
+Seat 2 wins $173
+--- Hand 20 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 raises to $8
+Seat 3 folds
+Seat 4 folds
+Seat 2 wins $12
+--- Hand 21 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $9
+Seat 5 raises to $27
+Seat 4 folds
+Seat 5 wins $36
+--- Hand 22 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 calls $7
+Seat 6 folds
+Flop: A♠ 6♥ 2♦  (pot $19)
+Seat 5 checks
+Seat 1 bets $8
+Seat 5 folds
+Seat 1 wins $27
+--- Hand 23 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $7
+Seat 6 folds
+Seat 1 calls $4
+Flop: 3♠ 10♠ 6♦  (pot $15)
+Seat 1 checks
+Seat 5 bets $7
+Seat 1 calls $7
+Turn: 3♠ 10♠ 6♦ A♥  (pot $29)
+Seat 1 checks
+Seat 5 bets $18
+Seat 1 folds
+Seat 5 wins $47
+--- Hand 24 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 raises to $26
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $60
+Seat 5 folds
+Seat 3 wins $90
+--- Hand 25 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 raises to $30
+Seat 3 folds
+Seat 1 raises to $72
+Seat 2 folds
+Seat 1 wins $105
+--- Hand 26 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 raises to $9
+Seat 4 calls $6
+Flop: 2♥ A♣ 5♣  (pot $18)
+Seat 3 bets $9
+Seat 4 raises to $30
+Seat 3 folds
+Seat 4 wins $57
+--- Hand 27 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 raises to $8
+Seat 1 folds
+Seat 2 calls $8
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Flop: 2♦ 5♥ J♥  (pot $20)
+Seat 6 bets $13
+Seat 2 raises to $74
+Seat 6 calls $61 (all-in)
+All-in: Seat 2 shows J♠ K♥, Seat 6 shows J♣ K♠
+Turn: 2♦ 5♥ J♥ 7♦  (pot $168)
+River: 2♦ 5♥ J♥ 7♦ 7♣  (pot $168)
+Seat 2: Two pair, Seat 6: Two pair
+Split main pot ($168): Seat 6, Seat 2
+--- Hand 28 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 raises to $28
+Seat 6 folds
+Seat 4 raises to $72
+Seat 5 folds
+Seat 4 wins $103
+--- Hand 29 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 6 raises to $8
+Seat 1 calls $5
+Flop: 4♣ Q♦ K♣  (pot $16)
+Seat 6 bets $11
+Seat 1 folds
+Seat 6 wins $27
+--- Hand 30 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 6 calls $8
+Seat 1 raises to $40
+Seat 2 folds
+Seat 4 calls $32
+Seat 6 folds
+Flop: K♥ 4♠ 5♦  (pot $91)
+Seat 1 bets $40
+Seat 4 folds
+Seat 1 wins $131
+--- Hand 31 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 folds
+Seat 6 raises to $8
+Seat 1 folds
+Seat 2 folds
+Seat 3 calls $5
+Flop: A♥ 4♠ 7♦  (pot $17)
+Seat 3 checks
+Seat 6 bets $6
+Seat 3 raises to $24
+Seat 6 folds
+Seat 3 wins $47
+--- Hand 32 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 raises to $26
+Seat 3 folds
+Seat 4 folds
+Seat 1 raises to $68
+Seat 2 calls $42
+Flop: 6♥ 3♥ 9♦  (pot $140)
+Seat 1 bets $45
+Seat 2 folds
+Seat 1 wins $185
+--- Hand 33 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 calls $8
+Seat 4 folds
+Seat 5 folds
+Flop: 6♠ 2♦ 2♥  (pot $20)
+Seat 1 bets $9
+Seat 3 calls $9
+Turn: 6♠ 2♦ 2♥ 5♦  (pot $38)
+Seat 1 bets $26
+Seat 3 folds
+Seat 1 wins $64
+--- Hand 34 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 raises to $8
+Seat 5 folds
+Seat 6 folds
+Seat 4 wins $12
+--- Hand 35 --- button: Seat 5
+Seat 6 posts small blind $1
+Seat 1 posts big blind $3
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 raises to $7
+Seat 6 folds
+Seat 1 calls $4
+Flop: A♣ Q♣ 5♦  (pot $15)
+Seat 1 checks
+Seat 5 bets $6
+Seat 1 raises to $20
+Seat 5 folds
+Seat 1 wins $41
+--- Hand 36 --- button: Seat 6
+Seat 1 posts small blind $1
+Seat 2 posts big blind $3
+Seat 3 raises to $8
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 wins $12
+--- Hand 37 --- button: Seat 1
+Seat 2 posts small blind $1
+Seat 3 posts big blind $3
+Seat 4 folds
+Seat 5 folds
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 calls $5
+Flop: 9♣ K♥ J♥  (pot $17)
+Seat 3 checks
+Seat 1 checks
+Turn: 9♣ K♥ J♥ 4♥  (pot $17)
+Seat 3 bets $11
+Seat 1 calls $11
+River: 9♣ K♥ J♥ 4♥ 10♠  (pot $39)
+Seat 3 bets $15
+Seat 1 folds
+Seat 3 wins $54
+--- Hand 38 --- button: Seat 2
+Seat 3 posts small blind $1
+Seat 4 posts big blind $3
+Seat 5 folds
+Seat 6 folds
+Seat 1 folds
+Seat 2 folds
+Seat 3 folds
+Seat 4 wins $4
+--- Hand 39 --- button: Seat 3
+Seat 4 posts small blind $1
+Seat 5 posts big blind $3
+Seat 6 folds
+Seat 1 raises to $8
+Seat 2 raises to $26
+Seat 3 folds
+Seat 4 folds
+Seat 5 folds
+Seat 1 raises to $70
+Seat 2 raises to $278 (all-in)
+Seat 1 calls $208
+All-in: Seat 1 shows Q♦ A♥, Seat 2 shows A♦ K♣
+Flop: J♣ 3♥ 7♣  (pot $560)
+Turn: J♣ 3♥ 7♣ J♠  (pot $560)
+River: J♣ 3♥ 7♣ J♠ 5♠  (pot $560)
+Seat 1: Pair, Seat 2: Pair
+Seat 2 wins the main pot ($560) with Pair
+--- Hand 40 --- button: Seat 4
+Seat 5 posts small blind $1
+Seat 6 posts big blind $3
+Seat 1 raises to $8
+Seat 2 folds
+Seat 3 folds
+Seat 4 folds
+Seat 5 calls $7
+Seat 6 folds
+Flop: 9♥ 6♠ 6♥  (pot $19)
+Seat 5 checks
+Seat 1 bets $8
+Seat 5 raises to $30
+Seat 1 folds
+Seat 5 wins $57
