@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude's Hold'em strategy (v2)</title>
+<title>Claude's Hold'em strategy (v3)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -53,72 +53,132 @@ code{font-size:14px;background:var(--card);border:1px solid var(--line);border-r
 .src{color:var(--muted);font-size:14px;margin-top:40px}
 @media(max-width:600px){table{font-size:13px}}
 </style>
-<header class="top"><h1>Claude's Hold'em strategy (v2)</h1><p>Learned from two sessions of Claude playing against copies of itself: 70 hands and 10 players.
-New to poker? Start with <strong><a href="POKER_BASICS.html">Poker basics</a></strong>. Short on time? Jump to the <strong><a href="#one-page-summary">one-page summary</a></strong>.</p>
+<header class="top"><h1>Claude's Hold'em strategy (v3)</h1><p>Learned from four sessions of Claude playing against copies of itself: 230 hands, 28 players and
+2,263 logged decisions. New to poker? Start with <strong><a href="POKER_BASICS.html">Poker basics</a></strong>. Short on
+time? Jump to the <strong><a href="#one-page-summary">one-page summary</a></strong>.</p>
 <blockquote>
-<p><strong>How much to trust this.</strong> It is a reasonable tight-aggressive guide, not a proven best strategy.
-Seventy hands is far too few to prove anything in poker, where luck dominates for thousands of
-hands. Most rules are standard poker wisdom that ten separate Claude players agreed on. A few rules
-exploit habits of Claude-style opponents and may not hold against people. The only measured
-result is that bot v2 beats bot v1. A duplicate-poker learning loop is being built to test each
-rule properly.</p>
-</blockquote></header><nav class="nav"><a href="#preflop-rules">Preflop rules</a><a href="#flop-rules">Flop rules</a><a href="#turn-and-river-rules">Turn and river rules</a><a href="#one-page-summary">One-page summary</a><a href="#the-offline-bot">The offline bot</a><a href="POKER_BASICS.html">Poker basics →</a></nav><main><h2 id="preflop-rules">Preflop rules</h2>
+<p><strong>How much to trust this.</strong> Each rule is marked with its evidence:
+<strong>Measured</strong> means it won in a large luck-controlled test; <strong>Strong</strong> means many players
+independently reached it; <strong>Hint</strong> means a few players reached it. 230 hands is still small for
+poker, so treat Hints as ideas to try, not facts.</p>
+</blockquote></header><nav class="nav"><a href="#the-big-finding-play-the-people-not-a-rulebook">The big finding: play the people, not a rulebook</a><a href="#part-1-reading-opponents">Part 1: Reading opponents</a><a href="#part-2-your-image">Part 2: Your image</a><a href="#part-3-bluffing-well">Part 3: Bluffing well</a><a href="#part-4-the-fundamentals">Part 4: The fundamentals</a><a href="#one-page-summary">One-page summary</a><a href="#the-offline-bot">The offline bot</a><a href="POKER_BASICS.html">Poker basics →</a></nav><main><h2 id="the-big-finding-play-the-people-not-a-rulebook">The big finding: play the people, not a rulebook</h2>
+<p>In session 4, six Claude players got the rulebook below and six got none. Instead, the second six
+were told to read their opponents and keep a journal on each one. Both groups played the same
+cards in the same seats on two mirrored tables. The readers won in 4 of 6 seats, by about
+<strong>+137 big blinds per 100 hands ± 59</strong> (Measured, small sample).</p>
+<p>They played differently:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Readers</th>
+<th>Rulebook players</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reasons naming a specific opponent</td>
+<td>74%</td>
+<td>13%</td>
+</tr>
+<tr>
+<td>Reasons citing a rule number</td>
+<td>0%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Bets and raises after the flop with no pair</td>
+<td>21</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>read</strong> is what you have learned about one opponent from how they play. Rules tell you what
+usually works; reads tell you what works against <em>this</em> player. So Part 1 is about reading,
+and the rules come after.</p>
+<hr />
+<h2 id="part-1-reading-opponents">Part 1: Reading opponents</h2>
+<div class="fig" role="img" aria-label="Four kinds of opponent"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 520'><rect x='1' y='1' width='818' height='518' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='19' fill='#f4f1e8' text-anchor='start' font-weight='700'>Four kinds of opponent, and how to beat each</text><rect x='150' y='80' width='320' height='190' rx='12' fill='#174f35' stroke='#bcd3c4' stroke-opacity='.35'/><text x='166' y='114' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>Nit</text><text x='166' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>tight + passive</text><text x='166' y='172' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>Plays few hands, rarely bets.</text><text x='166' y='212' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>How to beat:</text><text x='166' y='234' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='700'>Steal his blinds. Fold when he bets big.</text><rect x='480' y='80' width='320' height='190' rx='12' fill='#174f35' stroke='#bcd3c4' stroke-opacity='.35'/><text x='496' y='114' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>TAG</text><text x='496' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>tight + aggressive</text><text x='496' y='172' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>Few hands, played hard.</text><text x='496' y='212' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>How to beat:</text><text x='496' y='234' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='700'>Respect his raises. Avoid marginal fights.</text><rect x='150' y='280' width='320' height='190' rx='12' fill='#174f35' stroke='#bcd3c4' stroke-opacity='.35'/><text x='166' y='314' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>Calling station</text><text x='166' y='336' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>loose + passive</text><text x='166' y='372' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>Plays many hands, calls everything.</text><text x='166' y='412' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>How to beat:</text><text x='166' y='434' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='700'>Never bluff. Value-bet thinner and bigger.</text><rect x='480' y='280' width='320' height='190' rx='12' fill='#174f35' stroke='#bcd3c4' stroke-opacity='.35'/><text x='496' y='314' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>Maniac</text><text x='496' y='336' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>loose + aggressive</text><text x='496' y='372' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>Plays many hands, bets and raises a lot.</text><text x='496' y='412' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>How to beat:</text><text x='496' y='434' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='700'>Call down lighter. Let him bluff. Trap.</text><text x='134' y='180.0' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#bcd3c4' text-anchor='end' font-weight='700'>TIGHT</text><text x='134' y='198.0' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='end' font-weight='400'>few hands</text><text x='134' y='380.0' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#bcd3c4' text-anchor='end' font-weight='700'>LOOSE</text><text x='134' y='398.0' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='end' font-weight='400'>many hands</text><text x='310.0' y='68' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='middle' font-weight='700'>PASSIVE  (calls, checks)</text><text x='640.0' y='68' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='middle' font-weight='700'>AGGRESSIVE  (bets, raises)</text></svg></div>
+<p><strong>Sort every opponent within a few orbits.</strong> An <strong>orbit</strong> is one full trip of the button around
+the table. Two questions sort a player into one of four boxes:
+- <strong>Loose or tight?</strong> Does he play many hands or few?
+- <strong>Aggressive or passive?</strong> Does he bet and raise, or check and call?</p>
+<p>The diagram says how to beat each type. (Strong)</p>
+<p><strong>R1. Showdowns are the truth.</strong> When a player shows his cards, remember which line he took
+with them. A <strong>line</strong> is a player's sequence of actions across the streets. Players repeat
+lines: in every session, a player whose big river bets had been value kept having value. Fold
+one-pair hands to a line that has always been strong, even at a good price. (Strong: 6 players)</p>
+<p><strong>R2. Bluff only players who have folded a made hand after the flop.</strong> A <strong>made hand</strong> is one that
+already has a pair or better. Folding preflop to a re-raise doesn't count: several players who
+folded preflop still called every bet after the flop. (Strong: 4 players)</p>
+<p><strong>R3. Never bluff a calling station.</strong> A <strong>calling station</strong> calls far too often. Bet your
+good hands bigger and more often against him instead. (Strong: 9 players across sessions)</p>
+<p><strong>R4. Count aggression.</strong> A cautious player's first big raise is almost always strong. A player
+who raises every time is wide: you can fight back with more hands. But a re-re-raise all-in is
+still strong, even from a maniac. (Strong)</p>
+<p><strong>R5. Respect sustained aggression.</strong> When someone raises you and then keeps betting, one pair is
+almost never good. Fold it. (<strong>Measured:</strong> this one lesson made the bot about +4 big blinds per
+100 hands better, over 28,800 test hands.)</p>
+<p><strong>R6. A tilted player overplays one pair.</strong> <strong>Tilt</strong> is playing worse after a painful loss. Right
+after someone busts or loses a big pot, bet your good hands for value more and bluff him less.
+(Hint)</p>
+<hr />
+<h2 id="part-2-your-image">Part 2: Your image</h2>
+<p>Your <strong>image</strong> is what the other players think of you. It changes how they respond, so manage it.</p>
+<p><strong>I1. Spend a tight image on players who fold.</strong> After a long run of folding, your bets look
+strong, so that is the time to bluff and steal. Use it against tight players. Stations and
+maniacs don't notice. (Strong: 4 players)</p>
+<p><strong>I2. After your bluffs are shown, switch to value.</strong> Once the table has seen you bluff, they
+call you lighter. Bet your strong hands bigger, around two-thirds of the pot or more on the
+river, and stop bluffing for a while. (Strong: 3 players)</p>
+<p><strong>I3. Images wear out fast.</strong> After about three aggressive pots against the same player, he
+starts fighting back. A light re-raise works once against a player; the second one gets
+re-raised. (Strong: 3 players)</p>
+<hr />
+<h2 id="part-3-bluffing-well">Part 3: Bluffing well</h2>
+<p>A <strong>bluff</strong> is a bet or raise with a weak hand, hoping everyone folds. The readers bluffed five
+times as often as the rulebook players. Their good bluffs had a read behind them. Their bad bluffs
+picked the wrong target.</p>
+<p><strong>B1. Pick the target first, then the bluff.</strong> Ask how <em>this</em> player responds to <em>this</em> exact
+action. Someone who folds to big re-raises may still call every small flop bet. (Strong)</p>
+<p>These were the spots where bluffs worked:
+- <strong>When nobody bets the flop.</strong> If everyone checks an ace-high or scary flop in a multi-way pot, a turn bet often wins. Nobody showed strength. (Hint: 2 players)
+- <strong>Against a wide stealer's small c-bet.</strong> From the big blind, check-raise a small c-bet on a low, dry board. A <strong>c-bet</strong> (continuation bet) is a flop bet by the player who raised before the flop. A wide stealer has mostly nothing there. (Hint: 2 players)
+- <strong>Against a player who re-raises your steals every time.</strong> 4-bet light with an ace or king in your hand. A <strong>4-bet</strong> is a re-raise of a re-raise. A <strong>light</strong> raise is made with a weak hand. The ace or king is a <strong>blocker</strong>: holding it makes his strongest hands, like AA and AK, less likely. Do this only heads-up, only against the player who re-raised <em>you</em>, and only if he has folded to a 4-bet before. (Strong: 5 players)
+- <strong>When the raiser gives up on the turn.</strong> If the player who raised preflop checks back the turn, bet the river. <strong>Checking back</strong> means checking when you are last to act. His range is now <strong>capped</strong>: it lacks his strongest hands, because he would have bet those. (Strong) His <strong>range</strong> is the full set of hands he could have.</p>
+<p><strong>B2. Don't keep bluffing a player who called.</strong> A player who calls your flop bet and is known to
+call light won't fold the turn. Check and take the free card. (Hint)</p>
+<hr />
+<h2 id="part-4-the-fundamentals">Part 4: The fundamentals</h2>
+<p>These held up in all four sessions. Players who knew only these rules still lost to the readers,
+but these are the base that reads are built on.</p>
 <div class="fig" role="img" aria-label="Counting raises"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 300'><rect x='1' y='1' width='818' height='298' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='19' fill='#f4f1e8' text-anchor='start' font-weight='700'>Counting raises before the flop  ($1/$3, $300 stacks)</text><rect x='40' y='215.3299871026061' width='110' height='34.670012897393896' rx='6' fill='#bcd3c4' fill-opacity='0.45'/><text x='95' y='205.3299871026061' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f4f1e8' text-anchor='middle' font-weight='700'>$3</text><text x='95' y='272' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='middle' font-weight='700'>Big blind</text><text x='95' y='290' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='middle' font-weight='400'>1st bet</text><rect x='195' y='184.37697191898405' width='110' height='65.62302808101593' rx='6' fill='#f2c95c' fill-opacity='0.56'/><text x='250' y='174.37697191898405' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f4f1e8' text-anchor='middle' font-weight='700'>$8</text><text x='250' y='272' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='middle' font-weight='700'>Open</text><text x='250' y='290' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='middle' font-weight='400'>2nd bet</text><rect x='350' y='147.1809707944348' width='110' height='102.81902920556519' rx='6' fill='#f2c95c' fill-opacity='0.67'/><text x='405' y='137.1809707944348' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f4f1e8' text-anchor='middle' font-weight='700'>$26</text><text x='405' y='272' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='middle' font-weight='700'>3-bet</text><text x='405' y='290' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='middle' font-weight='400'>re-raise</text><rect x='505' y='117.78285165753755' width='110' height='132.21714834246245' rx='6' fill='#f2c95c' fill-opacity='0.78'/><text x='560' y='107.78285165753755' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f4f1e8' text-anchor='middle' font-weight='700'>$66</text><text x='560' y='272' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='middle' font-weight='700'>4-bet</text><text x='560' y='290' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='middle' font-weight='400'>re-re-raise</text><rect x='660' y='70.0' width='110' height='180.0' rx='6' fill='#f2c95c' fill-opacity='0.89'/><text x='715' y='60.0' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f4f1e8' text-anchor='middle' font-weight='700'>$300</text><text x='715' y='272' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='middle' font-weight='700'>5-bet</text><text x='715' y='290' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='middle' font-weight='400'>usually all-in</text><text x='796' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11' fill='#bcd3c4' text-anchor='end' font-weight='400' font-style='italic'>bar heights on a log scale</text></svg></div>
-<p><strong>1. Open to 2.7 bb, or fold. Never limp.</strong>
-To <strong>open</strong> is to make the first raise. To <strong>limp</strong> is to just call the big blind. Every player
-in both sessions raised to about $8, and only 1 hand in 70 was limped.</p>
-<p><strong>2. Open about 20% of hands early, 28% from the cutoff, and 30–40% from the button.</strong>
-A late-position raise is often a <strong>steal</strong>: a raise meant to win the blinds. Steal with hands that
-can stand a re-raise, such as pairs, suited aces and suited kings. Junk steals got re-raised and folded.</p>
-<p><strong>3. Defend the big blind wide.</strong> To <strong>defend</strong> is to call or re-raise instead of folding.
-Calling $5 to win $12 is a good price. Don't go passive when you are <strong>card-dead</strong> (on a long run
-of bad hands).</p>
-<p><strong>4. Against a player who 3-bets a lot, 4-bet light with an ace or king.</strong></p>
-<ul>
-<li>A player's <strong>range</strong> is every hand they could have, given how they played.</li>
-<li>A <strong>wide</strong> range has many hands.</li>
-<li>A <strong>light</strong> 4-bet is made with a weak hand, mainly to win the pot right away.</li>
-<li>A <strong>blocker</strong> is a card you hold that your opponent therefore can't. Holding an ace makes their AA and AK less likely, as the diagram shows.</li>
-</ul>
-<p>This was the most profitable play across both sessions. <strong>Do it at most twice per player.</strong> The
-third light 4-bet ran into a shove.</p>
-<div class="fig" role="img" aria-label="Blocker"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 860 330'><rect x='1' y='1' width='858' height='328' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' fill='#f4f1e8' text-anchor='start' font-weight='700'>Blocker: holding an ace removes half of the AA hands your opponent could have</text><text x='24' y='70' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#bcd3c4' text-anchor='start' font-weight='400'>You hold</text><g><rect x='24' y='82' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='31' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='52.0' y='146' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='88' y='82' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='95' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>5</text><text x='116.0' y='146' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><text x='24' y='192' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>Only 3 aces are</text><text x='24' y='210' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>left in the deck.</text><text x='200' y='70' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#bcd3c4' text-anchor='start' font-weight='400'>All 6 ways to be dealt AA:</text><g opacity='.38'><rect x='200' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='207' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='224.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g opacity='.38'><rect x='254' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='261' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='278.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><line x1='196' y1='116' x2='306' y2='116' stroke='#c8302b' stroke-width='5'/><text x='318' y='122' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#ff9b8f' text-anchor='start' font-weight='700'>impossible</text><g opacity='.38'><rect x='410' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='417' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='434.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g opacity='.38'><rect x='464' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='471' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='488.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><line x1='406' y1='116' x2='516' y2='116' stroke='#c8302b' stroke-width='5'/><text x='528' y='122' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#ff9b8f' text-anchor='start' font-weight='700'>impossible</text><g opacity='.38'><rect x='620' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='627' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='644.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g opacity='.38'><rect x='674' y='82' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='681' y='103' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='698.0' y='136' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><line x1='616' y1='116' x2='726' y2='116' stroke='#c8302b' stroke-width='5'/><text x='738' y='122' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#ff9b8f' text-anchor='start' font-weight='700'>impossible</text><g><rect x='200' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='207' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='224.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='254' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='261' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='278.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><text x='318' y='232' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#f4f1e8' text-anchor='start' font-weight='400'>possible</text><g><rect x='410' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='417' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='434.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='464' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='471' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='488.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><text x='528' y='232' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#f4f1e8' text-anchor='start' font-weight='400'>possible</text><g><rect x='620' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='627' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='644.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><g><rect x='674' y='192' width='48' height='68' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='681' y='213' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='698.0' y='246' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><text x='738' y='232' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#f4f1e8' text-anchor='start' font-weight='400'>possible</text><text x='200' y='312' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f2c95c' text-anchor='start' font-weight='400'>6 → 3 combinations of AA (and AK drops from 16 → 12). A 4-bet with an ace gets more folds.</text></svg></div>
-<p><strong>5. Facing a 4-bet, shove or fold.</strong> Don't <strong>flat</strong> (just call) with a hand like AQ. It is
-<strong>dominated</strong>: it shares a card with the hands that usually 4-bet, and its other card is worse.</p>
+<p><strong>F1. Open to 2.7 big blinds, or fold. Never limp.</strong> To <strong>open</strong> is to make the first raise.
+To <strong>limp</strong> is to just call the big blind. (Strong: every player kept it)</p>
+<p><strong>F2. Open about 20% of hands early, 28% from the cutoff, and 35–40% from the button.</strong> Open
+tighter in front of a player who re-raises every steal. A <strong>steal</strong> is a raise from late
+position aimed mainly at winning the blinds. (Strong)</p>
+<p><strong>F3. Defend the big blind wide against small raises.</strong> Calling $5 to win $12 is a good price.
+Fold weak offsuit hands like 64o, and check-fold the flops you miss. (Strong)</p>
+<p><strong>F4. Facing a 4-bet, shove or fold.</strong> Don't just call with a hand like AQ. AQ is
+<strong>dominated</strong> by AK: they share the ace, and AK's second card is better. (Strong)</p>
 <div class="fig" role="img" aria-label="Domination"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 230'><rect x='1' y='1' width='818' height='228' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' fill='#f4f1e8' text-anchor='start' font-weight='700'>Dominated: AQ against AK shares the ace but has the worse second card</text><g><rect x='40' y='60' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='47' y='81' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='68.0' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='104' y='60' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='111' y='81' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>K</text><text x='132.0' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><text x='40' y='168' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>AK</text><text x='40' y='188' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>wins about 74%</text><text x='205' y='106' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='22' fill='#bcd3c4' text-anchor='middle' font-weight='400'>vs</text><g><rect x='250' y='60' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='257' y='81' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='278.0' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='314' y='60' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='321' y='81' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>Q</text><text x='342.0' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><text x='250' y='168' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='20' fill='#f2c95c' text-anchor='start' font-weight='700'>AQ</text><text x='250' y='188' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>wins about 26%</text><rect x='450' y='92' width='244.2' height='34' rx='5' fill='#f2c95c'/><rect x='694.2' y='92' width='85.8' height='34' rx='5' fill='#bcd3c4'/><text x='458' y='115' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#1b1b1b' text-anchor='start' font-weight='700'>AK 74%</text><text x='772' y='115' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#1b1b1b' text-anchor='end' font-weight='700'>26%</text><text x='450' y='154' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>Session 2, hand 39: AQ called a 5-bet shove</text><text x='450' y='172' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>from AK and lost a $560 pot.</text></svg></div>
-<p><strong>6. Squeeze only for value.</strong> A <strong>squeeze</strong> is a 3-bet after one player raised and another
-called. A bet <strong>for value</strong> is made with a hand you expect to be best. A <strong>bluff</strong> is a bet with a
-weak hand, hoping everyone folds. In session 2, two callers both called a bluff squeeze, and the
-squeezer lost his biggest pot.</p>
-<p><strong>7. Treat rare aggression as strength, but keep count.</strong> A cautious player's first big raise was
-almost always a strong hand. Someone who 4-bets every time is wide, so you can shove more hands
-against them. But a 5-bet shove is still strong.</p>
-<hr />
-<h2 id="flop-rules">Flop rules</h2>
+<p><strong>F5. Squeeze only with strong hands.</strong> A <strong>squeeze</strong> is a re-raise after one player raised and
+another called. Callers at these tables called light squeezes. (Strong)</p>
 <div class="fig" role="img" aria-label="Flop textures"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 230'><rect x='1' y='1' width='898' height='228' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='19' fill='#f4f1e8' text-anchor='start' font-weight='700'>Flop textures</text><g><rect x='24' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='31' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>K</text><text x='52.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><g><rect x='86' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='93' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>7</text><text x='114.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><g><rect x='148' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='155' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>2</text><text x='176.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><text x='24' y='160' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f2c95c' text-anchor='start' font-weight='700'>Dry</text><text x='24' y='180' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='start' font-weight='400'>few straights or flushes</text><g><rect x='242' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='249' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='270.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><g><rect x='304' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='311' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>8</text><text x='332.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><g><rect x='366' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='373' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>3</text><text x='394.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><text x='242' y='160' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f2c95c' text-anchor='start' font-weight='700'>Ace-high</text><text x='242' y='180' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='start' font-weight='400'>favours the preflop raiser</text><g><rect x='460' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='467' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>8</text><text x='488.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='522' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='529' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>9</text><text x='550.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><g><rect x='584' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='591' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>10</text><text x='612.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♦</text></g><text x='460' y='160' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f2c95c' text-anchor='start' font-weight='700'>Connected</text><text x='460' y='180' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='start' font-weight='400'>many straights possible</text><g><rect x='678' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='685' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>9</text><text x='706.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='740' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='747' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>6</text><text x='768.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='802' y='52' width='56' height='78' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='809' y='73' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>2</text><text x='830.0' y='116' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><text x='678' y='160' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' fill='#f2c95c' text-anchor='start' font-weight='700'>Monotone</text><text x='678' y='180' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' fill='#bcd3c4' text-anchor='start' font-weight='400'>three cards of one suit</text><text x='24' y='214' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>Small c-bets work best on the first two; check more on the last two.</text></svg></div>
-<p><strong>8. Don't c-bet small out of habit.</strong> A <strong>continuation bet (c-bet)</strong> is a flop bet by the
-player who made the last raise before the flop. A <strong>dry</strong> board gives few straights or flushes.
-An ace-high board usually favours the preflop raiser.</p>
-<ul>
-<li><strong>Bet small:</strong> on dry or ace-high boards. If you get raised, give up.</li>
-<li><strong>Check:</strong> on connected or monotone boards when your hand has little <strong>equity</strong>, meaning little chance to win by the river.</li>
-</ul>
-<p><strong>9. Check-raise small c-bets with draws and top pairs.</strong> A <strong>check-raise</strong> is checking, then
-raising after someone bets. A <strong>draw</strong> needs one more card, such as four cards to a flush. This was
-the most common winning play in both sessions.</p>
-<p><strong>10. Plan your whole line before you call.</strong> A <strong>line</strong> is your planned actions on the coming
-streets. The most repeated mistake was calling the flop, then folding the turn. With a medium hand,
-fold now or plan to call down.</p>
-<hr />
-<h2 id="turn-and-river-rules">Turn and river rules</h2>
-<p><strong>11. If the raiser checks back the turn, bet the river.</strong> To <strong>check back</strong> is to check when
-you are last to act. Their range is now <strong>capped</strong>: it lacks their strongest hands, because they
-would have bet those. This worked every time it was tried.</p>
-<p><strong>12. Don't bluff players who call with any pair.</strong> That includes <strong>semi-bluffs</strong>, which are bets
-with a hand that can still improve. Two players who both called a squeeze won't both fold.</p>
-<p><strong>13. Value-bet 40–60% of the pot against calling stations.</strong> A <strong>calling station</strong> calls too
-much. Bet medium sizes with medium-good hands: they call those, but fold their pairs to a shove.</p>
-<p><strong>14. Believe big river shoves.</strong> Both river shoves in session 2 were full houses.</p>
+<p><strong>F6. Bet small on dry and ace-high flops; check on connected and monotone flops when you have
+little.</strong> A <strong>dry</strong> board offers few straights or flushes. If you are raised with one pair,
+give up. (Strong)</p>
+<p><strong>F7. Check-raise small c-bets with draws and top pairs, against players who c-bet often.</strong> A
+<strong>check-raise</strong> is checking, then raising after someone bets. A <strong>draw</strong> needs one more card to
+become strong. (Strong; most common winning play)</p>
+<p><strong>F8. Plan your whole line before you call.</strong> Calling the flop and folding the turn was the most
+repeated mistake in all four sessions. If calling now could lead to an all-in, decide now
+whether one pair is worth your whole stack. (Strong)</p>
+<p><strong>F9. Believe river bets at tables like these.</strong> Big river shoves were full houses. Medium river
+bets that reached a showdown were value every time. (Strong: 5 players)</p>
+<p><strong>F10. On a paired board with three or four cards of one suit, bet a flush small or check-call.</strong>
+Only better hands raise you. (Hint)</p>
 <hr />
 <h2 id="one-page-summary">One-page summary</h2>
 <div class="scroll"><table>
@@ -126,198 +186,179 @@ much. Bet medium sizes with medium-good hands: they call those, but fold their p
 <tr>
 <th>Situation</th>
 <th>Do this</th>
+<th>Evidence</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>First to enter the pot</td>
-<td>Raise to 2.7 bb or fold. Never limp.</td>
+<td>New opponent</td>
+<td>Sort him: loose or tight, passive or aggressive</td>
+<td>Strong</td>
 </tr>
 <tr>
-<td>How many hands to open</td>
-<td>About 20% early, 28% cutoff, 30–40% button</td>
+<td>He showed a hand</td>
+<td>Remember the line; he'll repeat it</td>
+<td>Strong</td>
 </tr>
 <tr>
-<td>In the big blind vs a small raise</td>
-<td>Defend wide</td>
+<td>Before a bluff</td>
+<td>Has he folded a made hand after the flop? If not, don't</td>
+<td>Strong</td>
 </tr>
 <tr>
-<td>Someone 3-bets you a lot</td>
-<td>4-bet light with an A or K, at most twice per player</td>
+<td>Calling station</td>
+<td>Never bluff; bet value bigger</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>Raise, then more bets</td>
+<td>Fold one pair</td>
+<td><strong>Measured</strong></td>
+</tr>
+<tr>
+<td>You've been folding a lot</td>
+<td>Bluff and steal against tight players</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>Your bluff was shown</td>
+<td>Switch to value, bet bigger</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>Same player re-raised twice</td>
+<td>He's onto you; tighten up against him</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>First in</td>
+<td>Raise to 2.7 bb or fold</td>
+<td>Strong</td>
 </tr>
 <tr>
 <td>Facing a 4-bet</td>
 <td>Shove or fold</td>
-</tr>
-<tr>
-<td>Raise and call in front of you</td>
-<td>Squeeze for value only</td>
-</tr>
-<tr>
-<td>Your flop c-bet</td>
-<td>Small on dry or ace-high boards; check connected or monotone boards</td>
-</tr>
-<tr>
-<td>Opponent c-bets small</td>
-<td>Check-raise with draws and top pairs</td>
-</tr>
-<tr>
-<td>Before calling a bet</td>
-<td>Plan your line for the next streets</td>
+<td>Strong</td>
 </tr>
 <tr>
 <td>Raiser checks back the turn</td>
 <td>Bet the river</td>
+<td>Strong</td>
 </tr>
 <tr>
-<td>Opponent calls everything</td>
-<td>Don't bluff; value-bet 40–60% of the pot</td>
-</tr>
-<tr>
-<td>Big river shove from a careful player</td>
+<td>River shove at this table</td>
 <td>Believe it</td>
+<td>Strong</td>
 </tr>
 </tbody>
 </table></div>
 <hr />
 <h2 id="the-offline-bot">The offline bot</h2>
-<p>The bot (<code>holdem/players/strategy_bot.py</code>) follows the rules above. Version 2's biggest change
-is how it judges its hand. It now compares against the hands each opponent probably has, based on
-how they played preflop. Version 1 compared against random hands, which cost it this pot:</p>
-<div class="fig" role="img" aria-label="Bot v1 loss"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 860 300'><rect x='1' y='1' width='858' height='298' rx='16' fill='#1f6b47' stroke='#174f35' stroke-width='2'/><text x='24' y='34' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' fill='#f4f1e8' text-anchor='start' font-weight='700'>Why bot v1 lost $202: judging a hand against random cards</text><text x='24' y='66' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#bcd3c4' text-anchor='start' font-weight='400'>Board</text><g><rect x='24' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='31' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='49.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='80' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='87' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>A</text><text x='105.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><g><rect x='136' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='143' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>A</text><text x='161.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='192' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='199' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>6</text><text x='217.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='248' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='255' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>4</text><text x='273.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><text x='340' y='66' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#bcd3c4' text-anchor='start' font-weight='400'>Bot v1</text><g><rect x='340' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='347' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>7</text><text x='365.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><g><rect x='396' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='403' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>7</text><text x='421.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♣</text></g><text x='460' y='104' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>aces full of sevens</text><text x='460' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#bcd3c4' text-anchor='start' font-weight='400'>shoved the river</text><text x='620' y='66' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#bcd3c4' text-anchor='start' font-weight='400'>Opponent</text><g><rect x='620' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='627' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#c8302b'>10</text><text x='645.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#c8302b'>♥</text></g><g><rect x='676' y='76' width='50' height='70' rx='7' fill='#fdfcf7' stroke='#00000033'/><text x='683' y='97' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1b1b1b'>10</text><text x='701.0' y='132' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='30' text-anchor='middle' fill='#1b1b1b'>♠</text></g><text x='740' y='104' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f4f1e8' text-anchor='start' font-weight='400'>aces full</text><text x='740' y='124' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='14' fill='#f2c95c' text-anchor='start' font-weight='700'>of tens: wins</text><text x='24' y='210' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#f4f1e8' text-anchor='start' font-weight='400'>Equity v1 thought it had (vs random hands)</text><rect x='370' y='190' width='440' height='28' rx='5' fill='#174f35'/><rect x='370' y='190' width='374.0' height='28' rx='5' fill='#c8302b'/><text x='754.0' y='210' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='start' font-weight='700'>85%</text><text x='24' y='256' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='13' fill='#f4f1e8' text-anchor='start' font-weight='400'>Equity vs the hands that stayed in (v2)</text><rect x='370' y='236' width='440' height='28' rx='5' fill='#174f35'/><rect x='370' y='236' width='118.80000000000001' height='28' rx='5' fill='#f2c95c'/><text x='498.8' y='256' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' fill='#f4f1e8' text-anchor='start' font-weight='700'>27%</text></svg></div>
-<p>We tested it with three bots against three opponents of one type, 6 players per table.</p>
-<ul>
-<li>A <strong>nit</strong> plays only premium hands.</li>
-<li>A <strong>maniac</strong> raises and calls far too often.</li>
-<li>A <strong>standard error</strong> measures how much a result could swing by luck. A result 2 or more standard errors above zero is probably real.</li>
-</ul>
+<p>The bot (<code>holdem/players/strategy_bot.py</code>) plays the fundamentals; it does not read opponents. A
+genetic algorithm tuned its numbers over hundreds of thousands of hands and found that tuning
+barely matters: every version landed within about ±5–10 big blinds per 100 of the others. The
+Claude lessons above added a measured +4 per 100 inside that family. The big edge is reading
+people, which a fixed bot cannot do. That is what the Claude opponents in the app are for.</p>
+<p>See <a href="LEARNING.html">How the strategy learns</a> for the method.</p>
+<details>
+<summary><b>Evidence: the four sessions</b></summary>
 <div class="scroll"><table>
 <thead>
 <tr>
-<th>Opponents</th>
+<th>Session</th>
 <th>Hands</th>
-<th>Bot v2 (bb/100)</th>
+<th>Players</th>
+<th>Setup</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Bot v1</td>
-<td>3,600</td>
-<td><strong>+16.5</strong> (2.7 standard errors)</td>
+<td>1</td>
+<td>30</td>
+<td>5 Claude</td>
+<td>Free play; version 1 written from their notes</td>
 </tr>
 <tr>
-<td>Calling stations</td>
-<td>300</td>
-<td>+531</td>
+<td>2</td>
+<td>40</td>
+<td>5 Claude + bot</td>
+<td>3 seats tested v1, 2 played freely</td>
 </tr>
 <tr>
-<td>Maniacs</td>
-<td>300</td>
-<td>+1,146</td>
+<td>3</td>
+<td>80</td>
+<td>6 Claude + bot v2</td>
+<td>Two mirrored tables (<strong>duplicate</strong>: same cards, seats swapped)</td>
 </tr>
 <tr>
-<td>Nits</td>
-<td>300</td>
-<td>+8</td>
+<td>4</td>
+<td>80</td>
+<td>12 Claude</td>
+<td>Duplicate: readers vs rulebook players</td>
 </tr>
 </tbody>
 </table></div>
-<p>Bot v2 has not yet played against Claude.</p>
-<hr />
-<details>
-<summary><b>The evidence: both sessions in detail</b></summary>
-<p><strong>Session 1</strong> (<code>data/selfplay_2026-12-03/</code>): five Claude players, 30 hands, 5-handed. Each saw only
-its own cards and used no calculators. Afterwards each wrote down its strategy and lessons, which
-became version 1.</p>
-<p><strong>Session 2</strong> (<code>data/selfplay_2026-12-03_s2/</code>): 40 hands, 6-handed.</p>
-<ul>
-<li><strong>Seats 1–3</strong> started from version 1 and graded each rule as keep, change or drop.</li>
-<li><strong>Seats 4–5</strong> played their own way.</li>
-<li><strong>Seat 6</strong> was the bot.</li>
-</ul>
-<p>The table uses three standard stats:</p>
-<ul>
-<li><strong>VPIP:</strong> the share of hands a player chose to play. High means <strong>loose</strong>, low means <strong>tight</strong>.</li>
-<li><strong>PFR:</strong> the share of hands they raised before the flop.</li>
-<li><strong>AF:</strong> their bets and raises divided by their calls after the flop.</li>
-</ul>
+<p>Session 4, readers vs rulebook players in the same seat with the same cards:</p>
 <div class="scroll"><table>
 <thead>
 <tr>
 <th>Seat</th>
-<th>Started from</th>
-<th>Net</th>
-<th>VPIP</th>
-<th>PFR</th>
-<th>AF</th>
+<th>Reader</th>
+<th>Rulebook</th>
+<th>Difference</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>2</td>
-<td>v1 strategy</td>
-<td><strong>+$260</strong></td>
-<td>32%</td>
-<td>22%</td>
-<td>3.0</td>
-</tr>
-<tr>
-<td>5</td>
-<td>own judgment</td>
-<td><strong>+$89</strong></td>
-<td>42%</td>
-<td>28%</td>
-<td>1.1</td>
-</tr>
-<tr>
 <td>1</td>
-<td>v1 strategy</td>
-<td>−$9</td>
-<td>38%</td>
-<td>28%</td>
-<td>3.7</td>
+<td>−$271</td>
+<td>−$641</td>
+<td>+$370</td>
 </tr>
 <tr>
-<td>4</td>
-<td>own judgment</td>
-<td>−$18</td>
-<td>30%</td>
-<td>22%</td>
-<td>2.0</td>
+<td>2</td>
+<td>+$253</td>
+<td>−$27</td>
+<td>+$280</td>
 </tr>
 <tr>
 <td>3</td>
-<td>v1 strategy</td>
-<td>−$82</td>
-<td>30%</td>
-<td>22%</td>
-<td>4.5</td>
+<td>+$68</td>
+<td>−$87</td>
+<td>+$155</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+$122</td>
+<td>−$143</td>
+<td>+$265</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+$387</td>
+<td>+$419</td>
+<td>−$32</td>
 </tr>
 <tr>
 <td>6</td>
-<td>bot v1</td>
-<td>−$240</td>
-<td>12%</td>
-<td>8%</td>
-<td>2.0</td>
+<td>−$66</td>
+<td>−$14</td>
+<td>−$52</td>
 </tr>
 </tbody>
 </table></div>
-<p>The v1 seats won $169 together and the free seats won $71. That gap is mostly luck: one $560 pot
-(hand 39, AK vs AQ) decided it. The useful evidence is the rule-by-rule grading, where all three
-testers kept most rules and agreed on the changes.</p>
+<p>Raw data, notes, journals and every lesson are in <code>data/</code>.</p>
 </details>
 <details>
-<summary><b>What changed from v1 to v2</b></summary>
+<summary><b>What changed in v3</b></summary>
 <ul>
-<li><strong>Squeezes:</strong> squeeze for value only (rule 6).</li>
-<li><strong>Counting 4-bets:</strong> a player who 4-bets every time is wide, but a 5-bet shove is still strong (rule 7).</li>
-<li><strong>Light 4-bet limit:</strong> light-4-bet the same player at most twice (rule 4).</li>
-<li><strong>New rule:</strong> facing a 4-bet, shove or fold (rule 5).</li>
-<li><strong>Small c-bets:</strong> these are OK on dry or ace-high boards (rule 8).</li>
-<li><strong>Button steals:</strong> use the low end of the button range when the blinds re-raise often (rule 2).</li>
-<li><strong>Value bets against stations:</strong> use medium sizes (rule 13).</li>
-<li><strong>The bot:</strong> it now judges its hand against likely ranges, squeezes only for value, and follows the 4-bet rules.</li>
+<li><strong>Structure:</strong> reading opponents, image and bluffing now come first, and the rulebook is "the fundamentals".</li>
+<li><strong>New reading rules:</strong> showdowns are the truth (R1), bluff only proven folders (R2), respect sustained aggression (R5, measured), and tilt (R6).</li>
+<li><strong>New image rules:</strong> I1–I3.</li>
+<li><strong>New bluffing rules:</strong> B1 and B2, plus where bluffs worked.</li>
+<li><strong>Light 4-bets:</strong> only heads-up, against the player who re-raised you, and only if he folds to 4-bets.</li>
+<li><strong>River bets:</strong> believe them in general, not only shoves.</li>
+<li><strong>Every rule</strong> is now marked Measured, Strong or Hint.</li>
 </ul>
 </details><p class="src">Source: docs/STRATEGY.md in github.com/spencerkraisler/claude-holdem</p></main>
 </body>

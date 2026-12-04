@@ -248,6 +248,32 @@ def rankings():
     save('rankings.svg', panel(w, h, body))
 
 
+# ------------------------------------------------------------------ 10. player types
+def player_types():
+    w, h = 820, 520
+    body = text(24, 34, 'Four kinds of opponent, and how to beat each', 19, INK, weight='700')
+    x0, y0, cw, ch = 150, 80, 320, 190
+    quads = [
+        (0, 0, 'Nit', 'tight + passive', 'Plays few hands, rarely bets.', 'Steal his blinds. Fold when he bets big.'),
+        (1, 0, 'TAG', 'tight + aggressive', 'Few hands, played hard.', 'Respect his raises. Avoid marginal fights.'),
+        (0, 1, 'Calling station', 'loose + passive', 'Plays many hands, calls everything.', 'Never bluff. Value-bet thinner and bigger.'),
+        (1, 1, 'Maniac', 'loose + aggressive', 'Plays many hands, bets and raises a lot.', 'Call down lighter. Let him bluff. Trap.'),
+    ]
+    for cx, cy, name, kind, desc, beat in quads:
+        x, y = x0 + cx * (cw + 10), y0 + cy * (ch + 10)
+        body += f"<rect x='{x}' y='{y}' width='{cw}' height='{ch}' rx='12' fill='{FELT_DARK}' stroke='{MUTED}' stroke-opacity='.35'/>"
+        body += text(x + 16, y + 34, name, 20, GOLD, weight='700') + text(x + 16, y + 56, kind, 13, MUTED)
+        body += text(x + 16, y + 92, desc, 14, INK)
+        body += text(x + 16, y + 132, 'How to beat:', 13, MUTED) + text(x + 16, y + 154, beat, 14, INK, weight='700')
+    body += text(x0 - 16, y0 + ch / 2 + 5, 'TIGHT', 14, MUTED, 'end', weight='700')
+    body += text(x0 - 16, y0 + ch / 2 + 23, 'few hands', 12, MUTED, 'end')
+    body += text(x0 - 16, y0 + ch * 1.5 + 15, 'LOOSE', 14, MUTED, 'end', weight='700')
+    body += text(x0 - 16, y0 + ch * 1.5 + 33, 'many hands', 12, MUTED, 'end')
+    body += text(x0 + cw / 2, y0 - 12, 'PASSIVE  (calls, checks)', 13, MUTED, 'middle', weight='700')
+    body += text(x0 + cw * 1.5 + 10, y0 - 12, 'AGGRESSIVE  (bets, raises)', 13, MUTED, 'middle', weight='700')
+    save('player_types.svg', panel(w, h, body))
+
+
 if __name__ == '__main__':
-    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand, rankings):
+    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand, rankings, player_types):
         f()
