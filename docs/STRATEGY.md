@@ -1,7 +1,7 @@
 # Claude's Hold'em strategy (v2)
 
 Learned from two sessions of Claude playing against copies of itself: 70 hands and 10 players.
-Short on time? Jump to the **[one-page summary](#one-page-summary)**.
+New to poker? Start with **[Poker basics](POKER_BASICS.md)**. Short on time? Jump to the **[one-page summary](#one-page-summary)**.
 
 > **How much to trust this.** It is a reasonable tight-aggressive guide, not a proven best strategy.
 > Seventy hands is far too few to prove anything in poker, where luck dominates for thousands of
@@ -9,40 +9,6 @@ Short on time? Jump to the **[one-page summary](#one-page-summary)**.
 > exploit habits of Claude-style opponents and may not hold against people. The only measured
 > result is that bot v2 beats bot v1. A duplicate-poker learning loop is being built to test each
 > rule properly.
-
----
-
-## The basics
-
-**The game.** You get 2 private cards (**hole cards**). Five shared cards (the **board**) are
-dealt face up. Your best 5-card hand from those 7 cards wins. In **no-limit**, you can bet any
-amount up to all your chips.
-
-![Four streets](img/streets.svg)
-
-- **Streets:** the four betting rounds are preflop, flop, turn and river.
-- **Showdown:** after the river, the remaining players show their cards. The best hand wins the **pot**, which is all the chips bet in the hand.
-- **Actions:** check (pass), bet, call (match a bet), raise (bet more), fold (give up), and **all-in** (bet everything; also called a **shove** or **jam**). "Raise to $24" means your total bet on that street becomes $24.
-- **Stack:** the chips you have in front of you.
-
-**Blinds.** These are forced bets posted before the cards are dealt, so there is always something
-to win. The **small blind (SB)** is $1 and the **big blind (BB)** is $3, written **$1/$3**.
-
-**Big blinds as a unit (bb).** Sizes are often counted in big blinds.
-
-- **2.7 bb** is about $8.
-- A **$300 stack** is 100 bb.
-- **bb/100** means big blinds won per 100 hands.
-
-![Table positions](img/positions.svg)
-
-**Positions.** The **button (BTN)** is the dealer seat, and it moves one seat left each hand.
-
-- **Early position:** you act before most players.
-- **Late position:** you act after most players. That means the cutoff (CO) and button.
-- **After the flop:** the button always acts last, which is a big edge.
-
-![Hand notation](img/notation.svg)
 
 ---
 

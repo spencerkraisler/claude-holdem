@@ -38,7 +38,8 @@ def card(x, y, code=None, w=56, h=78, dim=False, cross=False):
 
 
 def cards(x, y, codes, gap=8, **kw):
-    return ''.join(card(x + i * (56 + gap), y, c, **kw) for i, c in enumerate(codes))
+    w = kw.get('w', 56)
+    return ''.join(card(x + i * (w + gap), y, c, **kw) for i, c in enumerate(codes))
 
 
 def text(x, y, s, size=15, color=INK, anchor='start', weight='400', italic=False):
@@ -226,6 +227,27 @@ def bot_hand():
     save('bot_hand.svg', panel(w, h, body))
 
 
+# ------------------------------------------------------------------ 9. hand rankings
+def rankings():
+    w, h = 520, 720
+    rows = [('Straight flush', ['9h', '8h', '7h', '6h', '5h'], 'five in a row, one suit'),
+            ('Four of a kind', ['Qs', 'Qh', 'Qd', 'Qc', '3s'], 'four cards of one rank'),
+            ('Full house', ['Ks', 'Kh', 'Kd', '7c', '7s'], 'three of a kind plus a pair'),
+            ('Flush', ['Ad', 'Jd', '8d', '5d', '2d'], 'five of one suit'),
+            ('Straight', ['Tc', '9d', '8s', '7h', '6c'], 'five in a row, mixed suits'),
+            ('Three of a kind', ['8s', '8h', '8d', 'Kc', '2s'], 'three cards of one rank'),
+            ('Two pair', ['Js', 'Jd', '4c', '4h', 'As'], 'two different pairs'),
+            ('One pair', ['Ah', 'Ac', 'Kd', '9s', '5c'], 'two cards of one rank'),
+            ('High card', ['Ks', 'Jh', '8c', '5d', '2s'], 'none of the above')]
+    body = text(24, 34, 'Hand rankings, best to worst', 19, INK, weight='700')
+    for i, (name, cs, note) in enumerate(rows):
+        y = 52 + i * 73
+        body += text(24, y + 30, f'{i + 1}.', 16, MUTED)
+        body += cards(56, y, cs, w=42, h=60, gap=5)
+        body += text(320, y + 26, name, 17, GOLD, weight='700') + text(320, y + 46, note, 13, MUTED)
+    save('rankings.svg', panel(w, h, body))
+
+
 if __name__ == '__main__':
-    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand):
+    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand, rankings):
         f()
