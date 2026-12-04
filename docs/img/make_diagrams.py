@@ -274,6 +274,89 @@ def player_types():
     save('player_types.svg', panel(w, h, body))
 
 
+# ------------------------------------------------------------------ 11-13. hand charts
+import sys as _sys
+_sys.path.insert(0, str(OUT.parents[1]))
+from holdem.players.strategy_bot import _expand  # noqa: E402
+
+GRID = 'AKQJT98765432'
+CHART_RANGES = {
+    'open': [  # earliest seat that opens each hand (6-max, 100bb). Later seats open everything above too.
+        ('UTG', '#e8b93c', '55+, A3s+, K8s+, Q9s+, J9s+, T9s, ATo+, KJo+, QJo'),
+        ('HJ',  '#d68a3a', '44+, A2s+, K6s+, Q8s+, J8s+, T8s+, 98s, 87s, A9o+, KTo+'),
+        ('CO',  '#5fb894', '22+, K3s+, Q6s+, J7s+, T7s+, 97s+, 86s+, 76s, 65s, A7o+, A5o, QTo+, JTo'),
+        ('BTN', '#4a8fc7', 'K2s+, Q2s+, J4s+, T6s+, 96s+, 85s+, 75s+, 64s+, 54s, 43s, A2o+, K7o+, Q8o+, J8o+, T8o+, 98o, 87o'),
+    ],
+    'bb': [  # big blind vs a button open of about 2.5-2.7bb
+        ('3-bet for value', '#d9534f', 'TT+, AQs+, AKo, AQo'),
+        ('3-bet as a bluff', '#9b7be0', 'A5s, A4s, A3s, K5s, K4s, 65s, 54s'),
+        ('Call', '#5fb894', '22+, A2s+, K2s+, Q6s+, J7s+, T7s+, 97s+, 86s+, 75s+, 64s+, 54s, '
+                             'A2o+, K9o+, Q9o+, J9o+, T9o'),
+    ],
+    'vs3bet': [  # cutoff opened, button 3-bet in position
+        ('4-bet for value', '#d9534f', 'QQ+, AKs, AKo'),
+        ('4-bet as a bluff', '#9b7be0', 'A5s, A4s'),
+        ('Call', '#5fb894', '77+, AJs+, ATs, KQs, KJs, QJs, JTs, T9s, AQo'),
+    ],
+}
+
+
+def _combos(code):
+    return 6 if len(code) == 2 else 4 if code[2] == 's' else 12
+
+
+def hand_chart(fname, title, layers, subtitle, show_pct=True):
+    cell, x0, y0 = 38, 24, 96
+    w, h = x0 * 2 + cell * 13 + 230, y0 + cell * 13 + 30
+    assigned = {}
+    for label, color, spec in layers:
+        for code in _expand(spec):
+            assigned.setdefault(code, (label, color))
+    body = text(24, 34, title, 19, INK, weight='700') + text(24, 58, subtitle, 13, MUTED)
+    for i, a in enumerate(GRID):
+        for j, b in enumerate(GRID):
+            code = a + a if i == j else (a + b + 's' if j > i else b + a + 'o')
+            lab = assigned.get(code)
+            fill = lab[1] if lab else '#123b28'
+            tc = '#14110a' if lab else '#6f8f7d'
+            x, y = x0 + j * cell, y0 + i * cell
+            body += f"<rect x='{x + 1}' y='{y + 1}' width='{cell - 2}' height='{cell - 2}' rx='4' fill='{fill}'/>"
+            body += text(x + cell / 2, y + cell / 2 + 4, code.replace('T', 'T'), 11, tc, 'middle', '700' if lab else '400')
+    lx = x0 + cell * 13 + 24
+    total = 0
+    for k, (label, color, spec) in enumerate(layers):
+        n = sum(_combos(c) for c, v in assigned.items() if v[0] == label)
+        total += n
+        y = y0 + 8 + k * 54
+        body += f"<rect x='{lx}' y='{y}' width='22' height='22' rx='4' fill='{color}'/>"
+        body += text(lx + 32, y + 12, label, 14, INK, weight='700')
+        if show_pct:
+            body += text(lx + 32, y + 30, f'{n / 1326:.0%} of hands', 12, MUTED)
+    return assigned, w, h, body
+
+
+def charts():
+    # opening chart: cumulative by seat
+    layers = CHART_RANGES['open']
+    assigned, w, h, body = hand_chart('chart_open.svg', 'Which hands to open, by seat',
+                                      layers, 'Colour = earliest seat to raise it first in. Later seats open everything up to their colour.',
+                                      show_pct=False)
+    lx = 24 + 38 * 13 + 24
+    cum = 0
+    for k, (label, color, spec) in enumerate(layers):
+        cum += sum(_combos(c) for c, v in assigned.items() if v[0] == label)
+        body += text(lx + 32, 96 + 8 + k * 54 + 30, f'opens {cum / 1326:.0%} of hands', 12, MUTED)
+    body = body.replace('% of hands', '% of hands', 1)
+    body += text(lx, 96 + 8 + 4 * 54 + 10, 'Small blind: about the', 12, MUTED) + text(lx, 96 + 8 + 4 * 54 + 26, 'button range, a bit tighter.', 12, MUTED)
+    save('chart_open.svg', panel(w, h, body))
+    _, w, h, body = hand_chart('chart_bb.svg', 'Big blind against a button raise', CHART_RANGES['bb'],
+                               'Defend about 40% of hands. Dark squares fold.')
+    save('chart_bb.svg', panel(w, h, body))
+    _, w, h, body = hand_chart('chart_vs3bet.svg', 'You opened from the cutoff; the button 3-bets',
+                               CHART_RANGES['vs3bet'], 'Facing a re-raise in position. Dark squares fold.')
+    save('chart_vs3bet.svg', panel(w, h, body))
+
+
 if __name__ == '__main__':
-    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand, rankings, player_types):
+    for f in (positions, streets, notation, raise_ladder, blocker, boards, domination, bot_hand, rankings, player_types, charts):
         f()
