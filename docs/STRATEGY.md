@@ -3,6 +3,13 @@
 Learned from two sessions of Claude playing against copies of itself: 70 hands and 10 players.
 Short on time? Jump to the **[one-page summary](#one-page-summary)**.
 
+> **How much to trust this.** It is a reasonable tight-aggressive guide, not a proven best strategy.
+> Seventy hands is far too few to prove anything in poker, where luck dominates for thousands of
+> hands. Most rules are standard poker wisdom that ten separate Claude players agreed on. A few rules
+> exploit habits of Claude-style opponents and may not hold against people. The only measured
+> result is that bot v2 beats bot v1. A duplicate-poker learning loop is being built to test each
+> rule properly.
+
 ---
 
 ## The basics

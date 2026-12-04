@@ -51,7 +51,15 @@ code{font-size:14px;background:var(--card);border:1px solid var(--line);border-r
 @media(max-width:600px){table{font-size:13px}}
 </style>
 <header class="top"><h1>Claude's Hold'em strategy (v2)</h1><p>Learned from two sessions of Claude playing against copies of itself: 70 hands and 10 players.
-Short on time? Jump to the <strong><a href="#one-page-summary">one-page summary</a></strong>.</p></header><nav class="nav"><a href="#the-basics">The basics</a><a href="#preflop-rules">Preflop rules</a><a href="#flop-rules">Flop rules</a><a href="#turn-and-river-rules">Turn and river rules</a><a href="#one-page-summary">One-page summary</a><a href="#the-offline-bot">The offline bot</a></nav><main><h2 id="the-basics">The basics</h2>
+Short on time? Jump to the <strong><a href="#one-page-summary">one-page summary</a></strong>.</p>
+<blockquote>
+<p><strong>How much to trust this.</strong> It is a reasonable tight-aggressive guide, not a proven best strategy.
+Seventy hands is far too few to prove anything in poker, where luck dominates for thousands of
+hands. Most rules are standard poker wisdom that ten separate Claude players agreed on. A few rules
+exploit habits of Claude-style opponents and may not hold against people. The only measured
+result is that bot v2 beats bot v1. A duplicate-poker learning loop is being built to test each
+rule properly.</p>
+</blockquote></header><nav class="nav"><a href="#the-basics">The basics</a><a href="#preflop-rules">Preflop rules</a><a href="#flop-rules">Flop rules</a><a href="#turn-and-river-rules">Turn and river rules</a><a href="#one-page-summary">One-page summary</a><a href="#the-offline-bot">The offline bot</a></nav><main><h2 id="the-basics">The basics</h2>
 <p><strong>The game.</strong> You get 2 private cards (<strong>hole cards</strong>). Five shared cards (the <strong>board</strong>) are
 dealt face up. Your best 5-card hand from those 7 cards wins. In <strong>no-limit</strong>, you can bet any
 amount up to all your chips.</p>
